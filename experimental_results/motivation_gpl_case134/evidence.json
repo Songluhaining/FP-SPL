@@ -1,0 +1,427 @@
+{
+  "system": "GPL",
+  "version": "_MultipleBugs_.NOB_1.ID_134",
+  "case_path": "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134",
+  "target": "model_m_ca4_0065",
+  "failing_control": "model_m_ca4_0016",
+  "true_passing_control": "model_m_ca4_0019",
+  "configurations": 99,
+  "original_passing": 95,
+  "original_failing": 4,
+  "benchmark_false_passing": 41,
+  "all_presence_labels_agree_with_execution_labels": true,
+  "faulty_feature_statement": "Cycle.GPL.CycleWorkSpace:35",
+  "composed_source_line": 51,
+  "mutation": "WHITE -> ~WHITE",
+  "products": {
+    "model_m_ca4_0065": {
+      "original_state": "__PASSED__",
+      "features": [
+        "UndirectedWithNeighbors",
+        "TestProg",
+        "Number",
+        "Cycle",
+        "DFS",
+        "Unweighted",
+        "Undirected",
+        "WithNeighbors",
+        "Base"
+      ],
+      "passed_tests": 91,
+      "passed_mapped_statement_records": 193,
+      "passed_executed_statement_records": 193,
+      "passed_fault_covering_tests": 7,
+      "failed_tests": 0
+    },
+    "model_m_ca4_0016": {
+      "original_state": "__FAILED__",
+      "features": [
+        "DirectedOnlyVertices",
+        "TestProg",
+        "StronglyConnected",
+        "Transpose",
+        "Cycle",
+        "DFS",
+        "WeightedOnlyVertices",
+        "Weighted",
+        "Directed",
+        "OnlyVertices",
+        "Base"
+      ],
+      "passed_tests": 99,
+      "passed_mapped_statement_records": 246,
+      "passed_executed_statement_records": 245,
+      "passed_fault_covering_tests": 3,
+      "failed_tests": 1,
+      "failed_mapped_statement_records": 246,
+      "failed_executed_statement_records": 18,
+      "failed_fault_covering_tests": 1
+    },
+    "model_m_ca4_0019": {
+      "original_state": "__PASSED__",
+      "features": [
+        "DirectedOnlyVertices",
+        "TestProg",
+        "Number",
+        "BFS",
+        "WeightedOnlyVertices",
+        "Weighted",
+        "Directed",
+        "OnlyVertices",
+        "Base"
+      ],
+      "passed_tests": 76,
+      "passed_mapped_statement_records": 174,
+      "passed_executed_statement_records": 173,
+      "passed_fault_covering_tests": 0,
+      "failed_tests": 0
+    }
+  },
+  "scores": {
+    "joint": {
+      "model_m_ca4_0065": {
+        "score": 1.0,
+        "prediction": 1
+      },
+      "model_m_ca4_0019": {
+        "score": 0.0,
+        "prediction": 0
+      }
+    },
+    "CLAP": {
+      "model_m_ca4_0065": {
+        "score": -0.999954088879682,
+        "prediction": 0
+      },
+      "model_m_ca4_0019": {
+        "score": -1.0000879030392775,
+        "prediction": 0
+      }
+    },
+    "PULP": {
+      "model_m_ca4_0065": {
+        "score": 0.1126883120795012,
+        "prediction": 0
+      },
+      "model_m_ca4_0019": {
+        "score": 0.0014299807177668,
+        "prediction": 0
+      }
+    },
+    "PULP-default": {
+      "model_m_ca4_0065": {
+        "score": 0.4492318157173745,
+        "prediction": 0
+      },
+      "model_m_ca4_0019": {
+        "score": 0.0115506257751214,
+        "prediction": 0
+      }
+    }
+  },
+  "metrics": {
+    "joint": {
+      "candidates": 95,
+      "tp": 41,
+      "fp": 0,
+      "tn": 54,
+      "fn": 0,
+      "recall": 1.0,
+      "accuracy": 1.0
+    },
+    "CLAP": {
+      "candidates": 95,
+      "tp": 0,
+      "fp": 0,
+      "tn": 54,
+      "fn": 41,
+      "recall": 0.0,
+      "accuracy": 0.5684210526315789
+    },
+    "PULP": {
+      "candidates": 95,
+      "tp": 16,
+      "fp": 0,
+      "tn": 54,
+      "fn": 25,
+      "recall": 0.3902439024390244,
+      "accuracy": 0.7368421052631579
+    },
+    "PULP-default": {
+      "candidates": 95,
+      "tp": 25,
+      "fp": 0,
+      "tn": 54,
+      "fn": 16,
+      "recall": 0.6097560975609756,
+      "accuracy": 0.8315789473684211
+    }
+  },
+  "test_pair": {
+    "passing_test": "GPL.CycleWorkSpace_ESTest.test15",
+    "failing_test": "GPL.CycleWorkSpace_ESTest.test15",
+    "passing_coverage_size": 15,
+    "failing_coverage_size": 18,
+    "shared": 10,
+    "jaccard": 0.43478260869565216,
+    "shared_statements": [
+      "Cycle.GPL.CycleWorkSpace:25",
+      "Cycle.GPL.CycleWorkSpace:27",
+      "Cycle.GPL.CycleWorkSpace:28",
+      "Cycle.GPL.CycleWorkSpace:29",
+      "Cycle.GPL.CycleWorkSpace:32",
+      "Cycle.GPL.CycleWorkSpace:34",
+      "Cycle.GPL.CycleWorkSpace:35",
+      "DFS.GPL.Vertex:11",
+      "DFS.GPL.Vertex:12",
+      "DFS.GPL.Vertex:9"
+    ],
+    "passing_only": [
+      "UndirectedWithNeighbors.GPL.Vertex:13",
+      "UndirectedWithNeighbors.GPL.Vertex:15",
+      "UndirectedWithNeighbors.GPL.Vertex:18",
+      "UndirectedWithNeighbors.GPL.Vertex:20",
+      "UndirectedWithNeighbors.GPL.Vertex:21"
+    ],
+    "failing_only": [
+      "DirectedOnlyVertices.GPL.Vertex:14",
+      "DirectedOnlyVertices.GPL.Vertex:15",
+      "DirectedOnlyVertices.GPL.Vertex:18",
+      "DirectedOnlyVertices.GPL.Vertex:19",
+      "DirectedOnlyVertices.GPL.Vertex:20",
+      "WeightedOnlyVertices.GPL.Vertex:14",
+      "WeightedOnlyVertices.GPL.Vertex:15",
+      "WeightedOnlyVertices.GPL.Vertex:16"
+    ]
+  },
+  "inference": {
+    "groups": [
+      {
+        "index": 0,
+        "statements": [
+          "Cycle.GPL.CycleWorkSpace:25",
+          "Cycle.GPL.CycleWorkSpace:27",
+          "Cycle.GPL.CycleWorkSpace:28",
+          "Cycle.GPL.CycleWorkSpace:29"
+        ],
+        "failed_covering_tests": 4,
+        "passed_covering_tests": 988,
+        "posterior_inclusion": 0.001953125,
+        "target_membership": 1.0
+      },
+      {
+        "index": 1,
+        "statements": [
+          "Cycle.GPL.CycleWorkSpace:32",
+          "Cycle.GPL.CycleWorkSpace:34"
+        ],
+        "failed_covering_tests": 4,
+        "passed_covering_tests": 274,
+        "posterior_inclusion": 0.556640625,
+        "target_membership": 1.0
+      },
+      {
+        "index": 2,
+        "statements": [
+          "Cycle.GPL.CycleWorkSpace:35"
+        ],
+        "failed_covering_tests": 4,
+        "passed_covering_tests": 229,
+        "posterior_inclusion": 0.4453125,
+        "target_membership": 1.0
+      },
+      {
+        "index": 3,
+        "statements": [
+          "DFS.GPL.Vertex:11",
+          "DFS.GPL.Vertex:12",
+          "DFS.GPL.Vertex:9"
+        ],
+        "failed_covering_tests": 4,
+        "passed_covering_tests": 4194,
+        "posterior_inclusion": 0.0,
+        "target_membership": 1.0
+      },
+      {
+        "index": 4,
+        "statements": [
+          "DirectedOnlyVertices.GPL.Vertex:14",
+          "DirectedOnlyVertices.GPL.Vertex:15",
+          "DirectedOnlyVertices.GPL.Vertex:18",
+          "DirectedOnlyVertices.GPL.Vertex:19",
+          "DirectedOnlyVertices.GPL.Vertex:20"
+        ],
+        "failed_covering_tests": 2,
+        "passed_covering_tests": 706,
+        "posterior_inclusion": 0.0,
+        "target_membership": 0.0
+      },
+      {
+        "index": 5,
+        "statements": [
+          "DirectedWithEdges.GPL.Vertex:19",
+          "DirectedWithEdges.GPL.Vertex:20",
+          "DirectedWithEdges.GPL.Vertex:23",
+          "DirectedWithEdges.GPL.Vertex:24",
+          "DirectedWithEdges.GPL.Vertex:25"
+        ],
+        "failed_covering_tests": 1,
+        "passed_covering_tests": 602,
+        "posterior_inclusion": 0.001953125,
+        "target_membership": 0.0
+      },
+      {
+        "index": 6,
+        "statements": [
+          "UndirectedOnlyVertices.GPL.Vertex:13",
+          "UndirectedOnlyVertices.GPL.Vertex:15",
+          "UndirectedOnlyVertices.GPL.Vertex:18",
+          "UndirectedOnlyVertices.GPL.Vertex:20",
+          "UndirectedOnlyVertices.GPL.Vertex:21"
+        ],
+        "failed_covering_tests": 1,
+        "passed_covering_tests": 1197,
+        "posterior_inclusion": 0.0,
+        "target_membership": 0.0
+      },
+      {
+        "index": 7,
+        "statements": [
+          "WeightedOnlyVertices.GPL.Vertex:14",
+          "WeightedOnlyVertices.GPL.Vertex:15",
+          "WeightedOnlyVertices.GPL.Vertex:16"
+        ],
+        "failed_covering_tests": 3,
+        "passed_covering_tests": 1159,
+        "posterior_inclusion": 0.0,
+        "target_membership": 0.0
+      }
+    ],
+    "particles_per_seed": 256,
+    "seeds": [
+      42,
+      2026
+    ],
+    "original_test_executions": 8607,
+    "passed_test_executions": 8603,
+    "failed_test_executions": 4,
+    "fresh_current_model_states_exactly_match_archive": true,
+    "posterior_group1_or_group2": 0.998046875,
+    "posterior_both_group1_group2": 0.00390625
+  },
+  "witness": {
+    "description": "从原源码独立编译，重放原test15的调用和两项检查，再额外检查颜色；不是重跑整个原测试套件",
+    "source": "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\.fp_research\\motivation_case134\\MotivationWitness.java",
+    "source_sha256": "03edd34259e3c4cdbd8cad0a7adfc810d629465f21c9ab1ac8100480cc7abec3",
+    "runs": [
+      {
+        "run": 1,
+        "observations": {
+          "VertexCycle": "2147483647",
+          "VertexColor": "-1",
+          "expected_WHITE": "0",
+          "original_test15_assertions_pass": "true",
+          "additional_color_assertion_pass": "false"
+        },
+        "log_path": "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\.fp_research\\motivation_case134\\witness-run1.log",
+        "log_sha256": "429fca27cd57680b4f1d95c24c380b74907999333667c90789304d37f2282974"
+      },
+      {
+        "run": 2,
+        "observations": {
+          "VertexCycle": "2147483647",
+          "VertexColor": "-1",
+          "expected_WHITE": "0",
+          "original_test15_assertions_pass": "true",
+          "additional_color_assertion_pass": "false"
+        },
+        "log_path": "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\.fp_research\\motivation_case134\\witness-run2.log",
+        "log_sha256": "429fca27cd57680b4f1d95c24c380b74907999333667c90789304d37f2282974"
+      }
+    ]
+  },
+  "references": {
+    "joint": {
+      "predictions": "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\.fp_research\\statement_localization\\joint.csv",
+      "sha256": "65cce50af369d47790cca30eccb118cc72077e4d2af78df4f2ff26eda26a9f93",
+      "parameters": {
+        "particles": 256,
+        "points": 9,
+        "sparsity": 1.5,
+        "sweeps": 2
+      },
+      "attempts": [
+        {
+          "particles": 256,
+          "sweeps": 2,
+          "difference": 0.00390625
+        }
+      ]
+    },
+    "CLAP": {
+      "metadata": "E:\\Myself\\投稿\\work7\\BRFL\\experimental_results\\statement_localization\\fold_predictions\\CLAP-gpl-1fault-fold2.json",
+      "metadata_sha256": "28fc5f0bf01181a606d16e5834fcfc3a833357997d01ebb42625c65ae8a3613d",
+      "predictions_sha256": "6628133f3f5fd497eb0017a73f151f8b09e0966de2f2f3f7c2768ab680da250a",
+      "training_versions": 84,
+      "testing_versions": 21,
+      "sampling_ratio": null,
+      "estimators": 1
+    },
+    "PULP": {
+      "metadata": "E:\\Myself\\投稿\\work7\\BRFL\\experimental_results\\statement_localization\\fold_predictions\\PULP-gpl-1fault-fold2.json",
+      "metadata_sha256": "8c6efe692d6927cc397f87c77f5b2d724e2bf2fec8a816aaf9962acaa16af6d5",
+      "predictions_sha256": "838dcb4b54096304bde1e88550dcd81228e489d352c276c5cd35f1673d17c4e4",
+      "training_versions": 84,
+      "testing_versions": 21,
+      "sampling_ratio": 0.2949236999377141,
+      "estimators": 30
+    },
+    "PULP-default": {
+      "metadata": "E:\\Myself\\投稿\\work7\\BRFL\\experimental_results\\statement_localization\\fold_predictions\\PULP-default-gpl-1fault-fold2.json",
+      "metadata_sha256": "9a2491f02478b9d97033c2947c56102883e838e8dc1af74b7678184844ce4fd6",
+      "predictions_sha256": "a8ad78f6863b65567202d3c6dc6d75a1ca00823f480acf65ba5644dd7af74a85",
+      "training_versions": 84,
+      "testing_versions": 21,
+      "sampling_ratio": 0.05,
+      "estimators": 30
+    }
+  },
+  "input_sha256": {
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\variants\\model_m_ca4_0065\\coverage\\spectrum_passed_coverage.xml": "199de08a28ed73ab9cb9dfff571452d8bfeacf9bb7945bd2d7c13b656e8d9225",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\variants\\model_m_ca4_0016\\coverage\\spectrum_passed_coverage.xml": "b9f569f03b4c040fa564fecee63bd33943ab37ca4ae969ec2c2a345e10007ef8",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\variants\\model_m_ca4_0016\\coverage\\spectrum_failed_coverage.xml": "b636e3f236b8ea6591419bac2f05d92dd01ceec99a2ba8d7d0a1a2003b4cc09f",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\variants\\model_m_ca4_0019\\coverage\\spectrum_passed_coverage.xml": "362ac2f99dd38069273c8ebecd703cb2043e31317aa3ef6f428a01354101e5ed",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\variants\\model_m_ca4_0065\\src\\GPL\\CycleWorkSpace.java": "71723e7eed034e4edf690ec332d2973972034e96712be5390d941b72e68a72e7",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\variants\\model_m_ca4_0065\\test\\GPL\\CycleWorkSpace_ESTest.java": "d9679cbfcf705c123a37957b40064abd55beedbcbf848d43e773f3cfbac5f9b8",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\variants\\model_m_ca4_0016\\src\\GPL\\CycleWorkSpace.java": "71723e7eed034e4edf690ec332d2973972034e96712be5390d941b72e68a72e7",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\variants\\model_m_ca4_0016\\test\\GPL\\CycleWorkSpace_ESTest.java": "d347cabe915a46004c09717d7359a12bafe1f347e0ba47972814d8a033f29448",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\_MultipleBugs_.NOB_1.ID_134.mutant.log": "7b69ceace5044ba40be7e1b37faf5da5f6c7abcd2ab9f954801b914cf89df1aa",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\config.report.csv.done": "208200c02edb7ab7a6b6e248accd04d1f46ebd48b478e1bfb2d7f353ec850f11",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\.fp_research\\statement_localization\\evidence.npz": "1dd6f082a85c43574f9e546125470bdd6516b026d889b8f364453d428414cbb5",
+    "D:\\dataset\\whn\\GPL\\4wise-GPL-1BUG-Full\\_MultipleBugs_.NOB_1.ID_134\\.fp_research\\statement_localization\\posterior-states.npz": "591a84776145988ef6266aea0cd74680e822dc7d93b7a9fdb19af668f8147331"
+  },
+  "selection": "在原本通过且故障语句执行次数为正的漏报案例中，事后选取源码可解释、两种PULP均漏报且本案例联合预测无误报的案例；不是总体优势证明",
+  "audit_provenance": {
+    "source_commit": "aa295ee651ad6d0189bb3466653cff64901c15f0",
+    "model_sha256": "cf998dc322d45d6765a91c108f8c3415a767663ed3a4b826b573416c701ce65f",
+    "verification_command": "D:\\SoftInstall\\python.exe experimental_results\\motivation_gpl_case134\\verify.py",
+    "comparison_scope": "Archived version-grouped five-fold out-of-fold predictions; GPL case 134 is held out. No new baseline training was performed during this audit.",
+    "score_interpretation": {
+      "CLAP": "SVM decision value, not probability",
+      "PULP": "PU ensemble score; positive when greater than 0.5",
+      "joint": "Finite-particle posterior risk estimate; positive when at least 0.5"
+    },
+    "literature": {
+      "CLAP": "https://www.sciencedirect.com/science/article/pii/S0950584922001896",
+      "PULP": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/121/Integrating-Multiple-Features-for-Weakly-Supervised-False-Passing-Products-Detection-"
+    },
+    "interpretation_limits": [
+      "The 43.48% coverage-set similarity is illustrative; it does not alone establish the cause of either baseline decision.",
+      "The current inference does not parse assertions; assertions are inspected only for human explanation and independent validation.",
+      "Fault location remains uncertain: the actual faulty statement has inclusion 0.4453125, not 1.",
+      "Risk 1.0 is a finite-sample estimate, not proof or calibrated certainty.",
+      "CLAP already discusses ineffective tests and coincidental correctness; recognizing that phenomenon alone is not a new contribution.",
+      "This is a post-hoc explanatory case, not an overall comparative performance result."
+    ]
+  }
+}
