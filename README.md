@@ -16,6 +16,7 @@ python -m fp_research detect --system bank --stratum 2 --version _MultipleBugs_.
 - [代码架构](docs/ARCHITECTURE.md)
 - [六系统人工运行、比较及定位命令](docs/RUNNING.md)
 - [重构范围与核验记录](docs/REFACTOR.md)
+- [RQ3语句组故障假设定位实验](docs/RQ3.md)
 - [历史语句级实验结果入口](experimental_results/语句级实验结果入口.md)
 
 ## 目录

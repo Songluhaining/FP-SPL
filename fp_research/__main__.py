@@ -2,7 +2,7 @@
 import argparse
 import importlib
 import sys
-COMMANDS={'detect':'detection.cli','baseline':'baselines.cli','localize':'experiments.cli','archive-check':'evaluation.archive'}
+COMMANDS={'detect':'detection.cli','baseline':'baselines.cli','localize':'experiments.cli','rq3':'experiments.group_hypotheses','archive-check':'evaluation.archive'}
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command',choices=COMMANDS)
