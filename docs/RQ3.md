@@ -15,6 +15,9 @@ python -m unittest discover -s tests -v
 python -m fp_research rq3 --system bank --stratum 1 --version _MultipleBugs_.NOB_1.ID_1 --run-name rq3-smoke-20261126 --workers 1
 python -m fp_research rq3 --system all --stratum all --run-name rq3-full-20261126 --workers 6
 python -m fp_research.evaluation.verify_groups --output experimental_results/rq3_group_localization/rq3-full-20261126
+python -m fp_research.evaluation.group_analysis --output experimental_results/rq3_group_localization/rq3-full-20261126
 ```
 
 同名运行只能恢复相同清单及相同计算代码。新的实验目录位于experimental_results/rq3_group_localization；不改写旧结果和数据集。GPL和ZipMe的多缺陷仍不运行。论文给出的823个版本包含暂缓案例，与当前目录内可运行的1054个案例不是同一清单；没有明确的逐案例筛选清单时，不将二者混为一个实验分母。
+
+当前权威运行名为rq3-final-20261126。rq3-full-20261126是并列分数修复期间中止的中间运行，以ABANDONED.json标明，不能引用其中分数。原始证据重放不涉及公式修复，14组已核验记录保留在权威运行的pilot.json。完整结果另导出配对统计、原始与最终采样精度审计及可用于论文的表格。统计结果按固定数据集解释，不将重复基础变异形成的案例视为完全独立的缺陷总体样本。

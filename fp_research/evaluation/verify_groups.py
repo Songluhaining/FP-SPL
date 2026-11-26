@@ -67,6 +67,10 @@ def verify(output):
         assert set(local.method) == methods
         counts = local.groupby('method').size()
         assert counts.nunique() == 1
+        # 在固定总通过/失败数时，这两种公式对相同失败/通过比例必须给出相同排序。
+        np.testing.assert_array_equal(
+            local[local.method == 'Tarantula'].sort_values('group').worst_rank,
+            local[local.method == 'Barinel'].sort_values('group').worst_rank)
         folder = output / 'cases' / job['system'] / job['version']
         proof = read(folder / 'complete.json')
         for n, sha in proof['artifacts'].items():
