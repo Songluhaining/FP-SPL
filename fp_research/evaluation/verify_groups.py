@@ -93,7 +93,14 @@ def verify(output):
             selected_states = original / 'posterior-states.npz'
         with np.load(selected_states) as z:
             particles = np.concatenate([z['seed42'], z['seed2026']])
+            difference = float(np.max(np.abs((z['seed42'] > 0).mean(axis=0) - (z['seed2026'] > 0).mean(axis=0))))
+        close(difference, proof['counts']['group_seed_difference'])
+        assert int(difference <= .05) == proof['counts']['group_stable']
         np.testing.assert_allclose((particles > 0).mean(axis=0), primary.score, atol=1e-15)
+        with np.load(original / 'posterior-states.npz') as z:
+            archived_particles = np.concatenate([z['seed42'], z['seed2026']])
+        archived_scores = local[local.method == 'JBI-FPPD-archived'].sort_values('group').score
+        np.testing.assert_allclose((archived_particles > 0).mean(axis=0), archived_scores, atol=1e-15)
         with np.load(original / 'evidence.npz') as e:
             hits_f = e['execution'].T @ e['failed']
             hits_p = e['execution'].T @ e['passed']
@@ -128,6 +135,11 @@ def verify(output):
         if row['system'] != 'all': part = part[part.system == row['system']]
         if row['stratum'] != 'all': part = part[part.stratum == int(row['stratum'])]
         assert len(part) == row['cases']
+        assert int(part['rank'].notna().sum()) == row['eligible_cases']
+        assert int((part.missing_fault_locations > 0).sum()) == row['cases_missing_faults']
+        assert int((part.group_stable == 0).sum()) == row['unstable_cases']
+        close(100 * part.matched_fault_locations.sum() / part.fault_locations.sum(),
+              row['candidate_fault_coverage_pct'])
         for col in summaries.columns:
             if col.startswith('mean_'):
                 close(part[col[5:]].mean(), row[col])
