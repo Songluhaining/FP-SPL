@@ -1,0 +1,121 @@
+﻿system,stratum,version,method,group,score,best_rank,worst_rank,faulty,statements,faulty_statements,failed_hits,passed_hits
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,0,0.0,9,15,0,"[""Adler32Checksum.net.sf.zipme.Adler32:11"", ""Adler32Checksum.net.sf.zipme.Adler32:12"", ""Adler32Checksum.net.sf.zipme.Adler32:15"", ""Adler32Checksum.net.sf.zipme.Adler32:16""]",[],2,1291
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,1,0.0,9,15,0,"[""Adler32Checksum.net.sf.zipme.Inflater:10"", ""Adler32Checksum.net.sf.zipme.Inflater:11"", ""Adler32Checksum.net.sf.zipme.Inflater:12""]",[],2,963
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,2,0.0,9,15,0,"[""Base.net.sf.zipme.Inflater:340"", ""Base.net.sf.zipme.Inflater:49"", ""Base.net.sf.zipme.Inflater:50"", ""Base.net.sf.zipme.Inflater:51"", ""Base.net.sf.zipme.Inflater:52"", ""Base.net.sf.zipme.Inflater:53"", ""Base.net.sf.zipme.Inflater:54""]",[],5,2070
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,3,0.001953125,7,8,0,"[""Base.net.sf.zipme.InflaterInputStream:23"", ""Base.net.sf.zipme.InflaterInputStream:24""]",[],5,271
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,4,0.001953125,7,8,0,"[""Base.net.sf.zipme.InflaterInputStream:27"", ""Base.net.sf.zipme.InflaterInputStream:28"", ""Base.net.sf.zipme.InflaterInputStream:29""]",[],5,800
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,5,0.0,9,15,0,"[""Base.net.sf.zipme.InflaterInputStream:30""]",[],5,726
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,6,0.0,9,15,0,"[""Base.net.sf.zipme.InflaterInputStream:31""]",[],5,705
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,7,0.0,9,15,0,"[""Base.net.sf.zipme.InflaterInputStream:32"", ""Base.net.sf.zipme.InflaterInputStream:33""]",[],5,673
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,8,0.0,9,15,0,"[""Base.net.sf.zipme.StreamManipulator:69""]",[],5,2657
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,9,0.015625,3,3,0,"[""Extract.net.sf.zipme.ZipInputStream:206"", ""Extract.net.sf.zipme.ZipInputStream:209""]",[],1,29
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,10,1.0,1,1,1,"[""Extract.net.sf.zipme.ZipInputStream:212"", ""Extract.net.sf.zipme.ZipInputStream:215"", ""Extract.net.sf.zipme.ZipInputStream:216"", ""Extract.net.sf.zipme.ZipInputStream:219""]","[""Extract.net.sf.zipme.ZipInputStream:216""]",5,0
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,11,0.01171875,4,4,0,"[""Extract.net.sf.zipme.ZipInputStream:222"", ""Extract.net.sf.zipme.ZipInputStream:225""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,12,0.03125,2,2,0,"[""Extract.net.sf.zipme.ZipInputStream:228"", ""Extract.net.sf.zipme.ZipInputStream:229"", ""Extract.net.sf.zipme.ZipInputStream:230""]",[],5,5
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,13,0.009765625,5,6,0,"[""Extract.net.sf.zipme.ZipInputStream:30"", ""Extract.net.sf.zipme.ZipInputStream:32""]",[],5,84
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD,14,0.009765625,5,6,0,"[""Extract.net.sf.zipme.ZipInputStream:304""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,0,0.024874005788368375,15,15,0,"[""Adler32Checksum.net.sf.zipme.Adler32:11"", ""Adler32Checksum.net.sf.zipme.Adler32:12"", ""Adler32Checksum.net.sf.zipme.Adler32:15"", ""Adler32Checksum.net.sf.zipme.Adler32:16""]",[],2,1291
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,1,0.02879263002994778,14,14,0,"[""Adler32Checksum.net.sf.zipme.Inflater:10"", ""Adler32Checksum.net.sf.zipme.Inflater:11"", ""Adler32Checksum.net.sf.zipme.Inflater:12""]",[],2,963
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,2,0.049088069367381595,12,12,0,"[""Base.net.sf.zipme.Inflater:340"", ""Base.net.sf.zipme.Inflater:49"", ""Base.net.sf.zipme.Inflater:50"", ""Base.net.sf.zipme.Inflater:51"", ""Base.net.sf.zipme.Inflater:52"", ""Base.net.sf.zipme.Inflater:53"", ""Base.net.sf.zipme.Inflater:54""]",[],5,2070
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,3,0.13459547551454137,6,6,0,"[""Base.net.sf.zipme.InflaterInputStream:23"", ""Base.net.sf.zipme.InflaterInputStream:24""]",[],5,271
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,4,0.07881104062391006,11,11,0,"[""Base.net.sf.zipme.InflaterInputStream:27"", ""Base.net.sf.zipme.InflaterInputStream:28"", ""Base.net.sf.zipme.InflaterInputStream:29""]",[],5,800
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,5,0.08270396169735617,9,9,0,"[""Base.net.sf.zipme.InflaterInputStream:30""]",[],5,726
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,6,0.08391813582966891,8,8,0,"[""Base.net.sf.zipme.InflaterInputStream:31""]",[],5,705
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,7,0.08587567332159078,7,7,0,"[""Base.net.sf.zipme.InflaterInputStream:32"", ""Base.net.sf.zipme.InflaterInputStream:33""]",[],5,673
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,8,0.043339208602072375,13,13,0,"[""Base.net.sf.zipme.StreamManipulator:69""]",[],5,2657
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,9,0.08164965809277261,10,10,0,"[""Extract.net.sf.zipme.ZipInputStream:206"", ""Extract.net.sf.zipme.ZipInputStream:209""]",[],1,29
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,10,1.0,1,1,1,"[""Extract.net.sf.zipme.ZipInputStream:212"", ""Extract.net.sf.zipme.ZipInputStream:215"", ""Extract.net.sf.zipme.ZipInputStream:216"", ""Extract.net.sf.zipme.ZipInputStream:219""]","[""Extract.net.sf.zipme.ZipInputStream:216""]",5,0
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,11,0.5773502691896257,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:222"", ""Extract.net.sf.zipme.ZipInputStream:225""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,12,0.7071067811865476,2,2,0,"[""Extract.net.sf.zipme.ZipInputStream:228"", ""Extract.net.sf.zipme.ZipInputStream:229"", ""Extract.net.sf.zipme.ZipInputStream:230""]",[],5,5
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,13,0.2370227315699886,5,5,0,"[""Extract.net.sf.zipme.ZipInputStream:30"", ""Extract.net.sf.zipme.ZipInputStream:32""]",[],5,84
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Ochiai,14,0.5773502691896257,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:304""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,0,0.6637845721131309,15,15,0,"[""Adler32Checksum.net.sf.zipme.Adler32:11"", ""Adler32Checksum.net.sf.zipme.Adler32:12"", ""Adler32Checksum.net.sf.zipme.Adler32:15"", ""Adler32Checksum.net.sf.zipme.Adler32:16""]",[],2,1291
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,1,0.725781650435674,13,13,0,"[""Adler32Checksum.net.sf.zipme.Inflater:10"", ""Adler32Checksum.net.sf.zipme.Inflater:11"", ""Adler32Checksum.net.sf.zipme.Inflater:12""]",[],2,963
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,2,0.7547974413646056,12,12,0,"[""Base.net.sf.zipme.Inflater:340"", ""Base.net.sf.zipme.Inflater:49"", ""Base.net.sf.zipme.Inflater:50"", ""Base.net.sf.zipme.Inflater:51"", ""Base.net.sf.zipme.Inflater:52"", ""Base.net.sf.zipme.Inflater:53"", ""Base.net.sf.zipme.Inflater:54""]",[],5,2070
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,3,0.9592051783832606,7,7,0,"[""Base.net.sf.zipme.InflaterInputStream:23"", ""Base.net.sf.zipme.InflaterInputStream:24""]",[],5,271
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,4,0.8884551031790295,11,11,0,"[""Base.net.sf.zipme.InflaterInputStream:27"", ""Base.net.sf.zipme.InflaterInputStream:28"", ""Base.net.sf.zipme.InflaterInputStream:29""]",[],5,800
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,5,0.8977176669484361,10,10,0,"[""Base.net.sf.zipme.InflaterInputStream:30""]",[],5,726
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,6,0.9003815175922001,9,9,0,"[""Base.net.sf.zipme.InflaterInputStream:31""]",[],5,705
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,7,0.9044712562100781,8,8,0,"[""Base.net.sf.zipme.InflaterInputStream:32"", ""Base.net.sf.zipme.InflaterInputStream:33""]",[],5,673
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,8,0.7057259940192713,14,14,0,"[""Base.net.sf.zipme.StreamManipulator:69""]",[],5,2657
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,9,0.9777504986957188,6,6,0,"[""Extract.net.sf.zipme.ZipInputStream:206"", ""Extract.net.sf.zipme.ZipInputStream:209""]",[],1,29
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,10,1.0,1,1,1,"[""Extract.net.sf.zipme.ZipInputStream:212"", ""Extract.net.sf.zipme.ZipInputStream:215"", ""Extract.net.sf.zipme.ZipInputStream:216"", ""Extract.net.sf.zipme.ZipInputStream:219""]","[""Extract.net.sf.zipme.ZipInputStream:216""]",5,0
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,11,0.9984330930742714,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:222"", ""Extract.net.sf.zipme.ZipInputStream:225""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,12,0.9992159322565469,2,2,0,"[""Extract.net.sf.zipme.ZipInputStream:228"", ""Extract.net.sf.zipme.ZipInputStream:229"", ""Extract.net.sf.zipme.ZipInputStream:230""]",[],5,5
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,13,0.9869888475836431,5,5,0,"[""Extract.net.sf.zipme.ZipInputStream:30"", ""Extract.net.sf.zipme.ZipInputStream:32""]",[],5,84
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Tarantula,14,0.9984330930742714,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:304""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,0,1.7974266436529107,14,14,0,"[""Adler32Checksum.net.sf.zipme.Adler32:11"", ""Adler32Checksum.net.sf.zipme.Adler32:12"", ""Adler32Checksum.net.sf.zipme.Adler32:15"", ""Adler32Checksum.net.sf.zipme.Adler32:16""]",[],2,1291
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,1,1.8488937705946964,13,13,0,"[""Adler32Checksum.net.sf.zipme.Inflater:10"", ""Adler32Checksum.net.sf.zipme.Inflater:11"", ""Adler32Checksum.net.sf.zipme.Inflater:12""]",[],2,963
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,2,4.6751922171661695,11,11,0,"[""Base.net.sf.zipme.Inflater:340"", ""Base.net.sf.zipme.Inflater:49"", ""Base.net.sf.zipme.Inflater:50"", ""Base.net.sf.zipme.Inflater:51"", ""Base.net.sf.zipme.Inflater:52"", ""Base.net.sf.zipme.Inflater:53"", ""Base.net.sf.zipme.Inflater:54""]",[],5,2070
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,3,4.957476855484074,6,6,0,"[""Base.net.sf.zipme.InflaterInputStream:23"", ""Base.net.sf.zipme.InflaterInputStream:24""]",[],5,271
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,4,4.874470422093205,10,10,0,"[""Base.net.sf.zipme.InflaterInputStream:27"", ""Base.net.sf.zipme.InflaterInputStream:28"", ""Base.net.sf.zipme.InflaterInputStream:29""]",[],5,800
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,5,4.886081908049584,9,9,0,"[""Base.net.sf.zipme.InflaterInputStream:30""]",[],5,726
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,6,4.889377059469638,8,8,0,"[""Base.net.sf.zipme.InflaterInputStream:31""]",[],5,705
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,7,4.894398242585909,7,7,0,"[""Base.net.sf.zipme.InflaterInputStream:32"", ""Base.net.sf.zipme.InflaterInputStream:33""]",[],5,673
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,8,4.5830848893770595,12,12,0,"[""Base.net.sf.zipme.StreamManipulator:69""]",[],5,2657
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,9,0.9954495528008787,15,15,0,"[""Extract.net.sf.zipme.ZipInputStream:206"", ""Extract.net.sf.zipme.ZipInputStream:209""]",[],1,29
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,10,5.0,1,1,1,"[""Extract.net.sf.zipme.ZipInputStream:212"", ""Extract.net.sf.zipme.ZipInputStream:215"", ""Extract.net.sf.zipme.ZipInputStream:216"", ""Extract.net.sf.zipme.ZipInputStream:219""]","[""Extract.net.sf.zipme.ZipInputStream:216""]",5,0
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,11,4.998430880276165,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:222"", ""Extract.net.sf.zipme.ZipInputStream:225""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,12,4.999215440138083,2,2,0,"[""Extract.net.sf.zipme.ZipInputStream:228"", ""Extract.net.sf.zipme.ZipInputStream:229"", ""Extract.net.sf.zipme.ZipInputStream:230""]",[],5,5
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,13,4.986819394319786,5,5,0,"[""Extract.net.sf.zipme.ZipInputStream:30"", ""Extract.net.sf.zipme.ZipInputStream:32""]",[],5,84
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Op2,14,4.998430880276165,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:304""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,0,0.0015467904098994587,15,15,0,"[""Adler32Checksum.net.sf.zipme.Adler32:11"", ""Adler32Checksum.net.sf.zipme.Adler32:12"", ""Adler32Checksum.net.sf.zipme.Adler32:15"", ""Adler32Checksum.net.sf.zipme.Adler32:16""]",[],2,1291
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,1,0.002072538860103627,13,13,0,"[""Adler32Checksum.net.sf.zipme.Inflater:10"", ""Adler32Checksum.net.sf.zipme.Inflater:11"", ""Adler32Checksum.net.sf.zipme.Inflater:12""]",[],2,963
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,2,0.0024096385542168677,12,12,0,"[""Base.net.sf.zipme.Inflater:340"", ""Base.net.sf.zipme.Inflater:49"", ""Base.net.sf.zipme.Inflater:50"", ""Base.net.sf.zipme.Inflater:51"", ""Base.net.sf.zipme.Inflater:52"", ""Base.net.sf.zipme.Inflater:53"", ""Base.net.sf.zipme.Inflater:54""]",[],5,2070
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,3,0.018115942028985508,7,7,0,"[""Base.net.sf.zipme.InflaterInputStream:23"", ""Base.net.sf.zipme.InflaterInputStream:24""]",[],5,271
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,4,0.006211180124223602,11,11,0,"[""Base.net.sf.zipme.InflaterInputStream:27"", ""Base.net.sf.zipme.InflaterInputStream:28"", ""Base.net.sf.zipme.InflaterInputStream:29""]",[],5,800
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,5,0.006839945280437756,10,10,0,"[""Base.net.sf.zipme.InflaterInputStream:30""]",[],5,726
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,6,0.007042253521126761,9,9,0,"[""Base.net.sf.zipme.InflaterInputStream:31""]",[],5,705
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,7,0.007374631268436578,8,8,0,"[""Base.net.sf.zipme.InflaterInputStream:32"", ""Base.net.sf.zipme.InflaterInputStream:33""]",[],5,673
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,8,0.0018782870022539444,14,14,0,"[""Base.net.sf.zipme.StreamManipulator:69""]",[],5,2657
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,9,0.03333333333333333,6,6,0,"[""Extract.net.sf.zipme.ZipInputStream:206"", ""Extract.net.sf.zipme.ZipInputStream:209""]",[],1,29
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,10,1.0,1,1,1,"[""Extract.net.sf.zipme.ZipInputStream:212"", ""Extract.net.sf.zipme.ZipInputStream:215"", ""Extract.net.sf.zipme.ZipInputStream:216"", ""Extract.net.sf.zipme.ZipInputStream:219""]","[""Extract.net.sf.zipme.ZipInputStream:216""]",5,0
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,11,0.3333333333333333,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:222"", ""Extract.net.sf.zipme.ZipInputStream:225""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,12,0.5,2,2,0,"[""Extract.net.sf.zipme.ZipInputStream:228"", ""Extract.net.sf.zipme.ZipInputStream:229"", ""Extract.net.sf.zipme.ZipInputStream:230""]",[],5,5
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,13,0.056179775280898875,5,5,0,"[""Extract.net.sf.zipme.ZipInputStream:30"", ""Extract.net.sf.zipme.ZipInputStream:32""]",[],5,84
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Barinel,14,0.3333333333333333,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:304""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,0,0.0030911901081916537,15,15,0,"[""Adler32Checksum.net.sf.zipme.Adler32:11"", ""Adler32Checksum.net.sf.zipme.Adler32:12"", ""Adler32Checksum.net.sf.zipme.Adler32:15"", ""Adler32Checksum.net.sf.zipme.Adler32:16""]",[],2,1291
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,1,0.004140786749482402,14,14,0,"[""Adler32Checksum.net.sf.zipme.Inflater:10"", ""Adler32Checksum.net.sf.zipme.Inflater:11"", ""Adler32Checksum.net.sf.zipme.Inflater:12""]",[],2,963
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,2,0.012077294685990338,12,12,0,"[""Base.net.sf.zipme.Inflater:340"", ""Base.net.sf.zipme.Inflater:49"", ""Base.net.sf.zipme.Inflater:50"", ""Base.net.sf.zipme.Inflater:51"", ""Base.net.sf.zipme.Inflater:52"", ""Base.net.sf.zipme.Inflater:53"", ""Base.net.sf.zipme.Inflater:54""]",[],5,2070
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,3,0.09225092250922509,6,6,0,"[""Base.net.sf.zipme.InflaterInputStream:23"", ""Base.net.sf.zipme.InflaterInputStream:24""]",[],5,271
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,4,0.03125,10,10,0,"[""Base.net.sf.zipme.InflaterInputStream:27"", ""Base.net.sf.zipme.InflaterInputStream:28"", ""Base.net.sf.zipme.InflaterInputStream:29""]",[],5,800
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,5,0.03443526170798898,9,9,0,"[""Base.net.sf.zipme.InflaterInputStream:30""]",[],5,726
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,6,0.03546099290780142,8,8,0,"[""Base.net.sf.zipme.InflaterInputStream:31""]",[],5,705
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,7,0.03714710252600297,7,7,0,"[""Base.net.sf.zipme.InflaterInputStream:32"", ""Base.net.sf.zipme.InflaterInputStream:33""]",[],5,673
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,8,0.00940910801656003,13,13,0,"[""Base.net.sf.zipme.StreamManipulator:69""]",[],5,2657
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,9,0.030303030303030304,11,11,0,"[""Extract.net.sf.zipme.ZipInputStream:206"", ""Extract.net.sf.zipme.ZipInputStream:209""]",[],1,29
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,10,inf,1,1,1,"[""Extract.net.sf.zipme.ZipInputStream:212"", ""Extract.net.sf.zipme.ZipInputStream:215"", ""Extract.net.sf.zipme.ZipInputStream:216"", ""Extract.net.sf.zipme.ZipInputStream:219""]","[""Extract.net.sf.zipme.ZipInputStream:216""]",5,0
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,11,2.5,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:222"", ""Extract.net.sf.zipme.ZipInputStream:225""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,12,5.0,2,2,0,"[""Extract.net.sf.zipme.ZipInputStream:228"", ""Extract.net.sf.zipme.ZipInputStream:229"", ""Extract.net.sf.zipme.ZipInputStream:230""]",[],5,5
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,13,0.2976190476190476,5,5,0,"[""Extract.net.sf.zipme.ZipInputStream:30"", ""Extract.net.sf.zipme.ZipInputStream:32""]",[],5,84
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Dstar2,14,2.5,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:304""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,0,0.0015432098765432098,15,15,0,"[""Adler32Checksum.net.sf.zipme.Adler32:11"", ""Adler32Checksum.net.sf.zipme.Adler32:12"", ""Adler32Checksum.net.sf.zipme.Adler32:15"", ""Adler32Checksum.net.sf.zipme.Adler32:16""]",[],2,1291
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,1,0.002066115702479339,13,13,0,"[""Adler32Checksum.net.sf.zipme.Inflater:10"", ""Adler32Checksum.net.sf.zipme.Inflater:11"", ""Adler32Checksum.net.sf.zipme.Inflater:12""]",[],2,963
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,2,0.0024096385542168677,12,12,0,"[""Base.net.sf.zipme.Inflater:340"", ""Base.net.sf.zipme.Inflater:49"", ""Base.net.sf.zipme.Inflater:50"", ""Base.net.sf.zipme.Inflater:51"", ""Base.net.sf.zipme.Inflater:52"", ""Base.net.sf.zipme.Inflater:53"", ""Base.net.sf.zipme.Inflater:54""]",[],5,2070
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,3,0.018115942028985508,7,7,0,"[""Base.net.sf.zipme.InflaterInputStream:23"", ""Base.net.sf.zipme.InflaterInputStream:24""]",[],5,271
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,4,0.006211180124223602,11,11,0,"[""Base.net.sf.zipme.InflaterInputStream:27"", ""Base.net.sf.zipme.InflaterInputStream:28"", ""Base.net.sf.zipme.InflaterInputStream:29""]",[],5,800
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,5,0.006839945280437756,10,10,0,"[""Base.net.sf.zipme.InflaterInputStream:30""]",[],5,726
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,6,0.007042253521126761,9,9,0,"[""Base.net.sf.zipme.InflaterInputStream:31""]",[],5,705
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,7,0.007374631268436578,8,8,0,"[""Base.net.sf.zipme.InflaterInputStream:32"", ""Base.net.sf.zipme.InflaterInputStream:33""]",[],5,673
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,8,0.0018782870022539444,14,14,0,"[""Base.net.sf.zipme.StreamManipulator:69""]",[],5,2657
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,9,0.029411764705882353,6,6,0,"[""Extract.net.sf.zipme.ZipInputStream:206"", ""Extract.net.sf.zipme.ZipInputStream:209""]",[],1,29
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,10,1.0,1,1,1,"[""Extract.net.sf.zipme.ZipInputStream:212"", ""Extract.net.sf.zipme.ZipInputStream:215"", ""Extract.net.sf.zipme.ZipInputStream:216"", ""Extract.net.sf.zipme.ZipInputStream:219""]","[""Extract.net.sf.zipme.ZipInputStream:216""]",5,0
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,11,0.3333333333333333,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:222"", ""Extract.net.sf.zipme.ZipInputStream:225""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,12,0.5,2,2,0,"[""Extract.net.sf.zipme.ZipInputStream:228"", ""Extract.net.sf.zipme.ZipInputStream:229"", ""Extract.net.sf.zipme.ZipInputStream:230""]",[],5,5
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,13,0.056179775280898875,5,5,0,"[""Extract.net.sf.zipme.ZipInputStream:30"", ""Extract.net.sf.zipme.ZipInputStream:32""]",[],5,84
+zipme,1,_MultipleBugs_.NOB_1.ID_196,Jaccard,14,0.3333333333333333,3,4,0,"[""Extract.net.sf.zipme.ZipInputStream:304""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,0,0.0,9,15,0,"[""Adler32Checksum.net.sf.zipme.Adler32:11"", ""Adler32Checksum.net.sf.zipme.Adler32:12"", ""Adler32Checksum.net.sf.zipme.Adler32:15"", ""Adler32Checksum.net.sf.zipme.Adler32:16""]",[],2,1291
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,1,0.0,9,15,0,"[""Adler32Checksum.net.sf.zipme.Inflater:10"", ""Adler32Checksum.net.sf.zipme.Inflater:11"", ""Adler32Checksum.net.sf.zipme.Inflater:12""]",[],2,963
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,2,0.0,9,15,0,"[""Base.net.sf.zipme.Inflater:340"", ""Base.net.sf.zipme.Inflater:49"", ""Base.net.sf.zipme.Inflater:50"", ""Base.net.sf.zipme.Inflater:51"", ""Base.net.sf.zipme.Inflater:52"", ""Base.net.sf.zipme.Inflater:53"", ""Base.net.sf.zipme.Inflater:54""]",[],5,2070
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,3,0.001953125,7,8,0,"[""Base.net.sf.zipme.InflaterInputStream:23"", ""Base.net.sf.zipme.InflaterInputStream:24""]",[],5,271
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,4,0.001953125,7,8,0,"[""Base.net.sf.zipme.InflaterInputStream:27"", ""Base.net.sf.zipme.InflaterInputStream:28"", ""Base.net.sf.zipme.InflaterInputStream:29""]",[],5,800
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,5,0.0,9,15,0,"[""Base.net.sf.zipme.InflaterInputStream:30""]",[],5,726
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,6,0.0,9,15,0,"[""Base.net.sf.zipme.InflaterInputStream:31""]",[],5,705
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,7,0.0,9,15,0,"[""Base.net.sf.zipme.InflaterInputStream:32"", ""Base.net.sf.zipme.InflaterInputStream:33""]",[],5,673
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,8,0.0,9,15,0,"[""Base.net.sf.zipme.StreamManipulator:69""]",[],5,2657
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,9,0.015625,3,3,0,"[""Extract.net.sf.zipme.ZipInputStream:206"", ""Extract.net.sf.zipme.ZipInputStream:209""]",[],1,29
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,10,1.0,1,1,1,"[""Extract.net.sf.zipme.ZipInputStream:212"", ""Extract.net.sf.zipme.ZipInputStream:215"", ""Extract.net.sf.zipme.ZipInputStream:216"", ""Extract.net.sf.zipme.ZipInputStream:219""]","[""Extract.net.sf.zipme.ZipInputStream:216""]",5,0
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,11,0.01171875,4,4,0,"[""Extract.net.sf.zipme.ZipInputStream:222"", ""Extract.net.sf.zipme.ZipInputStream:225""]",[],5,10
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,12,0.03125,2,2,0,"[""Extract.net.sf.zipme.ZipInputStream:228"", ""Extract.net.sf.zipme.ZipInputStream:229"", ""Extract.net.sf.zipme.ZipInputStream:230""]",[],5,5
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,13,0.009765625,5,6,0,"[""Extract.net.sf.zipme.ZipInputStream:30"", ""Extract.net.sf.zipme.ZipInputStream:32""]",[],5,84
+zipme,1,_MultipleBugs_.NOB_1.ID_196,JBI-FPPD-archived,14,0.009765625,5,6,0,"[""Extract.net.sf.zipme.ZipInputStream:304""]",[],5,10

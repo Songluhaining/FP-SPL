@@ -1,0 +1,417 @@
+﻿system,stratum,version,method,group,score,best_rank,worst_rank,faulty,statements,faulty_statements,failed_hits,passed_hits
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,0,0.00537109375,22,23,0,"[""BackOut.ExamDataBaseImpl:21"", ""BackOut.ExamDataBaseImpl:29""]",[],7,87
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,1,0.00146484375,30,30,0,"[""BackOut.ExamDataBaseImpl:30""]",[],7,76
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,2,0.00439453125,24,24,0,"[""BackOut.ExamDataBaseImpl:32""]",[],1,30
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,3,0.0029296875,26,27,0,"[""BackOut.ExamDataBaseImpl:35""]",[],7,52
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,4,0.00537109375,22,23,0,"[""BackOut.ExamDataBaseImpl:4"", ""BackOut.ExamDataBaseImpl:6""]",[],1,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,5,0.015625,8,10,0,"[""BackOutStatistics.ExamDataBaseImpl:13"", ""BackOutStatistics.ExamDataBaseImpl:4"", ""BackOutStatistics.ExamDataBaseImpl:5""]",[],4,31
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,6,0.0087890625,14,14,0,"[""BackOutStatistics.ExamDataBaseImpl:14"", ""BackOutStatistics.ExamDataBaseImpl:18""]",[],4,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,7,0.0068359375,16,18,0,"[""BackOutStatistics.ExamDataBaseImpl:15""]",[],4,17
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,8,0.015625,8,10,0,"[""BonusPoints.ExamDataBaseImpl:16"", ""BonusPoints.ExamDataBaseImpl:17""]",[],1,13
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,9,0.02392578125,7,7,0,"[""BonusPoints.ExamDataBaseImpl:18"", ""BonusPoints.ExamDataBaseImpl:19""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,10,0.08349609375,5,5,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:10"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:13""]",[],7,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,11,0.92431640625,1,1,1,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:16"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:17"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]","[""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]",7,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,12,0.005859375,21,21,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:25""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,13,0.00927734375,13,13,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:45"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:48""]",[],4,8
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,14,0.02734375,6,6,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:51"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:52"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:53"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:60""]",[],4,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,15,0.015625,8,10,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:54"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:55""]",[],3,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,16,0.0068359375,16,18,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:56""]",[],1,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,17,0.001953125,28,29,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:61""]",[],1,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,18,0.0009765625,31,36,0,"[""BonusPointsStatistics.ExamDataBaseImpl:10"", ""BonusPointsStatistics.ExamDataBaseImpl:13""]",[],2,11
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,19,0.00634765625,19,20,0,"[""BonusPointsStatistics.ExamDataBaseImpl:16"", ""BonusPointsStatistics.ExamDataBaseImpl:17"", ""BonusPointsStatistics.ExamDataBaseImpl:18"", ""BonusPointsStatistics.ExamDataBaseImpl:25""]",[],2,7
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,20,0.00830078125,15,15,0,"[""BonusPointsStatistics.ExamDataBaseImpl:19"", ""BonusPointsStatistics.ExamDataBaseImpl:20""]",[],2,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,21,0.0009765625,31,36,0,"[""BonusPointsStatistics.ExamDataBaseImpl:21""]",[],1,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,22,0.33447265625,4,4,1,"[""BonusPointsStatistics.ExamDataBaseImpl:28"", ""BonusPointsStatistics.ExamDataBaseImpl:31""]","[""BonusPointsStatistics.ExamDataBaseImpl:31""]",12,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,23,0.693359375,2,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:32""]",[],10,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,24,0.6884765625,3,3,0,"[""BonusPointsStatistics.ExamDataBaseImpl:34"", ""BonusPointsStatistics.ExamDataBaseImpl:35"", ""BonusPointsStatistics.ExamDataBaseImpl:36"", ""BonusPointsStatistics.ExamDataBaseImpl:37"", ""BonusPointsStatistics.ExamDataBaseImpl:38"", ""BonusPointsStatistics.ExamDataBaseImpl:39"", ""BonusPointsStatistics.ExamDataBaseImpl:42""]",[],2,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,25,0.001953125,28,29,0,"[""BonusPointsStatistics.ExamDataBaseImpl:45"", ""BonusPointsStatistics.ExamDataBaseImpl:48""]",[],1,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,26,0.01171875,12,12,0,"[""BonusPointsStatistics.ExamDataBaseImpl:51"", ""BonusPointsStatistics.ExamDataBaseImpl:52"", ""BonusPointsStatistics.ExamDataBaseImpl:53"", ""BonusPointsStatistics.ExamDataBaseImpl:60"", ""BonusPointsStatistics.ExamDataBaseImpl:61""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,27,0.00341796875,25,25,0,"[""BonusPointsStatistics.ExamDataBaseImpl:54"", ""BonusPointsStatistics.ExamDataBaseImpl:55""]",[],1,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,28,0.0009765625,31,36,0,"[""ExamDB.ExamDataBase:69"", ""ExamDB.ExamDataBase:71"", ""ExamDB.ExamDataBase:76""]",[],8,104
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,29,0.0,44,52,0,"[""ExamDB.ExamDataBaseException:4"", ""ExamDB.ExamDataBaseException:5""]",[],10,298
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,30,0.00048828125,37,43,0,"[""ExamDB.ExamDataBaseImpl:100"", ""ExamDB.ExamDataBaseImpl:103""]",[],1,147
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,31,0.00048828125,37,43,0,"[""ExamDB.ExamDataBaseImpl:107"", ""ExamDB.ExamDataBaseImpl:116""]",[],1,107
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,32,0.00048828125,37,43,0,"[""ExamDB.ExamDataBaseImpl:117""]",[],1,97
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,33,0.0,44,52,0,"[""ExamDB.ExamDataBaseImpl:123""]",[],1,82
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,34,0.0,44,52,0,"[""ExamDB.ExamDataBaseImpl:127"", ""ExamDB.ExamDataBaseImpl:131""]",[],1,91
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,35,0.00048828125,37,43,0,"[""ExamDB.ExamDataBaseImpl:138"", ""ExamDB.ExamDataBaseImpl:139""]",[],3,77
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,36,0.00048828125,37,43,0,"[""ExamDB.ExamDataBaseImpl:142""]",[],3,58
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,37,0.0009765625,31,36,0,"[""ExamDB.ExamDataBaseImpl:191"", ""ExamDB.ExamDataBaseImpl:192""]",[],2,65
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,38,0.0009765625,31,36,0,"[""ExamDB.ExamDataBaseImpl:203"", ""ExamDB.ExamDataBaseImpl:211""]",[],12,69
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,39,0.0,44,52,0,"[""ExamDB.ExamDataBaseImpl:212""]",[],12,54
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,40,0.0,44,52,0,"[""ExamDB.ExamDataBaseImpl:213""]",[],2,20
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,41,0.00048828125,37,43,0,"[""ExamDB.ExamDataBaseImpl:216""]",[],10,35
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,42,0.0,44,52,0,"[""ExamDB.ExamDataBaseImpl:4"", ""ExamDB.ExamDataBaseImpl:5"", ""ExamDB.ExamDataBaseImpl:6"", ""ExamDB.ExamDataBaseImpl:7"", ""ExamDB.ExamDataBaseImpl:8""]",[],19,1023
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,43,0.0,44,52,0,"[""ExamDB.ExamDataBaseImpl:49"", ""ExamDB.ExamDataBaseImpl:57""]",[],6,459
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,44,0.0,44,52,0,"[""ExamDB.ExamDataBaseImpl:58""]",[],6,370
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,45,0.0,44,52,0,"[""ExamDB.ExamDataBaseImpl:59""]",[],6,238
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,46,0.0009765625,31,36,0,"[""ExamDB.ExamDataBaseImpl:85"", ""ExamDB.ExamDataBaseImpl:89""]",[],1,75
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,47,0.0029296875,26,27,0,"[""ExamDB.ExamDataBaseImpl:94"", ""ExamDB.ExamDataBaseImpl:95"", ""ExamDB.ExamDataBaseImpl:96""]",[],1,19
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,48,0.00048828125,37,43,0,"[""ExamDB.Student:16"", ""ExamDB.Student:17"", ""ExamDB.Student:18"", ""ExamDB.Student:19""]",[],16,389
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,49,0.0146484375,11,11,0,"[""Statistics.ExamDataBaseImpl:13"", ""Statistics.ExamDataBaseImpl:4"", ""Statistics.ExamDataBaseImpl:5""]",[],1,25
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,50,0.00634765625,19,20,0,"[""Statistics.ExamDataBaseImpl:14"", ""Statistics.ExamDataBaseImpl:18""]",[],1,23
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD,51,0.0068359375,16,18,0,"[""Statistics.ExamDataBaseImpl:15""]",[],1,16
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,0,0.16563698349810535,18,18,0,"[""BackOut.ExamDataBaseImpl:21"", ""BackOut.ExamDataBaseImpl:29""]",[],7,87
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,1,0.17627153780805765,15,15,0,"[""BackOut.ExamDataBaseImpl:30""]",[],7,76
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,2,0.041204282171516456,46,46,0,"[""BackOut.ExamDataBaseImpl:32""]",[],1,30
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,3,0.2090716918813246,12,12,0,"[""BackOut.ExamDataBaseImpl:35""]",[],7,52
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,4,0.043355498476206,45,45,0,"[""BackOut.ExamDataBaseImpl:4"", ""BackOut.ExamDataBaseImpl:6""]",[],1,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,5,0.15511334686589626,20,20,0,"[""BackOutStatistics.ExamDataBaseImpl:13"", ""BackOutStatistics.ExamDataBaseImpl:4"", ""BackOutStatistics.ExamDataBaseImpl:5""]",[],4,31
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,6,0.16481712868606582,19,19,0,"[""BackOutStatistics.ExamDataBaseImpl:14"", ""BackOutStatistics.ExamDataBaseImpl:18""]",[],4,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,7,0.20025046972870356,13,13,0,"[""BackOutStatistics.ExamDataBaseImpl:15""]",[],4,17
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,8,0.06131393394849658,39,39,0,"[""BonusPoints.ExamDataBaseImpl:16"", ""BonusPoints.ExamDataBaseImpl:17""]",[],1,13
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,9,0.086710996952412,32,34,0,"[""BonusPoints.ExamDataBaseImpl:18"", ""BonusPoints.ExamDataBaseImpl:19""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,10,0.4014775342734831,4,4,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:10"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:13""]",[],7,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,11,0.44539933408304444,3,3,1,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:16"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:17"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]","[""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]",7,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,12,0.086710996952412,32,34,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:25""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,13,0.26490647141300877,11,11,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:45"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:48""]",[],4,8
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,14,0.3244428422615251,7,8,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:51"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:52"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:53"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:60""]",[],4,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,15,0.28097574347450816,10,10,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:54"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:55""]",[],3,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,16,0.11470786693528089,26,26,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:56""]",[],1,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,17,0.10259783520851541,27,27,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:61""]",[],1,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,18,0.12725695259515554,25,25,0,"[""BonusPointsStatistics.ExamDataBaseImpl:10"", ""BonusPointsStatistics.ExamDataBaseImpl:13""]",[],2,11
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,19,0.1529438225803745,21,21,0,"[""BonusPointsStatistics.ExamDataBaseImpl:16"", ""BonusPointsStatistics.ExamDataBaseImpl:17"", ""BonusPointsStatistics.ExamDataBaseImpl:18"", ""BonusPointsStatistics.ExamDataBaseImpl:25""]",[],2,7
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,20,0.173421993904824,16,17,0,"[""BonusPointsStatistics.ExamDataBaseImpl:19"", ""BonusPointsStatistics.ExamDataBaseImpl:20""]",[],2,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,21,0.13245323570650439,23,23,0,"[""BonusPointsStatistics.ExamDataBaseImpl:21""]",[],1,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,22,0.735767207381959,1,1,1,"[""BonusPointsStatistics.ExamDataBaseImpl:28"", ""BonusPointsStatistics.ExamDataBaseImpl:31""]","[""BonusPointsStatistics.ExamDataBaseImpl:31""]",12,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,23,0.7254762501100116,2,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:32""]",[],10,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,24,0.3244428422615251,7,8,0,"[""BonusPointsStatistics.ExamDataBaseImpl:34"", ""BonusPointsStatistics.ExamDataBaseImpl:35"", ""BonusPointsStatistics.ExamDataBaseImpl:36"", ""BonusPointsStatistics.ExamDataBaseImpl:37"", ""BonusPointsStatistics.ExamDataBaseImpl:38"", ""BonusPointsStatistics.ExamDataBaseImpl:39"", ""BonusPointsStatistics.ExamDataBaseImpl:42""]",[],2,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,25,0.07254762501100116,36,36,0,"[""BonusPointsStatistics.ExamDataBaseImpl:45"", ""BonusPointsStatistics.ExamDataBaseImpl:48""]",[],1,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,26,0.086710996952412,32,34,0,"[""BonusPointsStatistics.ExamDataBaseImpl:51"", ""BonusPointsStatistics.ExamDataBaseImpl:52"", ""BonusPointsStatistics.ExamDataBaseImpl:53"", ""BonusPointsStatistics.ExamDataBaseImpl:60"", ""BonusPointsStatistics.ExamDataBaseImpl:61""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,27,0.0936585811581694,29,29,0,"[""BonusPointsStatistics.ExamDataBaseImpl:54"", ""BonusPointsStatistics.ExamDataBaseImpl:55""]",[],1,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,28,0.173421993904824,16,17,0,"[""ExamDB.ExamDataBase:69"", ""ExamDB.ExamDataBase:71"", ""ExamDB.ExamDataBase:76""]",[],8,104
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,29,0.13072174640400053,24,24,0,"[""ExamDB.ExamDataBaseException:4"", ""ExamDB.ExamDataBaseException:5""]",[],10,298
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,30,0.018857857160117855,52,52,0,"[""ExamDB.ExamDataBaseImpl:100"", ""ExamDB.ExamDataBaseImpl:103""]",[],1,147
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,31,0.022075539284417398,51,51,0,"[""ExamDB.ExamDataBaseImpl:107"", ""ExamDB.ExamDataBaseImpl:116""]",[],1,107
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,32,0.023174488732966077,50,50,0,"[""ExamDB.ExamDataBaseImpl:117""]",[],1,97
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,33,0.025181648258293953,48,48,0,"[""ExamDB.ExamDataBaseImpl:123""]",[],1,82
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,34,0.023918243661746993,49,49,0,"[""ExamDB.ExamDataBaseImpl:127"", ""ExamDB.ExamDataBaseImpl:131""]",[],1,91
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,35,0.07694837640638656,35,35,0,"[""ExamDB.ExamDataBaseImpl:138"", ""ExamDB.ExamDataBaseImpl:139""]",[],3,77
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,36,0.08812102431690699,30,31,0,"[""ExamDB.ExamDataBaseImpl:142""]",[],3,58
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,37,0.05605518546712105,40,40,0,"[""ExamDB.ExamDataBaseImpl:191"", ""ExamDB.ExamDataBaseImpl:192""]",[],2,65
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,38,0.305887645160749,9,9,0,"[""ExamDB.ExamDataBaseImpl:203"", ""ExamDB.ExamDataBaseImpl:211""]",[],12,69
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,39,0.33886949683494305,6,6,0,"[""ExamDB.ExamDataBaseImpl:212""]",[],12,54
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,40,0.09782319760890369,28,28,0,"[""ExamDB.ExamDataBaseImpl:213""]",[],2,20
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,41,0.3419927840283847,5,5,0,"[""ExamDB.ExamDataBaseImpl:216""]",[],10,35
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,42,0.13503394042676273,22,22,0,"[""ExamDB.ExamDataBaseImpl:4"", ""ExamDB.ExamDataBaseImpl:5"", ""ExamDB.ExamDataBaseImpl:6"", ""ExamDB.ExamDataBaseImpl:7"", ""ExamDB.ExamDataBaseImpl:8""]",[],19,1023
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,43,0.06383339945708577,38,38,0,"[""ExamDB.ExamDataBaseImpl:49"", ""ExamDB.ExamDataBaseImpl:57""]",[],6,459
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,44,0.07098727864204515,37,37,0,"[""ExamDB.ExamDataBaseImpl:58""]",[],6,370
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,45,0.08812102431690699,30,31,0,"[""ExamDB.ExamDataBaseImpl:59""]",[],6,238
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,46,0.02631578947368421,47,47,0,"[""ExamDB.ExamDataBaseImpl:85"", ""ExamDB.ExamDataBaseImpl:89""]",[],1,75
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,47,0.051298917604257706,42,42,0,"[""ExamDB.ExamDataBaseImpl:94"", ""ExamDB.ExamDataBaseImpl:95"", ""ExamDB.ExamDataBaseImpl:96""]",[],1,19
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,48,0.18239615148180516,14,14,0,"[""ExamDB.Student:16"", ""ExamDB.Student:17"", ""ExamDB.Student:18"", ""ExamDB.Student:19""]",[],16,389
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,49,0.04499212706658476,44,44,0,"[""Statistics.ExamDataBaseImpl:13"", ""Statistics.ExamDataBaseImpl:4"", ""Statistics.ExamDataBaseImpl:5""]",[],1,25
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,50,0.0468292905790847,43,43,0,"[""Statistics.ExamDataBaseImpl:14"", ""Statistics.ExamDataBaseImpl:18""]",[],1,23
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Ochiai,51,0.055641488407465724,41,41,0,"[""Statistics.ExamDataBaseImpl:15""]",[],1,16
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,0,0.8159652638610554,29,29,0,"[""BackOut.ExamDataBaseImpl:21"", ""BackOut.ExamDataBaseImpl:29""]",[],7,87
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,1,0.8354040807021543,28,28,0,"[""BackOut.ExamDataBaseImpl:30""]",[],7,76
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,2,0.647495361781076,41,41,0,"[""BackOut.ExamDataBaseImpl:32""]",[],1,30
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,3,0.8812071660454491,24,24,0,"[""BackOut.ExamDataBaseImpl:35""]",[],7,52
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,4,0.6711538461538461,39,39,0,"[""BackOut.ExamDataBaseImpl:4"", ""BackOut.ExamDataBaseImpl:6""]",[],1,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,5,0.8767008582792548,25,25,0,"[""BackOutStatistics.ExamDataBaseImpl:13"", ""BackOutStatistics.ExamDataBaseImpl:4"", ""BackOutStatistics.ExamDataBaseImpl:5""]",[],4,31
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,6,0.8908742820676452,23,23,0,"[""BackOutStatistics.ExamDataBaseImpl:14"", ""BackOutStatistics.ExamDataBaseImpl:18""]",[],4,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,7,0.9283972511638218,15,15,0,"[""BackOutStatistics.ExamDataBaseImpl:15""]",[],4,17
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,8,0.8091190108191654,30,31,0,"[""BonusPoints.ExamDataBaseImpl:16"", ""BonusPoints.ExamDataBaseImpl:17""]",[],1,13
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,9,0.9018087855297158,20,22,0,"[""BonusPoints.ExamDataBaseImpl:18"", ""BonusPoints.ExamDataBaseImpl:19""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,10,0.9772,7,7,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:10"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:13""]",[],7,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,11,0.9846835953244659,4,4,1,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:16"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:17"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]","[""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]",7,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,12,0.9018087855297158,20,22,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:25""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,13,0.9649769585253456,8,9,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:45"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:48""]",[],4,8
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,14,0.9821763602251408,5,6,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:51"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:52"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:53"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:60""]",[],4,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,15,0.9821763602251408,5,6,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:54"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:55""]",[],3,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,16,0.9483695652173914,11,11,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:56""]",[],1,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,17,0.9323241317898486,14,14,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:61""]",[],1,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,18,0.9092488059053409,18,18,0,"[""BonusPointsStatistics.ExamDataBaseImpl:10"", ""BonusPointsStatistics.ExamDataBaseImpl:13""]",[],2,11
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,19,0.9402784014369107,12,13,0,"[""BonusPointsStatistics.ExamDataBaseImpl:16"", ""BonusPointsStatistics.ExamDataBaseImpl:17"", ""BonusPointsStatistics.ExamDataBaseImpl:18"", ""BonusPointsStatistics.ExamDataBaseImpl:25""]",[],2,7
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,20,0.9566011877569667,10,10,0,"[""BonusPointsStatistics.ExamDataBaseImpl:19"", ""BonusPointsStatistics.ExamDataBaseImpl:20""]",[],2,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,21,0.9649769585253456,8,9,0,"[""BonusPointsStatistics.ExamDataBaseImpl:21""]",[],1,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,22,0.9969846056181558,3,3,1,"[""BonusPointsStatistics.ExamDataBaseImpl:28"", ""BonusPointsStatistics.ExamDataBaseImpl:31""]","[""BonusPointsStatistics.ExamDataBaseImpl:31""]",12,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,23,1.0,1,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:32""]",[],10,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,24,1.0,1,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:34"", ""BonusPointsStatistics.ExamDataBaseImpl:35"", ""BonusPointsStatistics.ExamDataBaseImpl:36"", ""BonusPointsStatistics.ExamDataBaseImpl:37"", ""BonusPointsStatistics.ExamDataBaseImpl:38"", ""BonusPointsStatistics.ExamDataBaseImpl:39"", ""BonusPointsStatistics.ExamDataBaseImpl:42""]",[],2,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,25,0.8596059113300493,26,26,0,"[""BonusPointsStatistics.ExamDataBaseImpl:45"", ""BonusPointsStatistics.ExamDataBaseImpl:48""]",[],1,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,26,0.9018087855297158,20,22,0,"[""BonusPointsStatistics.ExamDataBaseImpl:51"", ""BonusPointsStatistics.ExamDataBaseImpl:52"", ""BonusPointsStatistics.ExamDataBaseImpl:53"", ""BonusPointsStatistics.ExamDataBaseImpl:60"", ""BonusPointsStatistics.ExamDataBaseImpl:61""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,27,0.9168126094570929,17,17,0,"[""BonusPointsStatistics.ExamDataBaseImpl:54"", ""BonusPointsStatistics.ExamDataBaseImpl:55""]",[],1,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,28,0.8091190108191654,30,31,0,"[""ExamDB.ExamDataBase:69"", ""ExamDB.ExamDataBase:71"", ""ExamDB.ExamDataBase:76""]",[],8,104
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,29,0.6490205802132407,40,40,0,"[""ExamDB.ExamDataBaseException:4"", ""ExamDB.ExamDataBaseException:5""]",[],10,298
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,30,0.27265625,52,52,0,"[""ExamDB.ExamDataBaseImpl:100"", ""ExamDB.ExamDataBaseImpl:103""]",[],1,147
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,31,0.3399350649350649,51,51,0,"[""ExamDB.ExamDataBaseImpl:107"", ""ExamDB.ExamDataBaseImpl:116""]",[],1,107
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,32,0.36228373702422145,50,50,0,"[""ExamDB.ExamDataBaseImpl:117""]",[],1,97
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,33,0.4019193857965451,48,48,0,"[""ExamDB.ExamDataBaseImpl:123""]",[],1,82
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,34,0.3771613832853026,49,49,0,"[""ExamDB.ExamDataBaseImpl:127"", ""ExamDB.ExamDataBaseImpl:131""]",[],1,91
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,35,0.6822328410078193,38,38,0,"[""ExamDB.ExamDataBaseImpl:138"", ""ExamDB.ExamDataBaseImpl:139""]",[],3,77
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,36,0.7402781051143059,34,34,0,"[""ExamDB.ExamDataBaseImpl:142""]",[],3,58
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,37,0.629017723039952,42,42,0,"[""ExamDB.ExamDataBaseImpl:191"", ""ExamDB.ExamDataBaseImpl:192""]",[],2,65
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,38,0.9055135135135135,19,19,0,"[""ExamDB.ExamDataBaseImpl:203"", ""ExamDB.ExamDataBaseImpl:211""]",[],12,69
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,39,0.9245033112582781,16,16,0,"[""ExamDB.ExamDataBaseImpl:212""]",[],12,54
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,40,0.8464025869037995,27,27,0,"[""ExamDB.ExamDataBaseImpl:213""]",[],2,20
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,41,0.9402784014369107,12,13,0,"[""ExamDB.ExamDataBaseImpl:216""]",[],10,35
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,42,0.5057971014492754,44,44,0,"[""ExamDB.ExamDataBaseImpl:4"", ""ExamDB.ExamDataBaseImpl:5"", ""ExamDB.ExamDataBaseImpl:6"", ""ExamDB.ExamDataBaseImpl:7"", ""ExamDB.ExamDataBaseImpl:8""]",[],19,1023
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,43,0.41871625674865026,47,47,0,"[""ExamDB.ExamDataBaseImpl:49"", ""ExamDB.ExamDataBaseImpl:57""]",[],6,459
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,44,0.4719050480769231,45,45,0,"[""ExamDB.ExamDataBaseImpl:58""]",[],6,370
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,45,0.5814513143280267,43,43,0,"[""ExamDB.ExamDataBaseImpl:59""]",[],6,238
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,46,0.42354368932038833,46,46,0,"[""ExamDB.ExamDataBaseImpl:85"", ""ExamDB.ExamDataBaseImpl:89""]",[],1,75
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,47,0.7436079545454546,33,33,0,"[""ExamDB.ExamDataBaseImpl:94"", ""ExamDB.ExamDataBaseImpl:95"", ""ExamDB.ExamDataBaseImpl:96""]",[],1,19
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,48,0.6938657167709067,36,36,0,"[""ExamDB.Student:16"", ""ExamDB.Student:17"", ""ExamDB.Student:18"", ""ExamDB.Student:19""]",[],16,389
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,49,0.687910643889619,37,37,0,"[""Statistics.ExamDataBaseImpl:13"", ""Statistics.ExamDataBaseImpl:4"", ""Statistics.ExamDataBaseImpl:5""]",[],1,25
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,50,0.7055256064690026,35,35,0,"[""Statistics.ExamDataBaseImpl:14"", ""Statistics.ExamDataBaseImpl:18""]",[],1,23
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Tarantula,51,0.774981495188749,32,32,0,"[""Statistics.ExamDataBaseImpl:15""]",[],1,16
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,0,6.916984732824427,14,14,0,"[""BackOut.ExamDataBaseImpl:21"", ""BackOut.ExamDataBaseImpl:29""]",[],7,87
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,1,6.927480916030534,13,13,0,"[""BackOut.ExamDataBaseImpl:30""]",[],7,76
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,2,0.9713740458015268,46,46,0,"[""BackOut.ExamDataBaseImpl:32""]",[],1,30
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,3,6.950381679389313,12,12,0,"[""BackOut.ExamDataBaseImpl:35""]",[],7,52
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,4,0.9742366412213741,45,45,0,"[""BackOut.ExamDataBaseImpl:4"", ""BackOut.ExamDataBaseImpl:6""]",[],1,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,5,3.970419847328244,22,22,0,"[""BackOutStatistics.ExamDataBaseImpl:13"", ""BackOutStatistics.ExamDataBaseImpl:4"", ""BackOutStatistics.ExamDataBaseImpl:5""]",[],4,31
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,6,3.974236641221374,21,21,0,"[""BackOutStatistics.ExamDataBaseImpl:14"", ""BackOutStatistics.ExamDataBaseImpl:18""]",[],4,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,7,3.9837786259541983,20,20,0,"[""BackOutStatistics.ExamDataBaseImpl:15""]",[],4,17
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,8,0.9875954198473282,40,40,0,"[""BonusPoints.ExamDataBaseImpl:16"", ""BonusPoints.ExamDataBaseImpl:17""]",[],1,13
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,9,0.9942748091603053,36,38,0,"[""BonusPoints.ExamDataBaseImpl:18"", ""BonusPoints.ExamDataBaseImpl:19""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,10,6.991412213740458,11,11,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:10"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:13""]",[],7,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,11,6.994274809160306,10,10,1,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:16"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:17"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]","[""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]",7,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,12,0.9942748091603053,36,38,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:25""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,13,3.9923664122137406,19,19,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:45"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:48""]",[],4,8
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,14,3.99618320610687,18,18,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:51"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:52"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:53"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:60""]",[],4,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,15,2.997137404580153,23,23,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:54"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:55""]",[],3,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,16,0.9971374045801527,33,33,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:56""]",[],1,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,17,0.9961832061068703,34,34,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:61""]",[],1,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,18,1.9895038167938932,29,29,0,"[""BonusPointsStatistics.ExamDataBaseImpl:10"", ""BonusPointsStatistics.ExamDataBaseImpl:13""]",[],2,11
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,19,1.993320610687023,28,28,0,"[""BonusPointsStatistics.ExamDataBaseImpl:16"", ""BonusPointsStatistics.ExamDataBaseImpl:17"", ""BonusPointsStatistics.ExamDataBaseImpl:18"", ""BonusPointsStatistics.ExamDataBaseImpl:25""]",[],2,7
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,20,1.9952290076335877,27,27,0,"[""BonusPointsStatistics.ExamDataBaseImpl:19"", ""BonusPointsStatistics.ExamDataBaseImpl:20""]",[],2,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,21,0.9980916030534351,32,32,0,"[""BonusPointsStatistics.ExamDataBaseImpl:21""]",[],1,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,22,11.998091603053435,3,3,1,"[""BonusPointsStatistics.ExamDataBaseImpl:28"", ""BonusPointsStatistics.ExamDataBaseImpl:31""]","[""BonusPointsStatistics.ExamDataBaseImpl:31""]",12,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,23,10.0,6,6,0,"[""BonusPointsStatistics.ExamDataBaseImpl:32""]",[],10,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,24,2.0,26,26,0,"[""BonusPointsStatistics.ExamDataBaseImpl:34"", ""BonusPointsStatistics.ExamDataBaseImpl:35"", ""BonusPointsStatistics.ExamDataBaseImpl:36"", ""BonusPointsStatistics.ExamDataBaseImpl:37"", ""BonusPointsStatistics.ExamDataBaseImpl:38"", ""BonusPointsStatistics.ExamDataBaseImpl:39"", ""BonusPointsStatistics.ExamDataBaseImpl:42""]",[],2,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,25,0.9914122137404581,39,39,0,"[""BonusPointsStatistics.ExamDataBaseImpl:45"", ""BonusPointsStatistics.ExamDataBaseImpl:48""]",[],1,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,26,0.9942748091603053,36,38,0,"[""BonusPointsStatistics.ExamDataBaseImpl:51"", ""BonusPointsStatistics.ExamDataBaseImpl:52"", ""BonusPointsStatistics.ExamDataBaseImpl:53"", ""BonusPointsStatistics.ExamDataBaseImpl:60"", ""BonusPointsStatistics.ExamDataBaseImpl:61""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,27,0.9952290076335878,35,35,0,"[""BonusPointsStatistics.ExamDataBaseImpl:54"", ""BonusPointsStatistics.ExamDataBaseImpl:55""]",[],1,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,28,7.900763358778626,9,9,0,"[""ExamDB.ExamDataBase:69"", ""ExamDB.ExamDataBase:71"", ""ExamDB.ExamDataBase:76""]",[],8,104
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,29,9.715648854961833,8,8,0,"[""ExamDB.ExamDataBaseException:4"", ""ExamDB.ExamDataBaseException:5""]",[],10,298
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,30,0.8597328244274809,52,52,0,"[""ExamDB.ExamDataBaseImpl:100"", ""ExamDB.ExamDataBaseImpl:103""]",[],1,147
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,31,0.8979007633587787,51,51,0,"[""ExamDB.ExamDataBaseImpl:107"", ""ExamDB.ExamDataBaseImpl:116""]",[],1,107
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,32,0.9074427480916031,50,50,0,"[""ExamDB.ExamDataBaseImpl:117""]",[],1,97
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,33,0.9217557251908397,48,48,0,"[""ExamDB.ExamDataBaseImpl:123""]",[],1,82
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,34,0.9131679389312977,49,49,0,"[""ExamDB.ExamDataBaseImpl:127"", ""ExamDB.ExamDataBaseImpl:131""]",[],1,91
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,35,2.926526717557252,25,25,0,"[""ExamDB.ExamDataBaseImpl:138"", ""ExamDB.ExamDataBaseImpl:139""]",[],3,77
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,36,2.9446564885496183,24,24,0,"[""ExamDB.ExamDataBaseImpl:142""]",[],3,58
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,37,1.9379770992366412,31,31,0,"[""ExamDB.ExamDataBaseImpl:191"", ""ExamDB.ExamDataBaseImpl:192""]",[],2,65
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,38,11.93416030534351,5,5,0,"[""ExamDB.ExamDataBaseImpl:203"", ""ExamDB.ExamDataBaseImpl:211""]",[],12,69
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,39,11.948473282442748,4,4,0,"[""ExamDB.ExamDataBaseImpl:212""]",[],12,54
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,40,1.9809160305343512,30,30,0,"[""ExamDB.ExamDataBaseImpl:213""]",[],2,20
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,41,9.966603053435115,7,7,0,"[""ExamDB.ExamDataBaseImpl:216""]",[],10,35
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,42,18.02385496183206,1,1,0,"[""ExamDB.ExamDataBaseImpl:4"", ""ExamDB.ExamDataBaseImpl:5"", ""ExamDB.ExamDataBaseImpl:6"", ""ExamDB.ExamDataBaseImpl:7"", ""ExamDB.ExamDataBaseImpl:8""]",[],19,1023
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,43,5.562022900763359,17,17,0,"[""ExamDB.ExamDataBaseImpl:49"", ""ExamDB.ExamDataBaseImpl:57""]",[],6,459
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,44,5.646946564885496,16,16,0,"[""ExamDB.ExamDataBaseImpl:58""]",[],6,370
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,45,5.772900763358779,15,15,0,"[""ExamDB.ExamDataBaseImpl:59""]",[],6,238
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,46,0.9284351145038168,47,47,0,"[""ExamDB.ExamDataBaseImpl:85"", ""ExamDB.ExamDataBaseImpl:89""]",[],1,75
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,47,0.9818702290076335,42,42,0,"[""ExamDB.ExamDataBaseImpl:94"", ""ExamDB.ExamDataBaseImpl:95"", ""ExamDB.ExamDataBaseImpl:96""]",[],1,19
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,48,15.62881679389313,2,2,0,"[""ExamDB.Student:16"", ""ExamDB.Student:17"", ""ExamDB.Student:18"", ""ExamDB.Student:19""]",[],16,389
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,49,0.976145038167939,44,44,0,"[""Statistics.ExamDataBaseImpl:13"", ""Statistics.ExamDataBaseImpl:4"", ""Statistics.ExamDataBaseImpl:5""]",[],1,25
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,50,0.9780534351145038,43,43,0,"[""Statistics.ExamDataBaseImpl:14"", ""Statistics.ExamDataBaseImpl:18""]",[],1,23
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Op2,51,0.9847328244274809,41,41,0,"[""Statistics.ExamDataBaseImpl:15""]",[],1,16
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,0,0.07446808510638298,29,29,0,"[""BackOut.ExamDataBaseImpl:21"", ""BackOut.ExamDataBaseImpl:29""]",[],7,87
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,1,0.08433734939759036,28,28,0,"[""BackOut.ExamDataBaseImpl:30""]",[],7,76
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,2,0.03225806451612903,41,41,0,"[""BackOut.ExamDataBaseImpl:32""]",[],1,30
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,3,0.11864406779661017,24,24,0,"[""BackOut.ExamDataBaseImpl:35""]",[],7,52
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,4,0.03571428571428571,39,39,0,"[""BackOut.ExamDataBaseImpl:4"", ""BackOut.ExamDataBaseImpl:6""]",[],1,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,5,0.11428571428571428,25,25,0,"[""BackOutStatistics.ExamDataBaseImpl:13"", ""BackOutStatistics.ExamDataBaseImpl:4"", ""BackOutStatistics.ExamDataBaseImpl:5""]",[],4,31
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,6,0.12903225806451613,23,23,0,"[""BackOutStatistics.ExamDataBaseImpl:14"", ""BackOutStatistics.ExamDataBaseImpl:18""]",[],4,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,7,0.19047619047619047,15,15,0,"[""BackOutStatistics.ExamDataBaseImpl:15""]",[],4,17
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,8,0.07142857142857142,30,31,0,"[""BonusPoints.ExamDataBaseImpl:16"", ""BonusPoints.ExamDataBaseImpl:17""]",[],1,13
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,9,0.14285714285714285,20,22,0,"[""BonusPoints.ExamDataBaseImpl:18"", ""BonusPoints.ExamDataBaseImpl:19""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,10,0.4375,7,7,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:10"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:13""]",[],7,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,11,0.5384615384615384,4,4,1,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:16"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:17"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]","[""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]",7,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,12,0.14285714285714285,20,22,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:25""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,13,0.3333333333333333,8,9,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:45"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:48""]",[],4,8
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,14,0.5,5,6,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:51"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:52"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:53"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:60""]",[],4,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,15,0.5,5,6,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:54"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:55""]",[],3,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,16,0.25,11,11,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:56""]",[],1,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,17,0.2,14,14,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:61""]",[],1,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,18,0.15384615384615385,18,18,0,"[""BonusPointsStatistics.ExamDataBaseImpl:10"", ""BonusPointsStatistics.ExamDataBaseImpl:13""]",[],2,11
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,19,0.2222222222222222,12,13,0,"[""BonusPointsStatistics.ExamDataBaseImpl:16"", ""BonusPointsStatistics.ExamDataBaseImpl:17"", ""BonusPointsStatistics.ExamDataBaseImpl:18"", ""BonusPointsStatistics.ExamDataBaseImpl:25""]",[],2,7
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,20,0.2857142857142857,10,10,0,"[""BonusPointsStatistics.ExamDataBaseImpl:19"", ""BonusPointsStatistics.ExamDataBaseImpl:20""]",[],2,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,21,0.3333333333333333,8,9,0,"[""BonusPointsStatistics.ExamDataBaseImpl:21""]",[],1,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,22,0.8571428571428571,3,3,1,"[""BonusPointsStatistics.ExamDataBaseImpl:28"", ""BonusPointsStatistics.ExamDataBaseImpl:31""]","[""BonusPointsStatistics.ExamDataBaseImpl:31""]",12,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,23,1.0,1,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:32""]",[],10,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,24,1.0,1,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:34"", ""BonusPointsStatistics.ExamDataBaseImpl:35"", ""BonusPointsStatistics.ExamDataBaseImpl:36"", ""BonusPointsStatistics.ExamDataBaseImpl:37"", ""BonusPointsStatistics.ExamDataBaseImpl:38"", ""BonusPointsStatistics.ExamDataBaseImpl:39"", ""BonusPointsStatistics.ExamDataBaseImpl:42""]",[],2,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,25,0.1,26,26,0,"[""BonusPointsStatistics.ExamDataBaseImpl:45"", ""BonusPointsStatistics.ExamDataBaseImpl:48""]",[],1,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,26,0.14285714285714285,20,22,0,"[""BonusPointsStatistics.ExamDataBaseImpl:51"", ""BonusPointsStatistics.ExamDataBaseImpl:52"", ""BonusPointsStatistics.ExamDataBaseImpl:53"", ""BonusPointsStatistics.ExamDataBaseImpl:60"", ""BonusPointsStatistics.ExamDataBaseImpl:61""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,27,0.16666666666666666,17,17,0,"[""BonusPointsStatistics.ExamDataBaseImpl:54"", ""BonusPointsStatistics.ExamDataBaseImpl:55""]",[],1,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,28,0.07142857142857142,30,31,0,"[""ExamDB.ExamDataBase:69"", ""ExamDB.ExamDataBase:71"", ""ExamDB.ExamDataBase:76""]",[],8,104
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,29,0.032467532467532464,40,40,0,"[""ExamDB.ExamDataBaseException:4"", ""ExamDB.ExamDataBaseException:5""]",[],10,298
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,30,0.006756756756756757,52,52,0,"[""ExamDB.ExamDataBaseImpl:100"", ""ExamDB.ExamDataBaseImpl:103""]",[],1,147
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,31,0.009259259259259259,51,51,0,"[""ExamDB.ExamDataBaseImpl:107"", ""ExamDB.ExamDataBaseImpl:116""]",[],1,107
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,32,0.01020408163265306,50,50,0,"[""ExamDB.ExamDataBaseImpl:117""]",[],1,97
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,33,0.012048192771084338,48,48,0,"[""ExamDB.ExamDataBaseImpl:123""]",[],1,82
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,34,0.010869565217391304,49,49,0,"[""ExamDB.ExamDataBaseImpl:127"", ""ExamDB.ExamDataBaseImpl:131""]",[],1,91
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,35,0.0375,38,38,0,"[""ExamDB.ExamDataBaseImpl:138"", ""ExamDB.ExamDataBaseImpl:139""]",[],3,77
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,36,0.04918032786885246,34,34,0,"[""ExamDB.ExamDataBaseImpl:142""]",[],3,58
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,37,0.029850746268656716,42,42,0,"[""ExamDB.ExamDataBaseImpl:191"", ""ExamDB.ExamDataBaseImpl:192""]",[],2,65
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,38,0.14814814814814814,19,19,0,"[""ExamDB.ExamDataBaseImpl:203"", ""ExamDB.ExamDataBaseImpl:211""]",[],12,69
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,39,0.18181818181818182,16,16,0,"[""ExamDB.ExamDataBaseImpl:212""]",[],12,54
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,40,0.09090909090909091,27,27,0,"[""ExamDB.ExamDataBaseImpl:213""]",[],2,20
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,41,0.2222222222222222,12,13,0,"[""ExamDB.ExamDataBaseImpl:216""]",[],10,35
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,42,0.018234165067178502,44,44,0,"[""ExamDB.ExamDataBaseImpl:4"", ""ExamDB.ExamDataBaseImpl:5"", ""ExamDB.ExamDataBaseImpl:6"", ""ExamDB.ExamDataBaseImpl:7"", ""ExamDB.ExamDataBaseImpl:8""]",[],19,1023
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,43,0.012903225806451613,47,47,0,"[""ExamDB.ExamDataBaseImpl:49"", ""ExamDB.ExamDataBaseImpl:57""]",[],6,459
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,44,0.015957446808510637,45,45,0,"[""ExamDB.ExamDataBaseImpl:58""]",[],6,370
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,45,0.02459016393442623,43,43,0,"[""ExamDB.ExamDataBaseImpl:59""]",[],6,238
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,46,0.013157894736842105,46,46,0,"[""ExamDB.ExamDataBaseImpl:85"", ""ExamDB.ExamDataBaseImpl:89""]",[],1,75
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,47,0.05,33,33,0,"[""ExamDB.ExamDataBaseImpl:94"", ""ExamDB.ExamDataBaseImpl:95"", ""ExamDB.ExamDataBaseImpl:96""]",[],1,19
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,48,0.03950617283950617,36,36,0,"[""ExamDB.Student:16"", ""ExamDB.Student:17"", ""ExamDB.Student:18"", ""ExamDB.Student:19""]",[],16,389
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,49,0.038461538461538464,37,37,0,"[""Statistics.ExamDataBaseImpl:13"", ""Statistics.ExamDataBaseImpl:4"", ""Statistics.ExamDataBaseImpl:5""]",[],1,25
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,50,0.041666666666666664,35,35,0,"[""Statistics.ExamDataBaseImpl:14"", ""Statistics.ExamDataBaseImpl:18""]",[],1,23
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Barinel,51,0.058823529411764705,32,32,0,"[""Statistics.ExamDataBaseImpl:15""]",[],1,16
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,0,0.494949494949495,15,15,0,"[""BackOut.ExamDataBaseImpl:21"", ""BackOut.ExamDataBaseImpl:29""]",[],7,87
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,1,0.5568181818181818,12,12,0,"[""BackOut.ExamDataBaseImpl:30""]",[],7,76
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,2,0.020833333333333332,46,46,0,"[""BackOut.ExamDataBaseImpl:32""]",[],1,30
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,3,0.765625,9,9,0,"[""BackOut.ExamDataBaseImpl:35""]",[],7,52
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,4,0.022222222222222223,45,45,0,"[""BackOut.ExamDataBaseImpl:4"", ""BackOut.ExamDataBaseImpl:6""]",[],1,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,5,0.34782608695652173,19,19,0,"[""BackOutStatistics.ExamDataBaseImpl:13"", ""BackOutStatistics.ExamDataBaseImpl:4"", ""BackOutStatistics.ExamDataBaseImpl:5""]",[],4,31
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,6,0.38095238095238093,17,17,0,"[""BackOutStatistics.ExamDataBaseImpl:14"", ""BackOutStatistics.ExamDataBaseImpl:18""]",[],4,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,7,0.5,14,14,0,"[""BackOutStatistics.ExamDataBaseImpl:15""]",[],4,17
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,8,0.03225806451612903,40,40,0,"[""BonusPoints.ExamDataBaseImpl:16"", ""BonusPoints.ExamDataBaseImpl:17""]",[],1,13
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,9,0.041666666666666664,36,38,0,"[""BonusPoints.ExamDataBaseImpl:18"", ""BonusPoints.ExamDataBaseImpl:19""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,10,2.3333333333333335,5,5,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:10"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:13""]",[],7,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,11,2.7222222222222223,3,3,1,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:16"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:17"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]","[""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]",7,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,12,0.041666666666666664,36,38,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:25""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,13,0.6956521739130435,10,10,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:45"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:48""]",[],4,8
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,14,0.8421052631578947,8,8,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:51"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:52"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:53"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:60""]",[],4,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,15,0.47368421052631576,16,16,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:54"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:55""]",[],3,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,16,0.047619047619047616,33,33,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:56""]",[],1,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,17,0.045454545454545456,34,34,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:61""]",[],1,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,18,0.14285714285714285,25,25,0,"[""BonusPointsStatistics.ExamDataBaseImpl:10"", ""BonusPointsStatistics.ExamDataBaseImpl:13""]",[],2,11
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,19,0.16666666666666666,23,23,0,"[""BonusPointsStatistics.ExamDataBaseImpl:16"", ""BonusPointsStatistics.ExamDataBaseImpl:17"", ""BonusPointsStatistics.ExamDataBaseImpl:18"", ""BonusPointsStatistics.ExamDataBaseImpl:25""]",[],2,7
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,20,0.18181818181818182,22,22,0,"[""BonusPointsStatistics.ExamDataBaseImpl:19"", ""BonusPointsStatistics.ExamDataBaseImpl:20""]",[],2,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,21,0.05,31,31,0,"[""BonusPointsStatistics.ExamDataBaseImpl:21""]",[],1,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,22,16.0,1,1,1,"[""BonusPointsStatistics.ExamDataBaseImpl:28"", ""BonusPointsStatistics.ExamDataBaseImpl:31""]","[""BonusPointsStatistics.ExamDataBaseImpl:31""]",12,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,23,11.11111111111111,2,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:32""]",[],10,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,24,0.23529411764705882,21,21,0,"[""BonusPointsStatistics.ExamDataBaseImpl:34"", ""BonusPointsStatistics.ExamDataBaseImpl:35"", ""BonusPointsStatistics.ExamDataBaseImpl:36"", ""BonusPointsStatistics.ExamDataBaseImpl:37"", ""BonusPointsStatistics.ExamDataBaseImpl:38"", ""BonusPointsStatistics.ExamDataBaseImpl:39"", ""BonusPointsStatistics.ExamDataBaseImpl:42""]",[],2,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,25,0.037037037037037035,39,39,0,"[""BonusPointsStatistics.ExamDataBaseImpl:45"", ""BonusPointsStatistics.ExamDataBaseImpl:48""]",[],1,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,26,0.041666666666666664,36,38,0,"[""BonusPointsStatistics.ExamDataBaseImpl:51"", ""BonusPointsStatistics.ExamDataBaseImpl:52"", ""BonusPointsStatistics.ExamDataBaseImpl:53"", ""BonusPointsStatistics.ExamDataBaseImpl:60"", ""BonusPointsStatistics.ExamDataBaseImpl:61""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,27,0.043478260869565216,35,35,0,"[""BonusPointsStatistics.ExamDataBaseImpl:54"", ""BonusPointsStatistics.ExamDataBaseImpl:55""]",[],1,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,28,0.5565217391304348,13,13,0,"[""ExamDB.ExamDataBase:69"", ""ExamDB.ExamDataBase:71"", ""ExamDB.ExamDataBase:76""]",[],8,104
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,29,0.3257328990228013,20,20,0,"[""ExamDB.ExamDataBaseException:4"", ""ExamDB.ExamDataBaseException:5""]",[],10,298
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,30,0.006060606060606061,52,52,0,"[""ExamDB.ExamDataBaseImpl:100"", ""ExamDB.ExamDataBaseImpl:103""]",[],1,147
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,31,0.008,51,51,0,"[""ExamDB.ExamDataBaseImpl:107"", ""ExamDB.ExamDataBaseImpl:116""]",[],1,107
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,32,0.008695652173913044,50,50,0,"[""ExamDB.ExamDataBaseImpl:117""]",[],1,97
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,33,0.01,48,48,0,"[""ExamDB.ExamDataBaseImpl:123""]",[],1,82
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,34,0.009174311926605505,49,49,0,"[""ExamDB.ExamDataBaseImpl:127"", ""ExamDB.ExamDataBaseImpl:131""]",[],1,91
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,35,0.0967741935483871,28,28,0,"[""ExamDB.ExamDataBaseImpl:138"", ""ExamDB.ExamDataBaseImpl:139""]",[],3,77
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,36,0.12162162162162163,26,26,0,"[""ExamDB.ExamDataBaseImpl:142""]",[],3,58
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,37,0.04878048780487805,32,32,0,"[""ExamDB.ExamDataBaseImpl:191"", ""ExamDB.ExamDataBaseImpl:192""]",[],2,65
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,38,1.894736842105263,7,7,0,"[""ExamDB.ExamDataBaseImpl:203"", ""ExamDB.ExamDataBaseImpl:211""]",[],12,69
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,39,2.360655737704918,4,4,0,"[""ExamDB.ExamDataBaseImpl:212""]",[],12,54
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,40,0.10810810810810811,27,27,0,"[""ExamDB.ExamDataBaseImpl:213""]",[],2,20
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,41,2.272727272727273,6,6,0,"[""ExamDB.ExamDataBaseImpl:216""]",[],10,35
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,42,0.35288367546432065,18,18,0,"[""ExamDB.ExamDataBaseImpl:4"", ""ExamDB.ExamDataBaseImpl:5"", ""ExamDB.ExamDataBaseImpl:6"", ""ExamDB.ExamDataBaseImpl:7"", ""ExamDB.ExamDataBaseImpl:8""]",[],19,1023
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,43,0.07627118644067797,30,30,0,"[""ExamDB.ExamDataBaseImpl:49"", ""ExamDB.ExamDataBaseImpl:57""]",[],6,459
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,44,0.09399477806788512,29,29,0,"[""ExamDB.ExamDataBaseImpl:58""]",[],6,370
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,45,0.14342629482071714,24,24,0,"[""ExamDB.ExamDataBaseImpl:59""]",[],6,238
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,46,0.010752688172043012,47,47,0,"[""ExamDB.ExamDataBaseImpl:85"", ""ExamDB.ExamDataBaseImpl:89""]",[],1,75
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,47,0.02702702702702703,42,42,0,"[""ExamDB.ExamDataBaseImpl:94"", ""ExamDB.ExamDataBaseImpl:95"", ""ExamDB.ExamDataBaseImpl:96""]",[],1,19
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,48,0.6530612244897959,11,11,0,"[""ExamDB.Student:16"", ""ExamDB.Student:17"", ""ExamDB.Student:18"", ""ExamDB.Student:19""]",[],16,389
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,49,0.023255813953488372,44,44,0,"[""Statistics.ExamDataBaseImpl:13"", ""Statistics.ExamDataBaseImpl:4"", ""Statistics.ExamDataBaseImpl:5""]",[],1,25
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,50,0.024390243902439025,43,43,0,"[""Statistics.ExamDataBaseImpl:14"", ""Statistics.ExamDataBaseImpl:18""]",[],1,23
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Dstar2,51,0.029411764705882353,41,41,0,"[""Statistics.ExamDataBaseImpl:15""]",[],1,16
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,0,0.0660377358490566,20,20,0,"[""BackOut.ExamDataBaseImpl:21"", ""BackOut.ExamDataBaseImpl:29""]",[],7,87
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,1,0.07368421052631578,18,18,0,"[""BackOut.ExamDataBaseImpl:30""]",[],7,76
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,2,0.02040816326530612,43,43,0,"[""BackOut.ExamDataBaseImpl:32""]",[],1,30
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,3,0.09859154929577464,13,13,0,"[""BackOut.ExamDataBaseImpl:35""]",[],7,52
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,4,0.021739130434782608,42,42,0,"[""BackOut.ExamDataBaseImpl:4"", ""BackOut.ExamDataBaseImpl:6""]",[],1,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,5,0.08,16,16,0,"[""BackOutStatistics.ExamDataBaseImpl:13"", ""BackOutStatistics.ExamDataBaseImpl:4"", ""BackOutStatistics.ExamDataBaseImpl:5""]",[],4,31
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,6,0.08695652173913043,14,14,0,"[""BackOutStatistics.ExamDataBaseImpl:14"", ""BackOutStatistics.ExamDataBaseImpl:18""]",[],4,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,7,0.1111111111111111,11,11,0,"[""BackOutStatistics.ExamDataBaseImpl:15""]",[],4,17
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,8,0.03125,34,35,0,"[""BonusPoints.ExamDataBaseImpl:16"", ""BonusPoints.ExamDataBaseImpl:17""]",[],1,13
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,9,0.04,27,29,0,"[""BonusPoints.ExamDataBaseImpl:18"", ""BonusPoints.ExamDataBaseImpl:19""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,10,0.25,4,4,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:10"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:13""]",[],7,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,11,0.28,3,3,1,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:16"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:17"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]","[""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]",7,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,12,0.04,27,29,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:25""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,13,0.14814814814814814,8,8,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:45"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:48""]",[],4,8
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,14,0.17391304347826086,6,6,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:51"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:52"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:53"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:60""]",[],4,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,15,0.13636363636363635,9,10,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:54"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:55""]",[],3,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,16,0.045454545454545456,24,24,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:56""]",[],1,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,17,0.043478260869565216,25,25,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:61""]",[],1,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,18,0.06666666666666667,19,19,0,"[""BonusPointsStatistics.ExamDataBaseImpl:10"", ""BonusPointsStatistics.ExamDataBaseImpl:13""]",[],2,11
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,19,0.07692307692307693,17,17,0,"[""BonusPointsStatistics.ExamDataBaseImpl:16"", ""BonusPointsStatistics.ExamDataBaseImpl:17"", ""BonusPointsStatistics.ExamDataBaseImpl:18"", ""BonusPointsStatistics.ExamDataBaseImpl:25""]",[],2,7
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,20,0.08333333333333333,15,15,0,"[""BonusPointsStatistics.ExamDataBaseImpl:19"", ""BonusPointsStatistics.ExamDataBaseImpl:20""]",[],2,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,21,0.047619047619047616,23,23,0,"[""BonusPointsStatistics.ExamDataBaseImpl:21""]",[],1,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,22,0.5714285714285714,1,1,1,"[""BonusPointsStatistics.ExamDataBaseImpl:28"", ""BonusPointsStatistics.ExamDataBaseImpl:31""]","[""BonusPointsStatistics.ExamDataBaseImpl:31""]",12,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,23,0.5263157894736842,2,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:32""]",[],10,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,24,0.10526315789473684,12,12,0,"[""BonusPointsStatistics.ExamDataBaseImpl:34"", ""BonusPointsStatistics.ExamDataBaseImpl:35"", ""BonusPointsStatistics.ExamDataBaseImpl:36"", ""BonusPointsStatistics.ExamDataBaseImpl:37"", ""BonusPointsStatistics.ExamDataBaseImpl:38"", ""BonusPointsStatistics.ExamDataBaseImpl:39"", ""BonusPointsStatistics.ExamDataBaseImpl:42""]",[],2,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,25,0.03571428571428571,32,32,0,"[""BonusPointsStatistics.ExamDataBaseImpl:45"", ""BonusPointsStatistics.ExamDataBaseImpl:48""]",[],1,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,26,0.04,27,29,0,"[""BonusPointsStatistics.ExamDataBaseImpl:51"", ""BonusPointsStatistics.ExamDataBaseImpl:52"", ""BonusPointsStatistics.ExamDataBaseImpl:53"", ""BonusPointsStatistics.ExamDataBaseImpl:60"", ""BonusPointsStatistics.ExamDataBaseImpl:61""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,27,0.041666666666666664,26,26,0,"[""BonusPointsStatistics.ExamDataBaseImpl:54"", ""BonusPointsStatistics.ExamDataBaseImpl:55""]",[],1,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,28,0.06504065040650407,21,21,0,"[""ExamDB.ExamDataBase:69"", ""ExamDB.ExamDataBase:71"", ""ExamDB.ExamDataBase:76""]",[],8,104
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,29,0.031545741324921134,33,33,0,"[""ExamDB.ExamDataBaseException:4"", ""ExamDB.ExamDataBaseException:5""]",[],10,298
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,30,0.006024096385542169,52,52,0,"[""ExamDB.ExamDataBaseImpl:100"", ""ExamDB.ExamDataBaseImpl:103""]",[],1,147
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,31,0.007936507936507936,51,51,0,"[""ExamDB.ExamDataBaseImpl:107"", ""ExamDB.ExamDataBaseImpl:116""]",[],1,107
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,32,0.008620689655172414,50,50,0,"[""ExamDB.ExamDataBaseImpl:117""]",[],1,97
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,33,0.009900990099009901,48,48,0,"[""ExamDB.ExamDataBaseImpl:123""]",[],1,82
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,34,0.00909090909090909,49,49,0,"[""ExamDB.ExamDataBaseImpl:127"", ""ExamDB.ExamDataBaseImpl:131""]",[],1,91
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,35,0.03125,34,35,0,"[""ExamDB.ExamDataBaseImpl:138"", ""ExamDB.ExamDataBaseImpl:139""]",[],3,77
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,36,0.03896103896103896,31,31,0,"[""ExamDB.ExamDataBaseImpl:142""]",[],3,58
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,37,0.023809523809523808,38,39,0,"[""ExamDB.ExamDataBaseImpl:191"", ""ExamDB.ExamDataBaseImpl:192""]",[],2,65
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,38,0.13636363636363635,9,10,0,"[""ExamDB.ExamDataBaseImpl:203"", ""ExamDB.ExamDataBaseImpl:211""]",[],12,69
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,39,0.1643835616438356,7,7,0,"[""ExamDB.ExamDataBaseImpl:212""]",[],12,54
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,40,0.05128205128205128,22,22,0,"[""ExamDB.ExamDataBaseImpl:213""]",[],2,20
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,41,0.18518518518518517,5,5,0,"[""ExamDB.ExamDataBaseImpl:216""]",[],10,35
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,42,0.018234165067178502,44,44,0,"[""ExamDB.ExamDataBaseImpl:4"", ""ExamDB.ExamDataBaseImpl:5"", ""ExamDB.ExamDataBaseImpl:6"", ""ExamDB.ExamDataBaseImpl:7"", ""ExamDB.ExamDataBaseImpl:8""]",[],19,1023
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,43,0.012552301255230125,46,46,0,"[""ExamDB.ExamDataBaseImpl:49"", ""ExamDB.ExamDataBaseImpl:57""]",[],6,459
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,44,0.015424164524421594,45,45,0,"[""ExamDB.ExamDataBaseImpl:58""]",[],6,370
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,45,0.023346303501945526,40,40,0,"[""ExamDB.ExamDataBaseImpl:59""]",[],6,238
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,46,0.010638297872340425,47,47,0,"[""ExamDB.ExamDataBaseImpl:85"", ""ExamDB.ExamDataBaseImpl:89""]",[],1,75
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,47,0.02631578947368421,37,37,0,"[""ExamDB.ExamDataBaseImpl:94"", ""ExamDB.ExamDataBaseImpl:95"", ""ExamDB.ExamDataBaseImpl:96""]",[],1,19
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,48,0.0392156862745098,30,30,0,"[""ExamDB.Student:16"", ""ExamDB.Student:17"", ""ExamDB.Student:18"", ""ExamDB.Student:19""]",[],16,389
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,49,0.022727272727272728,41,41,0,"[""Statistics.ExamDataBaseImpl:13"", ""Statistics.ExamDataBaseImpl:4"", ""Statistics.ExamDataBaseImpl:5""]",[],1,25
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,50,0.023809523809523808,38,39,0,"[""Statistics.ExamDataBaseImpl:14"", ""Statistics.ExamDataBaseImpl:18""]",[],1,23
+examdb,2,_MultipleBugs_.NOB_2.ID_371,Jaccard,51,0.02857142857142857,36,36,0,"[""Statistics.ExamDataBaseImpl:15""]",[],1,16
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,0,0.001953125,28,33,0,"[""BackOut.ExamDataBaseImpl:21"", ""BackOut.ExamDataBaseImpl:29""]",[],7,87
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,1,0.0,34,52,0,"[""BackOut.ExamDataBaseImpl:30""]",[],7,76
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,2,0.00390625,19,27,0,"[""BackOut.ExamDataBaseImpl:32""]",[],1,30
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,3,0.00390625,19,27,0,"[""BackOut.ExamDataBaseImpl:35""]",[],7,52
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,4,0.00390625,19,27,0,"[""BackOut.ExamDataBaseImpl:4"", ""BackOut.ExamDataBaseImpl:6""]",[],1,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,5,0.017578125,8,9,0,"[""BackOutStatistics.ExamDataBaseImpl:13"", ""BackOutStatistics.ExamDataBaseImpl:4"", ""BackOutStatistics.ExamDataBaseImpl:5""]",[],4,31
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,6,0.017578125,8,9,0,"[""BackOutStatistics.ExamDataBaseImpl:14"", ""BackOutStatistics.ExamDataBaseImpl:18""]",[],4,27
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,7,0.005859375,15,18,0,"[""BackOutStatistics.ExamDataBaseImpl:15""]",[],4,17
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,8,0.009765625,12,12,0,"[""BonusPoints.ExamDataBaseImpl:16"", ""BonusPoints.ExamDataBaseImpl:17""]",[],1,13
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,9,0.0234375,7,7,0,"[""BonusPoints.ExamDataBaseImpl:18"", ""BonusPoints.ExamDataBaseImpl:19""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,10,0.078125,5,5,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:10"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:13""]",[],7,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,11,0.92578125,1,1,1,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:16"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:17"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]","[""BonusPointsBackOutStatistics.ExamDataBaseImpl:18""]",7,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,12,0.001953125,28,33,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:25""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,13,0.0078125,13,14,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:45"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:48""]",[],4,8
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,14,0.03515625,6,6,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:51"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:52"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:53"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:60""]",[],4,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,15,0.01171875,10,11,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:54"", ""BonusPointsBackOutStatistics.ExamDataBaseImpl:55""]",[],3,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,16,0.00390625,19,27,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:56""]",[],1,3
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,17,0.005859375,15,18,0,"[""BonusPointsBackOutStatistics.ExamDataBaseImpl:61""]",[],1,4
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,18,0.001953125,28,33,0,"[""BonusPointsStatistics.ExamDataBaseImpl:10"", ""BonusPointsStatistics.ExamDataBaseImpl:13""]",[],2,11
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,19,0.00390625,19,27,0,"[""BonusPointsStatistics.ExamDataBaseImpl:16"", ""BonusPointsStatistics.ExamDataBaseImpl:17"", ""BonusPointsStatistics.ExamDataBaseImpl:18"", ""BonusPointsStatistics.ExamDataBaseImpl:25""]",[],2,7
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,20,0.001953125,28,33,0,"[""BonusPointsStatistics.ExamDataBaseImpl:19"", ""BonusPointsStatistics.ExamDataBaseImpl:20""]",[],2,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,21,0.001953125,28,33,0,"[""BonusPointsStatistics.ExamDataBaseImpl:21""]",[],1,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,22,0.3359375,4,4,1,"[""BonusPointsStatistics.ExamDataBaseImpl:28"", ""BonusPointsStatistics.ExamDataBaseImpl:31""]","[""BonusPointsStatistics.ExamDataBaseImpl:31""]",12,2
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,23,0.6953125,2,2,0,"[""BonusPointsStatistics.ExamDataBaseImpl:32""]",[],10,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,24,0.6875,3,3,0,"[""BonusPointsStatistics.ExamDataBaseImpl:34"", ""BonusPointsStatistics.ExamDataBaseImpl:35"", ""BonusPointsStatistics.ExamDataBaseImpl:36"", ""BonusPointsStatistics.ExamDataBaseImpl:37"", ""BonusPointsStatistics.ExamDataBaseImpl:38"", ""BonusPointsStatistics.ExamDataBaseImpl:39"", ""BonusPointsStatistics.ExamDataBaseImpl:42""]",[],2,0
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,25,0.00390625,19,27,0,"[""BonusPointsStatistics.ExamDataBaseImpl:45"", ""BonusPointsStatistics.ExamDataBaseImpl:48""]",[],1,9
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,26,0.005859375,15,18,0,"[""BonusPointsStatistics.ExamDataBaseImpl:51"", ""BonusPointsStatistics.ExamDataBaseImpl:52"", ""BonusPointsStatistics.ExamDataBaseImpl:53"", ""BonusPointsStatistics.ExamDataBaseImpl:60"", ""BonusPointsStatistics.ExamDataBaseImpl:61""]",[],1,6
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,27,0.0,34,52,0,"[""BonusPointsStatistics.ExamDataBaseImpl:54"", ""BonusPointsStatistics.ExamDataBaseImpl:55""]",[],1,5
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,28,0.00390625,19,27,0,"[""ExamDB.ExamDataBase:69"", ""ExamDB.ExamDataBase:71"", ""ExamDB.ExamDataBase:76""]",[],8,104
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,29,0.0,34,52,0,"[""ExamDB.ExamDataBaseException:4"", ""ExamDB.ExamDataBaseException:5""]",[],10,298
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,30,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:100"", ""ExamDB.ExamDataBaseImpl:103""]",[],1,147
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,31,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:107"", ""ExamDB.ExamDataBaseImpl:116""]",[],1,107
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,32,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:117""]",[],1,97
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,33,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:123""]",[],1,82
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,34,0.00390625,19,27,0,"[""ExamDB.ExamDataBaseImpl:127"", ""ExamDB.ExamDataBaseImpl:131""]",[],1,91
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,35,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:138"", ""ExamDB.ExamDataBaseImpl:139""]",[],3,77
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,36,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:142""]",[],3,58
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,37,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:191"", ""ExamDB.ExamDataBaseImpl:192""]",[],2,65
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,38,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:203"", ""ExamDB.ExamDataBaseImpl:211""]",[],12,69
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,39,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:212""]",[],12,54
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,40,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:213""]",[],2,20
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,41,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:216""]",[],10,35
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,42,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:4"", ""ExamDB.ExamDataBaseImpl:5"", ""ExamDB.ExamDataBaseImpl:6"", ""ExamDB.ExamDataBaseImpl:7"", ""ExamDB.ExamDataBaseImpl:8""]",[],19,1023
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,43,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:49"", ""ExamDB.ExamDataBaseImpl:57""]",[],6,459
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,44,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:58""]",[],6,370
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,45,0.0,34,52,0,"[""ExamDB.ExamDataBaseImpl:59""]",[],6,238
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,46,0.001953125,28,33,0,"[""ExamDB.ExamDataBaseImpl:85"", ""ExamDB.ExamDataBaseImpl:89""]",[],1,75
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,47,0.00390625,19,27,0,"[""ExamDB.ExamDataBaseImpl:94"", ""ExamDB.ExamDataBaseImpl:95"", ""ExamDB.ExamDataBaseImpl:96""]",[],1,19
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,48,0.0,34,52,0,"[""ExamDB.Student:16"", ""ExamDB.Student:17"", ""ExamDB.Student:18"", ""ExamDB.Student:19""]",[],16,389
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,49,0.01171875,10,11,0,"[""Statistics.ExamDataBaseImpl:13"", ""Statistics.ExamDataBaseImpl:4"", ""Statistics.ExamDataBaseImpl:5""]",[],1,25
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,50,0.0078125,13,14,0,"[""Statistics.ExamDataBaseImpl:14"", ""Statistics.ExamDataBaseImpl:18""]",[],1,23
+examdb,2,_MultipleBugs_.NOB_2.ID_371,JBI-FPPD-archived,51,0.005859375,15,18,0,"[""Statistics.ExamDataBaseImpl:15""]",[],1,16

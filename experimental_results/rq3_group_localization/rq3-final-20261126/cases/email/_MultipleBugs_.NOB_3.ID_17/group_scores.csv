@@ -1,0 +1,977 @@
+﻿system,stratum,version,method,group,score,best_rank,worst_rank,faulty,statements,faulty_statements,failed_hits,passed_hits
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,0,0.00146484375,27,33,0,"[""Addressbook.EmailSystem.Client:10""]",[],8,85
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,1,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:11""]",[],6,57
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,2,0.0,72,122,0,"[""Addressbook.EmailSystem.Client:14""]",[],42,130
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,3,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:18"", ""Addressbook.EmailSystem.Client:19""]",[],13,137
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,4,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:20""]",[],3,49
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,5,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:25"", ""Addressbook.EmailSystem.Client:26"", ""Addressbook.EmailSystem.Client:27""]",[],13,129
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,6,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:32"", ""Addressbook.EmailSystem.Client:33""]",[],47,131
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,7,0.0,72,122,0,"[""Addressbook.EmailSystem.Client:35""]",[],47,118
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,8,0.0,72,122,0,"[""Addressbook.EmailSystem.Client:38""]",[],6,38
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,9,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:44"", ""Addressbook.EmailSystem.Client:45""]",[],6,22
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,10,0.0,72,122,0,"[""Addressbook.EmailSystem.Client:48""]",[],41,108
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,11,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:56"", ""Addressbook.EmailSystem.Client:57"", ""Addressbook.EmailSystem.Client:58"", ""Addressbook.EmailSystem.Client:59""]",[],21,208
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,12,0.0009765625,34,42,0,"[""Addressbook.EmailSystem.Client:62"", ""Addressbook.EmailSystem.Client:63""]",[],17,165
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,13,0.0,72,122,0,"[""Addressbook.EmailSystem.Client:66"", ""Addressbook.EmailSystem.Client:67""]",[],12,147
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,14,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:70"", ""Addressbook.EmailSystem.Client:71""]",[],10,96
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,15,0.00048828125,43,71,0,"[""Addressbook.EmailSystem.Client:8"", ""Addressbook.EmailSystem.Client:9""]",[],48,168
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,16,1.0,1,2,1,"[""AutoResponder.EmailSystem.Client:12"", ""AutoResponder.EmailSystem.Client:14""]","[""AutoResponder.EmailSystem.Client:14""]",46,39
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,17,0.0009765625,34,42,0,"[""AutoResponder.EmailSystem.Client:17"", ""AutoResponder.EmailSystem.Client:19""]",[],123,232
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,18,0.0029296875,13,19,0,"[""AutoResponder.EmailSystem.Client:22"", ""AutoResponder.EmailSystem.Client:24"", ""AutoResponder.EmailSystem.Client:25""]",[],43,45
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,19,0.00146484375,27,33,0,"[""AutoResponder.EmailSystem.Client:26""]",[],43,41
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,20,0.0029296875,13,19,0,"[""AutoResponder.EmailSystem.Client:27""]",[],43,23
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,21,0.0029296875,13,19,0,"[""AutoResponder.EmailSystem.Client:28""]",[],43,22
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,22,0.00390625,10,11,0,"[""AutoResponder.EmailSystem.Client:31"", ""AutoResponder.EmailSystem.Client:33"", ""AutoResponder.EmailSystem.Client:34""]",[],106,61
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,23,0.0302734375,8,8,0,"[""AutoResponder.EmailSystem.Client:35""]",[],17,8
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,24,0.0,72,122,0,"[""Base.EmailSystem.Client:12"", ""Base.EmailSystem.Client:13"", ""Base.EmailSystem.Client:54"", ""Base.EmailSystem.Client:55"", ""Base.EmailSystem.Client:56"", ""Base.EmailSystem.Client:65"", ""Base.EmailSystem.Client:66"", ""Base.EmailSystem.Client:67""]",[],171,1269
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,25,0.00048828125,43,71,0,"[""Base.EmailSystem.Client:18"", ""Base.EmailSystem.Client:19""]",[],153,164
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,26,0.0,72,122,0,"[""Base.EmailSystem.Client:23"", ""Base.EmailSystem.Client:24""]",[],153,99
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,27,0.0,72,122,0,"[""Base.EmailSystem.Client:29"", ""Base.EmailSystem.Client:30""]",[],99,248
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,28,0.00048828125,43,71,0,"[""Base.EmailSystem.Client:35"", ""Base.EmailSystem.Client:36""]",[],98,208
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,29,0.0,72,122,0,"[""Base.EmailSystem.Client:37""]",[],98,204
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,30,0.0,72,122,0,"[""Base.EmailSystem.Client:40"", ""Base.EmailSystem.Client:42"", ""Base.EmailSystem.Client:43"", ""Base.EmailSystem.Client:44""]",[],50,140
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,31,0.0,72,122,0,"[""Base.EmailSystem.Client:45""]",[],50,108
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,32,0.0,72,122,0,"[""Base.EmailSystem.Client:46""]",[],50,100
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,33,0.0,72,122,0,"[""Base.EmailSystem.Client:47""]",[],50,40
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,34,0.0,72,122,0,"[""Base.EmailSystem.Client:59"", ""Base.EmailSystem.Client:60""]",[],113,527
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,35,0.0,72,122,0,"[""Base.EmailSystem.Client:68""]",[],171,1246
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,36,0.0,72,122,0,"[""Base.EmailSystem.Client:73"", ""Base.EmailSystem.Client:74""]",[],2,166
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,37,0.0,72,122,0,"[""Base.EmailSystem.Client:78"", ""Base.EmailSystem.Client:79""]",[],81,371
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,38,0.0,72,122,0,"[""Base.EmailSystem.Client:80""]",[],81,367
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,39,0.0,72,122,0,"[""Base.EmailSystem.Client:81""]",[],70,161
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,40,0.0,72,122,0,"[""Base.EmailSystem.Client:84""]",[],27,204
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,41,0.0,72,122,0,"[""Base.EmailSystem.Client:87"", ""Base.EmailSystem.Client:88"", ""Base.EmailSystem.Client:89""]",[],20,118
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,42,0.0,72,122,0,"[""Base.EmailSystem.Client:90""]",[],20,101
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,43,0.0,72,122,0,"[""Base.EmailSystem.Client:94"", ""Base.EmailSystem.Client:96""]",[],45,309
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,44,0.0,72,122,0,"[""Base.EmailSystem.Email:13"", ""Base.EmailSystem.Email:14""]",[],162,1263
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,45,0.0,72,122,0,"[""Base.EmailSystem.Email:17"", ""Base.EmailSystem.Email:18"", ""Base.EmailSystem.Email:19"", ""Base.EmailSystem.Email:20"", ""Base.EmailSystem.Email:21"", ""Base.EmailSystem.Email:22"", ""Base.EmailSystem.Email:23""]",[],121,735
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,46,0.00048828125,43,71,0,"[""Base.EmailSystem.Email:26"", ""Base.EmailSystem.Email:27""]",[],10,76
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,47,0.0,72,122,0,"[""Base.EmailSystem.Email:30"", ""Base.EmailSystem.Email:31""]",[],12,103
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,48,0.0,72,122,0,"[""Base.EmailSystem.Email:32""]",[],12,98
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,49,0.00048828125,43,71,0,"[""Base.EmailSystem.Email:33"", ""Base.EmailSystem.Email:34"", ""Base.EmailSystem.Email:35"", ""Base.EmailSystem.Email:36""]",[],12,54
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,50,0.0,72,122,0,"[""Base.EmailSystem.Email:47"", ""Base.EmailSystem.Email:48""]",[],102,379
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,51,0.0,72,122,0,"[""Base.EmailSystem.Email:51"", ""Base.EmailSystem.Email:52""]",[],60,318
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,52,0.0,72,122,0,"[""Base.EmailSystem.Email:55"", ""Base.EmailSystem.Email:56""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,53,0.0,72,122,0,"[""Base.EmailSystem.Email:59"", ""Base.EmailSystem.Email:60""]",[],84,330
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,54,0.0,72,122,0,"[""Base.EmailSystem.Email:63"", ""Base.EmailSystem.Email:64""]",[],122,760
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,55,0.0,72,122,0,"[""Base.EmailSystem.Email:67"", ""Base.EmailSystem.Email:68""]",[],132,789
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,56,0.0,72,122,0,"[""Base.EmailSystem.Email:71"", ""Base.EmailSystem.Email:72""]",[],127,754
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,57,0.0,72,122,0,"[""Base.EmailSystem.Email:75"", ""Base.EmailSystem.Email:76""]",[],128,753
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,58,0.0,72,122,0,"[""Base.EmailSystem.Email:79"", ""Base.EmailSystem.Email:80""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,59,0.0,72,122,0,"[""Base.EmailSystem.Util:5""]",[],153,585
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,60,0.00390625,10,11,0,"[""Decrypt.EmailSystem.Client:10"", ""Decrypt.EmailSystem.Client:19""]",[],87,51
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,61,0.0029296875,13,19,0,"[""Decrypt.EmailSystem.Client:11""]",[],37,33
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,62,0.0107421875,9,9,0,"[""Decrypt.EmailSystem.Client:13"", ""Decrypt.EmailSystem.Client:14""]",[],1,8
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,63,0.00341796875,12,12,0,"[""Decrypt.EmailSystem.Client:6"", ""Decrypt.EmailSystem.Client:9""]",[],87,68
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,64,0.0009765625,34,42,0,"[""Encrypt.EmailSystem.Client:11"", ""Encrypt.EmailSystem.Client:14""]",[],55,117
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,65,0.0,72,122,0,"[""Encrypt.EmailSystem.Client:15""]",[],55,110
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,66,0.0,72,122,0,"[""Encrypt.EmailSystem.Client:16"", ""Encrypt.EmailSystem.Client:26""]",[],55,102
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,67,0.0029296875,13,19,0,"[""Encrypt.EmailSystem.Client:17"", ""Encrypt.EmailSystem.Client:18"", ""Encrypt.EmailSystem.Client:19""]",[],8,19
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,68,0.00048828125,43,71,0,"[""Encrypt.EmailSystem.Client:36"", ""Encrypt.EmailSystem.Client:38""]",[],56,123
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,69,0.00146484375,27,33,0,"[""Encrypt.EmailSystem.Client:42"", ""Encrypt.EmailSystem.Client:44""]",[],87,49
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,70,0.00048828125,43,71,0,"[""Encrypt.EmailSystem.Email:11""]",[],2,16
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,71,0.001953125,23,26,0,"[""Encrypt.EmailSystem.Email:14"", ""Encrypt.EmailSystem.Email:15""]",[],7,44
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,72,0.0,72,122,0,"[""Encrypt.EmailSystem.Email:16""]",[],7,26
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,73,0.0009765625,34,42,0,"[""Encrypt.EmailSystem.Email:20"", ""Encrypt.EmailSystem.Email:21""]",[],40,102
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,74,0.00048828125,43,71,0,"[""Encrypt.EmailSystem.Email:25"", ""Encrypt.EmailSystem.Email:26""]",[],25,50
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,75,0.00048828125,43,71,0,"[""Encrypt.EmailSystem.Email:29"", ""Encrypt.EmailSystem.Email:30""]",[],10,46
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,76,0.0009765625,34,42,0,"[""Encrypt.EmailSystem.Email:33"", ""Encrypt.EmailSystem.Email:34""]",[],7,50
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,77,0.00048828125,43,71,0,"[""Encrypt.EmailSystem.Email:7"", ""Encrypt.EmailSystem.Email:8""]",[],7,48
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,78,0.0,72,122,0,"[""Encrypt.EmailSystem.Email:9""]",[],5,32
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,79,0.00146484375,27,33,0,"[""Forward.EmailSystem.Client:12"", ""Forward.EmailSystem.Client:14""]",[],13,53
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,80,0.00146484375,27,33,0,"[""Forward.EmailSystem.Client:17"", ""Forward.EmailSystem.Client:19""]",[],135,62
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,81,0.00244140625,20,22,0,"[""Forward.EmailSystem.Client:22"", ""Forward.EmailSystem.Client:24"", ""Forward.EmailSystem.Client:25""]",[],12,45
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,82,0.00048828125,43,71,0,"[""Forward.EmailSystem.Client:26""]",[],12,25
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,83,0.259765625,6,6,0,"[""Forward.EmailSystem.Client:29"", ""Forward.EmailSystem.Client:31""]",[],143,20
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,84,0.10009765625,7,7,0,"[""Forward.EmailSystem.Client:32""]",[],134,14
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,85,0.6474609375,4,4,1,"[""Forward.EmailSystem.Client:33""]","[""Forward.EmailSystem.Client:33""]",134,10
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,86,1.0,1,2,0,"[""Forward.EmailSystem.Client:34""]",[],127,0
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,87,0.0,72,122,0,"[""Keys.EmailSystem.Client:10"", ""Keys.EmailSystem.Client:9""]",[],38,180
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,88,0.0,72,122,0,"[""Keys.EmailSystem.Client:13"", ""Keys.EmailSystem.Client:14""]",[],112,365
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,89,0.0009765625,34,42,0,"[""Keys.EmailSystem.Client:18"", ""Keys.EmailSystem.Client:19""]",[],27,133
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,90,0.00048828125,43,71,0,"[""Keys.EmailSystem.Client:22"", ""Keys.EmailSystem.Client:23""]",[],15,121
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,91,0.0,72,122,0,"[""Keys.EmailSystem.Client:27"", ""Keys.EmailSystem.Client:28""]",[],100,233
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,92,0.00048828125,43,71,0,"[""Keys.EmailSystem.Client:29""]",[],21,111
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,93,0.0,72,122,0,"[""Keys.EmailSystem.Client:30""]",[],17,74
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,94,0.0,72,122,0,"[""Keys.EmailSystem.Client:33""]",[],90,160
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,95,0.00048828125,43,71,0,"[""Keys.EmailSystem.Client:36"", ""Keys.EmailSystem.Client:37"", ""Keys.EmailSystem.Client:38""]",[],51,159
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,96,0.00048828125,43,71,0,"[""Keys.EmailSystem.Client:39""]",[],34,66
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,97,0.0,72,122,0,"[""Keys.EmailSystem.Client:40""]",[],23,96
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,98,0.00048828125,43,71,0,"[""Keys.EmailSystem.Client:48"", ""Keys.EmailSystem.Client:49"", ""Keys.EmailSystem.Client:50"", ""Keys.EmailSystem.Client:51""]",[],44,198
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,99,0.00048828125,43,71,0,"[""Keys.EmailSystem.Client:54"", ""Keys.EmailSystem.Client:55""]",[],27,143
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,100,0.0,72,122,0,"[""Keys.EmailSystem.Client:58"", ""Keys.EmailSystem.Client:59""]",[],28,121
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,101,0.00048828125,43,71,0,"[""Sign.EmailSystem.Client:10"", ""Sign.EmailSystem.Client:11""]",[],51,127
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,102,0.0,72,122,0,"[""Sign.EmailSystem.Client:12""]",[],51,111
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,103,0.00048828125,43,71,0,"[""Sign.EmailSystem.Client:15"", ""Sign.EmailSystem.Client:16""]",[],54,160
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,104,0.0,72,122,0,"[""Sign.EmailSystem.Client:17""]",[],54,134
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,105,0.00048828125,43,71,0,"[""Sign.EmailSystem.Client:18""]",[],45,103
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,106,0.00048828125,43,71,0,"[""Sign.EmailSystem.Client:19""]",[],19,42
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,107,0.0,72,122,0,"[""Sign.EmailSystem.Client:20""]",[],19,41
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,108,0.001953125,23,26,0,"[""Sign.EmailSystem.Client:31"", ""Sign.EmailSystem.Client:33"", ""Verify.EmailSystem.Client:21"", ""Verify.EmailSystem.Client:22""]",[],51,130
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,109,0.0029296875,13,19,0,"[""Sign.EmailSystem.Email:14"", ""Sign.EmailSystem.Email:16"", ""Verify.EmailSystem.Email:6"", ""Verify.EmailSystem.Email:7""]",[],4,48
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,110,0.00146484375,27,33,0,"[""Sign.EmailSystem.Email:17"", ""Sign.EmailSystem.Email:18"", ""Verify.EmailSystem.Email:8""]",[],4,28
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,111,0.306640625,5,5,1,"[""Sign.EmailSystem.Email:21"", ""Sign.EmailSystem.Email:23""]","[""Sign.EmailSystem.Email:23""]",26,54
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,112,0.001953125,23,26,0,"[""Sign.EmailSystem.Email:26"", ""Sign.EmailSystem.Email:28""]",[],20,69
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,113,0.697265625,3,3,0,"[""Sign.EmailSystem.Email:31"", ""Sign.EmailSystem.Email:33""]",[],11,43
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,114,0.0009765625,34,42,0,"[""Sign.EmailSystem.Email:36"", ""Sign.EmailSystem.Email:38""]",[],18,86
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,115,0.001953125,23,26,0,"[""Verify.EmailSystem.Client:13"", ""Verify.EmailSystem.Client:14""]",[],78,102
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,116,0.0009765625,34,42,0,"[""Verify.EmailSystem.Client:15""]",[],78,84
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,117,0.0009765625,34,42,0,"[""Verify.EmailSystem.Client:16""]",[],1,7
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,118,0.00244140625,20,22,0,"[""Verify.EmailSystem.Client:6"", ""Verify.EmailSystem.Client:7""]",[],78,54
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,119,0.00146484375,27,33,0,"[""Verify.EmailSystem.Client:8""]",[],78,44
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,120,0.00244140625,20,22,0,"[""Verify.EmailSystem.Email:11"", ""Verify.EmailSystem.Email:12""]",[],4,50
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD,121,0.0029296875,13,19,0,"[""Verify.EmailSystem.Email:15"", ""Verify.EmailSystem.Email:16""]",[],3,30
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,0,0.06235364980599409,111,111,0,"[""Addressbook.EmailSystem.Client:10""]",[],8,85
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,1,0.05681909897271361,113,113,0,"[""Addressbook.EmailSystem.Client:11""]",[],6,57
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,2,0.2407123837998859,66,66,0,"[""Addressbook.EmailSystem.Client:14""]",[],42,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,3,0.07978313355118802,102,102,0,"[""Addressbook.EmailSystem.Client:18"", ""Addressbook.EmailSystem.Client:19""]",[],13,137
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,4,0.03127036494188124,119,119,0,"[""Addressbook.EmailSystem.Client:20""]",[],3,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,5,0.08199975351590426,100,100,0,"[""Addressbook.EmailSystem.Client:25"", ""Addressbook.EmailSystem.Client:26"", ""Addressbook.EmailSystem.Client:27""]",[],13,129
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,6,0.2647897829411157,59,59,0,"[""Addressbook.EmailSystem.Client:32"", ""Addressbook.EmailSystem.Client:33""]",[],47,131
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,7,0.27502315041620023,57,57,0,"[""Addressbook.EmailSystem.Client:35""]",[],47,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,8,0.0679889413649005,110,110,0,"[""Addressbook.EmailSystem.Client:38""]",[],6,38
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,9,0.08522864845907042,98,98,0,"[""Addressbook.EmailSystem.Client:44"", ""Addressbook.EmailSystem.Client:45""]",[],6,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,10,0.25246669181921905,63,63,0,"[""Addressbook.EmailSystem.Client:48""]",[],41,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,11,0.10430735201511589,92,92,0,"[""Addressbook.EmailSystem.Client:56"", ""Addressbook.EmailSystem.Client:57"", ""Addressbook.EmailSystem.Client:58"", ""Addressbook.EmailSystem.Client:59""]",[],21,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,12,0.09471670778678173,95,95,0,"[""Addressbook.EmailSystem.Client:62"", ""Addressbook.EmailSystem.Client:63""]",[],17,165
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,13,0.07153128892876656,107,107,0,"[""Addressbook.EmailSystem.Client:66"", ""Addressbook.EmailSystem.Client:67""]",[],12,147
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,14,0.073006316049614,106,106,0,"[""Addressbook.EmailSystem.Client:70"", ""Addressbook.EmailSystem.Client:71""]",[],10,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,15,0.24548656477288622,65,65,0,"[""Addressbook.EmailSystem.Client:8"", ""Addressbook.EmailSystem.Client:9""]",[],48,168
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,16,0.37502630903612466,27,27,1,"[""AutoResponder.EmailSystem.Client:12"", ""AutoResponder.EmailSystem.Client:14""]","[""AutoResponder.EmailSystem.Client:14""]",46,39
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,17,0.4906867170456443,14,14,0,"[""AutoResponder.EmailSystem.Client:17"", ""AutoResponder.EmailSystem.Client:19""]",[],123,232
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,18,0.3445406639745125,31,31,0,"[""AutoResponder.EmailSystem.Client:22"", ""AutoResponder.EmailSystem.Client:24"", ""AutoResponder.EmailSystem.Client:25""]",[],43,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,19,0.35264861243533807,28,28,0,"[""AutoResponder.EmailSystem.Client:26""]",[],43,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,20,0.39784129018491443,24,24,0,"[""AutoResponder.EmailSystem.Client:27""]",[],43,23
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,21,0.40088992702996357,22,22,0,"[""AutoResponder.EmailSystem.Client:28""]",[],43,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,22,0.616539628657229,8,8,0,"[""AutoResponder.EmailSystem.Client:31"", ""AutoResponder.EmailSystem.Client:33"", ""AutoResponder.EmailSystem.Client:34""]",[],106,61
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,23,0.25555964952096183,61,62,0,"[""AutoResponder.EmailSystem.Client:35""]",[],17,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,24,0.33871016558583894,33,33,0,"[""Base.EmailSystem.Client:12"", ""Base.EmailSystem.Client:13"", ""Base.EmailSystem.Client:54"", ""Base.EmailSystem.Client:55"", ""Base.EmailSystem.Client:56"", ""Base.EmailSystem.Client:65"", ""Base.EmailSystem.Client:66"", ""Base.EmailSystem.Client:67""]",[],171,1269
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,25,0.6459146970472389,7,7,0,"[""Base.EmailSystem.Client:18"", ""Base.EmailSystem.Client:19""]",[],153,164
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,26,0.7244435119020985,5,5,0,"[""Base.EmailSystem.Client:23"", ""Base.EmailSystem.Client:24""]",[],153,99
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,27,0.39946968215665707,23,23,0,"[""Base.EmailSystem.Client:29"", ""Base.EmailSystem.Client:30""]",[],99,248
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,28,0.42109368574620765,20,20,0,"[""Base.EmailSystem.Client:35"", ""Base.EmailSystem.Client:36""]",[],98,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,29,0.42387321219759533,18,18,0,"[""Base.EmailSystem.Client:37""]",[],98,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,30,0.27265067090278855,58,58,0,"[""Base.EmailSystem.Client:40"", ""Base.EmailSystem.Client:42"", ""Base.EmailSystem.Client:43"", ""Base.EmailSystem.Client:44""]",[],50,140
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,31,0.29898873634970263,49,49,0,"[""Base.EmailSystem.Client:45""]",[],50,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,32,0.3068582059661078,47,47,0,"[""Base.EmailSystem.Client:46""]",[],50,100
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,33,0.3961522404512736,25,25,0,"[""Base.EmailSystem.Client:47""]",[],50,40
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,34,0.3357390237824544,34,34,0,"[""Base.EmailSystem.Client:59"", ""Base.EmailSystem.Client:60""]",[],113,527
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,35,0.3414479833836269,32,32,0,"[""Base.EmailSystem.Client:68""]",[],171,1246
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,36,0.011598150010653683,122,122,0,"[""Base.EmailSystem.Client:73"", ""Base.EmailSystem.Client:74""]",[],2,166
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,37,0.28637108719286064,53,53,0,"[""Base.EmailSystem.Client:78"", ""Base.EmailSystem.Client:79""]",[],81,371
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,38,0.28764668854936265,51,51,0,"[""Base.EmailSystem.Client:80""]",[],81,367
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,39,0.3461827446939675,30,30,0,"[""Base.EmailSystem.Client:81""]",[],70,161
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,40,0.13352763009624458,84,84,0,"[""Base.EmailSystem.Client:84""]",[],27,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,41,0.12796871803125626,86,86,0,"[""Base.EmailSystem.Client:87"", ""Base.EmailSystem.Client:88"", ""Base.EmailSystem.Client:89""]",[],20,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,42,0.13666291418233253,82,82,0,"[""Base.EmailSystem.Client:90""]",[],20,101
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,43,0.17977291047115615,74,74,0,"[""Base.EmailSystem.Client:94"", ""Base.EmailSystem.Client:96""]",[],45,309
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,44,0.3225677531883294,39,39,0,"[""Base.EmailSystem.Email:13"", ""Base.EmailSystem.Email:14""]",[],162,1263
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,45,0.31085786134226545,44,44,0,"[""Base.EmailSystem.Email:17"", ""Base.EmailSystem.Email:18"", ""Base.EmailSystem.Email:19"", ""Base.EmailSystem.Email:20"", ""Base.EmailSystem.Email:21"", ""Base.EmailSystem.Email:22"", ""Base.EmailSystem.Email:23""]",[],121,735
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,46,0.08105207566689436,101,101,0,"[""Base.EmailSystem.Email:26"", ""Base.EmailSystem.Email:27""]",[],10,76
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,47,0.08410962422488458,99,99,0,"[""Base.EmailSystem.Email:30"", ""Base.EmailSystem.Email:31""]",[],12,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,48,0.08599996416668906,97,97,0,"[""Base.EmailSystem.Email:32""]",[],12,98
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,49,0.11102547633067379,91,91,0,"[""Base.EmailSystem.Email:33"", ""Base.EmailSystem.Email:34"", ""Base.EmailSystem.Email:35"", ""Base.EmailSystem.Email:36""]",[],12,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,50,0.34957551037976725,29,29,0,"[""Base.EmailSystem.Email:47"", ""Base.EmailSystem.Email:48""]",[],102,379
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,51,0.23196300021307367,67,67,0,"[""Base.EmailSystem.Email:51"", ""Base.EmailSystem.Email:52""]",[],60,318
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,52,0.07439366341761364,103,104,0,"[""Base.EmailSystem.Email:55"", ""Base.EmailSystem.Email:56""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,53,0.3103076499734279,45,45,0,"[""Base.EmailSystem.Email:59"", ""Base.EmailSystem.Email:60""]",[],84,330
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,54,0.30877270676777874,46,46,0,"[""Base.EmailSystem.Email:63"", ""Base.EmailSystem.Email:64""]",[],122,760
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,55,0.32693203888916683,37,37,0,"[""Base.EmailSystem.Email:67"", ""Base.EmailSystem.Email:68""]",[],132,789
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,56,0.321609696026263,41,41,0,"[""Base.EmailSystem.Email:71"", ""Base.EmailSystem.Email:72""]",[],127,754
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,57,0.3241420558374934,38,38,0,"[""Base.EmailSystem.Email:75"", ""Base.EmailSystem.Email:76""]",[],128,753
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,58,0.07439366341761364,103,104,0,"[""Base.EmailSystem.Email:79"", ""Base.EmailSystem.Email:80""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,59,0.42332763149629105,19,19,0,"[""Base.EmailSystem.Util:5""]",[],153,585
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,60,0.5566639234359647,10,10,0,"[""Decrypt.EmailSystem.Client:10"", ""Decrypt.EmailSystem.Client:19""]",[],87,51
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,61,0.3324038696017705,35,35,0,"[""Decrypt.EmailSystem.Client:11""]",[],37,33
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,62,0.025054867600094295,121,121,0,"[""Decrypt.EmailSystem.Client:13"", ""Decrypt.EmailSystem.Client:14""]",[],1,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,63,0.5252508578206552,12,12,0,"[""Decrypt.EmailSystem.Client:6"", ""Decrypt.EmailSystem.Client:9""]",[],87,68
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,64,0.3152185978331839,42,42,0,"[""Encrypt.EmailSystem.Client:11"", ""Encrypt.EmailSystem.Client:14""]",[],55,117
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,65,0.32183560155087265,40,40,0,"[""Encrypt.EmailSystem.Client:15""]",[],55,110
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,66,0.3299333601911824,36,36,0,"[""Encrypt.EmailSystem.Client:16"", ""Encrypt.EmailSystem.Client:26""]",[],55,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,67,0.115723476427399,89,89,0,"[""Encrypt.EmailSystem.Client:17"", ""Encrypt.EmailSystem.Client:18"", ""Encrypt.EmailSystem.Client:19""]",[],8,19
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,68,0.3146117064478744,43,43,0,"[""Encrypt.EmailSystem.Client:36"", ""Encrypt.EmailSystem.Client:38""]",[],56,123
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,69,0.560742101937552,9,9,0,"[""Encrypt.EmailSystem.Client:42"", ""Encrypt.EmailSystem.Client:44""]",[],87,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,70,0.035432933563515595,118,118,0,"[""Encrypt.EmailSystem.Email:11""]",[],2,16
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,71,0.07367604742757847,105,105,0,"[""Encrypt.EmailSystem.Email:14"", ""Encrypt.EmailSystem.Email:15""]",[],7,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,72,0.09159134506420029,96,96,0,"[""Encrypt.EmailSystem.Email:16""]",[],7,26
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,73,0.25230693389509,64,64,0,"[""Encrypt.EmailSystem.Email:20"", ""Encrypt.EmailSystem.Email:21""]",[],40,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,74,0.2169815183013731,69,69,0,"[""Encrypt.EmailSystem.Email:25"", ""Encrypt.EmailSystem.Email:26""]",[],25,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,75,0.10044292546128848,93,93,0,"[""Encrypt.EmailSystem.Email:29"", ""Encrypt.EmailSystem.Email:30""]",[],10,46
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,76,0.06969056396044154,109,109,0,"[""Encrypt.EmailSystem.Email:33"", ""Encrypt.EmailSystem.Email:34""]",[],7,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,77,0.07094635081807692,108,108,0,"[""Encrypt.EmailSystem.Email:7"", ""Encrypt.EmailSystem.Email:8""]",[],7,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,78,0.061784922907879646,112,112,0,"[""Encrypt.EmailSystem.Email:9""]",[],5,32
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,79,0.12027759935822993,87,87,0,"[""Forward.EmailSystem.Client:12"", ""Forward.EmailSystem.Client:14""]",[],13,53
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,80,0.7229595887594723,6,6,0,"[""Forward.EmailSystem.Client:17"", ""Forward.EmailSystem.Client:19""]",[],135,62
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,81,0.11946953821789978,88,88,0,"[""Forward.EmailSystem.Client:22"", ""Forward.EmailSystem.Client:24"", ""Forward.EmailSystem.Client:25""]",[],12,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,82,0.14828381497891113,80,80,0,"[""Forward.EmailSystem.Client:26""]",[],12,25
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,83,0.8418904867589738,2,2,0,"[""Forward.EmailSystem.Client:29"", ""Forward.EmailSystem.Client:31""]",[],143,20
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,84,0.8279179669655873,4,4,0,"[""Forward.EmailSystem.Client:32""]",[],134,14
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,85,0.8393380646031589,3,3,1,"[""Forward.EmailSystem.Client:33""]","[""Forward.EmailSystem.Client:33""]",134,10
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,86,0.8470620545708475,1,1,0,"[""Forward.EmailSystem.Client:34""]",[],127,0
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,87,0.19344999223889095,71,71,0,"[""Keys.EmailSystem.Client:10"", ""Keys.EmailSystem.Client:9""]",[],38,180
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,88,0.3854536832393732,26,26,0,"[""Keys.EmailSystem.Client:13"", ""Keys.EmailSystem.Client:14""]",[],112,365
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,89,0.1604416573827658,76,76,0,"[""Keys.EmailSystem.Client:18"", ""Keys.EmailSystem.Client:19""]",[],27,133
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,90,0.0966796727478538,94,94,0,"[""Keys.EmailSystem.Client:22"", ""Keys.EmailSystem.Client:23""]",[],15,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,91,0.41189948605253096,21,21,0,"[""Keys.EmailSystem.Client:27"", ""Keys.EmailSystem.Client:28""]",[],100,233
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,92,0.13738701759630043,81,81,0,"[""Keys.EmailSystem.Client:29""]",[],21,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,93,0.13394965273539605,83,83,0,"[""Keys.EmailSystem.Client:30""]",[],17,74
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,94,0.4278444196873755,17,17,0,"[""Keys.EmailSystem.Client:33""]",[],90,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,95,0.2645293687380278,60,60,0,"[""Keys.EmailSystem.Client:36"", ""Keys.EmailSystem.Client:37"", ""Keys.EmailSystem.Client:38""]",[],51,159
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,96,0.25555964952096183,61,62,0,"[""Keys.EmailSystem.Client:39""]",[],34,66
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,97,0.15847754035850614,78,78,0,"[""Keys.EmailSystem.Client:40""]",[],23,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,98,0.21259760138109354,70,70,0,"[""Keys.EmailSystem.Client:48"", ""Keys.EmailSystem.Client:49"", ""Keys.EmailSystem.Client:50"", ""Keys.EmailSystem.Client:51""]",[],44,198
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,99,0.1556512706207772,79,79,0,"[""Keys.EmailSystem.Client:54"", ""Keys.EmailSystem.Client:55""]",[],27,143
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,100,0.17241627733995446,75,75,0,"[""Keys.EmailSystem.Client:58"", ""Keys.EmailSystem.Client:59""]",[],28,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,101,0.28732508361695536,52,52,0,"[""Sign.EmailSystem.Client:10"", ""Sign.EmailSystem.Client:11""]",[],51,127
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,102,0.3011799352898825,48,48,0,"[""Sign.EmailSystem.Client:12""]",[],51,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,103,0.2774599092972287,56,56,0,"[""Sign.EmailSystem.Client:15"", ""Sign.EmailSystem.Client:16""]",[],54,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,104,0.2960248720069589,50,50,0,"[""Sign.EmailSystem.Client:17""]",[],54,134
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,105,0.27803215308545837,55,55,0,"[""Sign.EmailSystem.Client:18""]",[],45,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,106,0.18285298325492907,73,73,0,"[""Sign.EmailSystem.Client:19""]",[],19,42
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,107,0.1843704614175343,72,72,0,"[""Sign.EmailSystem.Client:20""]",[],19,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,108,0.28493398725886254,54,54,0,"[""Sign.EmailSystem.Client:31"", ""Sign.EmailSystem.Client:33"", ""Verify.EmailSystem.Client:21"", ""Verify.EmailSystem.Client:22""]",[],51,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,109,0.04169381992250833,115,115,0,"[""Sign.EmailSystem.Email:14"", ""Sign.EmailSystem.Email:16"", ""Verify.EmailSystem.Email:6"", ""Verify.EmailSystem.Email:7""]",[],4,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,110,0.053149400345273386,114,114,0,"[""Sign.EmailSystem.Email:17"", ""Sign.EmailSystem.Email:18"", ""Verify.EmailSystem.Email:8""]",[],4,28
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,111,0.21849510977216466,68,68,1,"[""Sign.EmailSystem.Email:21"", ""Sign.EmailSystem.Email:23""]","[""Sign.EmailSystem.Email:23""]",26,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,112,0.15934863923963993,77,77,0,"[""Sign.EmailSystem.Email:26"", ""Sign.EmailSystem.Email:28""]",[],20,69
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,113,0.11251467552090619,90,90,0,"[""Sign.EmailSystem.Email:31"", ""Sign.EmailSystem.Email:33""]",[],11,43
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,114,0.13266892260349383,85,85,0,"[""Sign.EmailSystem.Email:36"", ""Sign.EmailSystem.Email:38""]",[],18,86
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,115,0.4369902195443293,16,16,0,"[""Verify.EmailSystem.Client:13"", ""Verify.EmailSystem.Client:14""]",[],78,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,116,0.4606281363257027,15,15,0,"[""Verify.EmailSystem.Client:15""]",[],78,84
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,117,0.026574700172636693,120,120,0,"[""Verify.EmailSystem.Client:16""]",[],1,7
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,118,0.5102946367862587,13,13,0,"[""Verify.EmailSystem.Client:6"", ""Verify.EmailSystem.Client:7""]",[],78,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,119,0.5307965044600287,11,11,0,"[""Verify.EmailSystem.Client:8""]",[],78,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,120,0.040914427462147705,116,116,0,"[""Verify.EmailSystem.Email:11"", ""Verify.EmailSystem.Email:12""]",[],4,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Ochiai,121,0.03925343359894298,117,117,0,"[""Verify.EmailSystem.Email:15"", ""Verify.EmailSystem.Email:16""]",[],3,30
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,0,0.5327204397925273,115,115,0,"[""Addressbook.EmailSystem.Client:10""]",[],8,85
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,1,0.5604496144294864,108,108,0,"[""Addressbook.EmailSystem.Client:11""]",[],6,57
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,2,0.7964761449875285,55,55,0,"[""Addressbook.EmailSystem.Client:14""]",[],42,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,3,0.5347556647032866,114,114,0,"[""Addressbook.EmailSystem.Client:18"", ""Addressbook.EmailSystem.Client:19""]",[],13,137
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,4,0.42581926514399204,121,121,0,"[""Addressbook.EmailSystem.Client:20""]",[],3,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,5,0.5496893797455872,112,112,0,"[""Addressbook.EmailSystem.Client:25"", ""Addressbook.EmailSystem.Client:26"", ""Addressbook.EmailSystem.Client:27""]",[],13,129
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,6,0.8129401799039975,52,52,0,"[""Addressbook.EmailSystem.Client:32"", ""Addressbook.EmailSystem.Client:33""]",[],47,131
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,7,0.8283163726634554,48,48,0,"[""Addressbook.EmailSystem.Client:35""]",[],47,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,8,0.6566615620214395,91,91,0,"[""Addressbook.EmailSystem.Client:38""]",[],6,38
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,9,0.7676333691371285,60,60,0,"[""Addressbook.EmailSystem.Client:44"", ""Addressbook.EmailSystem.Client:45""]",[],6,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,10,0.8213791814614091,51,51,0,"[""Addressbook.EmailSystem.Client:48""]",[],41,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,11,0.5501466275659824,111,111,0,"[""Addressbook.EmailSystem.Client:56"", ""Addressbook.EmailSystem.Client:57"", ""Addressbook.EmailSystem.Client:58"", ""Addressbook.EmailSystem.Client:59""]",[],21,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,12,0.555161226448144,110,110,0,"[""Addressbook.EmailSystem.Client:62"", ""Addressbook.EmailSystem.Client:63""]",[],17,165
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,13,0.4971882427966839,119,119,0,"[""Addressbook.EmailSystem.Client:66"", ""Addressbook.EmailSystem.Client:67""]",[],12,147
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,14,0.5578684429641965,109,109,0,"[""Addressbook.EmailSystem.Client:70"", ""Addressbook.EmailSystem.Client:71""]",[],10,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,15,0.7758277546589469,59,59,0,"[""Addressbook.EmailSystem.Client:8"", ""Addressbook.EmailSystem.Client:9""]",[],48,168
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,16,0.9345854615406484,17,17,1,"[""AutoResponder.EmailSystem.Client:12"", ""AutoResponder.EmailSystem.Client:14""]","[""AutoResponder.EmailSystem.Client:14""]",46,39
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,17,0.8652649814946058,26,26,0,"[""AutoResponder.EmailSystem.Client:17"", ""AutoResponder.EmailSystem.Client:19""]",[],123,232
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,18,0.9204748544784688,20,20,0,"[""AutoResponder.EmailSystem.Client:22"", ""AutoResponder.EmailSystem.Client:24"", ""AutoResponder.EmailSystem.Client:25""]",[],43,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,19,0.9270279238604712,19,19,0,"[""AutoResponder.EmailSystem.Client:26""]",[],43,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,20,0.9577096080529383,8,8,0,"[""AutoResponder.EmailSystem.Client:27""]",[],43,23
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,21,0.959473804716608,7,7,0,"[""AutoResponder.EmailSystem.Client:28""]",[],43,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,22,0.9546460781060316,11,11,0,"[""AutoResponder.EmailSystem.Client:31"", ""AutoResponder.EmailSystem.Client:33"", ""AutoResponder.EmailSystem.Client:34""]",[],106,61
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,23,0.9626030002112825,6,6,0,"[""AutoResponder.EmailSystem.Client:35""]",[],17,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,24,0.6200965095215624,99,99,0,"[""Base.EmailSystem.Client:12"", ""Base.EmailSystem.Client:13"", ""Base.EmailSystem.Client:54"", ""Base.EmailSystem.Client:55"", ""Base.EmailSystem.Client:56"", ""Base.EmailSystem.Client:65"", ""Base.EmailSystem.Client:66"", ""Base.EmailSystem.Client:67""]",[],171,1269
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,25,0.9187027390354562,21,21,0,"[""Base.EmailSystem.Client:18"", ""Base.EmailSystem.Client:19""]",[],153,164
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,26,0.9492902721708556,13,13,0,"[""Base.EmailSystem.Client:23"", ""Base.EmailSystem.Client:24""]",[],153,99
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,27,0.8286329991567507,47,47,0,"[""Base.EmailSystem.Client:29"", ""Base.EmailSystem.Client:30""]",[],99,248
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,28,0.8509039072118189,34,34,0,"[""Base.EmailSystem.Client:35"", ""Base.EmailSystem.Client:36""]",[],98,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,29,0.8533506620095849,32,32,0,"[""Base.EmailSystem.Client:37""]",[],98,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,30,0.8122442794362782,53,53,0,"[""Base.EmailSystem.Client:40"", ""Base.EmailSystem.Client:42"", ""Base.EmailSystem.Client:43"", ""Base.EmailSystem.Client:44""]",[],50,140
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,31,0.8486652522245797,37,37,0,"[""Base.EmailSystem.Client:45""]",[],50,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,32,0.8582866293034428,28,30,0,"[""Base.EmailSystem.Client:46""]",[],50,100
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,33,0.9380469023451172,16,16,0,"[""Base.EmailSystem.Client:47""]",[],50,40
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,34,0.7220124511624164,76,76,0,"[""Base.EmailSystem.Client:59"", ""Base.EmailSystem.Client:60""]",[],113,527
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,35,0.6243958267338368,98,98,0,"[""Base.EmailSystem.Client:68""]",[],171,1246
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,36,0.12735372735372735,122,122,0,"[""Base.EmailSystem.Client:73"", ""Base.EmailSystem.Client:74""]",[],2,166
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,37,0.7256226732015493,74,74,0,"[""Base.EmailSystem.Client:78"", ""Base.EmailSystem.Client:79""]",[],81,371
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,38,0.7277756125771615,73,73,0,"[""Base.EmailSystem.Client:80""]",[],81,367
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,39,0.8404217788405002,42,42,0,"[""Base.EmailSystem.Client:81""]",[],70,161
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,40,0.6158559938720797,100,100,0,"[""Base.EmailSystem.Client:84""]",[],27,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,41,0.67245867703792,85,85,0,"[""Base.EmailSystem.Client:87"", ""Base.EmailSystem.Client:88"", ""Base.EmailSystem.Client:89""]",[],20,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,42,0.7057622989943546,80,80,0,"[""Base.EmailSystem.Client:90""]",[],20,101
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,43,0.6382092040245282,94,94,0,"[""Base.EmailSystem.Client:94"", ""Base.EmailSystem.Client:96""]",[],45,309
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,44,0.6084091374879791,102,102,0,"[""Base.EmailSystem.Email:13"", ""Base.EmailSystem.Email:14""]",[],162,1263
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,45,0.6660111573504759,88,88,0,"[""Base.EmailSystem.Email:17"", ""Base.EmailSystem.Email:18"", ""Base.EmailSystem.Email:19"", ""Base.EmailSystem.Email:20"", ""Base.EmailSystem.Email:21"", ""Base.EmailSystem.Email:22"", ""Base.EmailSystem.Email:23""]",[],121,735
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,46,0.6144674997134013,101,101,0,"[""Base.EmailSystem.Email:26"", ""Base.EmailSystem.Email:27""]",[],10,76
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,47,0.5852726404149321,107,107,0,"[""Base.EmailSystem.Email:30"", ""Base.EmailSystem.Email:31""]",[],12,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,48,0.5972976737707202,106,106,0,"[""Base.EmailSystem.Email:32""]",[],12,98
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,49,0.7291276993708553,71,72,0,"[""Base.EmailSystem.Email:33"", ""Base.EmailSystem.Email:34"", ""Base.EmailSystem.Email:35"", ""Base.EmailSystem.Email:36""]",[],12,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,50,0.765256096664812,62,62,0,"[""Base.EmailSystem.Email:47"", ""Base.EmailSystem.Email:48""]",[],102,379
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,51,0.6956296031926285,83,83,0,"[""Base.EmailSystem.Email:51"", ""Base.EmailSystem.Email:52""]",[],60,318
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,52,0.5184692582068798,116,117,0,"[""Base.EmailSystem.Email:55"", ""Base.EmailSystem.Email:56""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,53,0.7551005006163367,66,66,0,"[""Base.EmailSystem.Email:59"", ""Base.EmailSystem.Email:60""]",[],84,330
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,54,0.6603785017470865,89,89,0,"[""Base.EmailSystem.Email:63"", ""Base.EmailSystem.Email:64""]",[],122,760
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,55,0.6695862641691569,87,87,0,"[""Base.EmailSystem.Email:67"", ""Base.EmailSystem.Email:68""]",[],132,789
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,56,0.6710799367091728,86,86,0,"[""Base.EmailSystem.Email:71"", ""Base.EmailSystem.Email:72""]",[],127,754
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,57,0.6731009312923552,84,84,0,"[""Base.EmailSystem.Email:75"", ""Base.EmailSystem.Email:76""]",[],128,753
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,58,0.5184692582068798,116,117,0,"[""Base.EmailSystem.Email:79"", ""Base.EmailSystem.Email:80""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,59,0.760077575959794,64,64,0,"[""Base.EmailSystem.Util:5""]",[],153,585
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,60,0.9538390734064586,12,12,0,"[""Decrypt.EmailSystem.Client:10"", ""Decrypt.EmailSystem.Client:19""]",[],87,51
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,61,0.9314187086850849,18,18,0,"[""Decrypt.EmailSystem.Client:11""]",[],37,33
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,62,0.6022471910112359,103,104,0,"[""Decrypt.EmailSystem.Client:13"", ""Decrypt.EmailSystem.Client:14""]",[],1,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,63,0.9393847827400738,15,15,0,"[""Decrypt.EmailSystem.Client:6"", ""Decrypt.EmailSystem.Client:9""]",[],87,68
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,64,0.8506156720455316,35,35,0,"[""Encrypt.EmailSystem.Client:11"", ""Encrypt.EmailSystem.Client:14""]",[],55,117
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,65,0.8582866293034428,28,30,0,"[""Encrypt.EmailSystem.Client:15""]",[],55,110
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,66,0.8672246164707959,25,25,0,"[""Encrypt.EmailSystem.Client:16"", ""Encrypt.EmailSystem.Client:26""]",[],55,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,67,0.8360711674384597,44,44,0,"[""Encrypt.EmailSystem.Client:17"", ""Encrypt.EmailSystem.Client:18"", ""Encrypt.EmailSystem.Client:19""]",[],8,19
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,68,0.8465047414248952,39,39,0,"[""Encrypt.EmailSystem.Client:36"", ""Encrypt.EmailSystem.Client:38""]",[],56,123
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,69,0.955568875159451,9,9,0,"[""Encrypt.EmailSystem.Client:42"", ""Encrypt.EmailSystem.Client:44""]",[],87,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,70,0.6022471910112359,103,104,0,"[""Encrypt.EmailSystem.Email:11""]",[],2,16
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,71,0.6583611159852606,90,90,0,"[""Encrypt.EmailSystem.Email:14"", ""Encrypt.EmailSystem.Email:15""]",[],7,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,72,0.7653238143804182,61,61,0,"[""Encrypt.EmailSystem.Email:16""]",[],7,26
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,73,0.8260928198508871,50,50,0,"[""Encrypt.EmailSystem.Email:20"", ""Encrypt.EmailSystem.Email:21""]",[],40,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,74,0.8582866293034428,28,30,0,"[""Encrypt.EmailSystem.Email:25"", ""Encrypt.EmailSystem.Email:26""]",[],25,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,75,0.7247650598336827,75,75,0,"[""Encrypt.EmailSystem.Email:29"", ""Encrypt.EmailSystem.Email:30""]",[],10,46
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,76,0.6290552435241847,97,97,0,"[""Encrypt.EmailSystem.Email:33"", ""Encrypt.EmailSystem.Email:34""]",[],7,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,77,0.6385296119809394,93,93,0,"[""Encrypt.EmailSystem.Email:7"", ""Encrypt.EmailSystem.Email:8""]",[],7,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,78,0.654296875,92,92,0,"[""Encrypt.EmailSystem.Email:9""]",[],5,32
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,79,0.7481813545217835,67,67,0,"[""Forward.EmailSystem.Client:12"", ""Forward.EmailSystem.Client:14""]",[],13,53
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,80,0.9634704108330504,5,5,0,"[""Forward.EmailSystem.Client:17"", ""Forward.EmailSystem.Client:19""]",[],135,62
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,81,0.763600747929837,63,63,0,"[""Forward.EmailSystem.Client:22"", ""Forward.EmailSystem.Client:24"", ""Forward.EmailSystem.Client:25""]",[],12,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,82,0.8532484329917421,33,33,0,"[""Forward.EmailSystem.Client:26""]",[],12,25
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,83,0.988585505526679,4,4,0,"[""Forward.EmailSystem.Client:29"", ""Forward.EmailSystem.Client:31""]",[],143,20
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,84,0.9914485081477289,3,3,0,"[""Forward.EmailSystem.Client:32""]",[],134,14
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,85,0.9938768308967503,2,2,1,"[""Forward.EmailSystem.Client:33""]","[""Forward.EmailSystem.Client:33""]",134,10
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,86,1.0,1,1,0,"[""Forward.EmailSystem.Client:34""]",[],127,0
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,87,0.718879045635831,77,77,0,"[""Keys.EmailSystem.Client:10"", ""Keys.EmailSystem.Client:9""]",[],38,180
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,88,0.7879947363757781,57,57,0,"[""Keys.EmailSystem.Client:13"", ""Keys.EmailSystem.Client:14""]",[],112,365
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,89,0.7109015215709391,79,79,0,"[""Keys.EmailSystem.Client:18"", ""Keys.EmailSystem.Client:19""]",[],27,133
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,90,0.6002575732123859,105,105,0,"[""Keys.EmailSystem.Client:22"", ""Keys.EmailSystem.Client:23""]",[],15,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,91,0.8386761122042239,43,43,0,"[""Keys.EmailSystem.Client:27"", ""Keys.EmailSystem.Client:28""]",[],100,233
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,92,0.6962007700514914,81,81,0,"[""Keys.EmailSystem.Client:29""]",[],21,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,93,0.7356396076373471,70,70,0,"[""Keys.EmailSystem.Client:30""]",[],17,74
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,94,0.8720173535791758,24,24,0,"[""Keys.EmailSystem.Client:33""]",[],90,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,95,0.7953042833140588,56,56,0,"[""Keys.EmailSystem.Client:36"", ""Keys.EmailSystem.Client:37"", ""Keys.EmailSystem.Client:38""]",[],51,159
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,96,0.8618789756201376,27,27,0,"[""Keys.EmailSystem.Client:39""]",[],34,66
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,97,0.7437258687258688,68,68,0,"[""Keys.EmailSystem.Client:40""]",[],23,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,98,0.7291276993708553,71,72,0,"[""Keys.EmailSystem.Client:48"", ""Keys.EmailSystem.Client:49"", ""Keys.EmailSystem.Client:50"", ""Keys.EmailSystem.Client:51""]",[],44,198
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,99,0.6957775934806909,82,82,0,"[""Keys.EmailSystem.Client:54"", ""Keys.EmailSystem.Client:55""]",[],27,143
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,100,0.7370501786393939,69,69,0,"[""Keys.EmailSystem.Client:58"", ""Keys.EmailSystem.Client:59""]",[],28,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,101,0.82947588812271,46,46,0,"[""Sign.EmailSystem.Client:10"", ""Sign.EmailSystem.Client:11""]",[],51,127
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,102,0.8476870479335767,38,38,0,"[""Sign.EmailSystem.Client:12""]",[],51,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,103,0.8034643570952699,54,54,0,"[""Sign.EmailSystem.Client:15"", ""Sign.EmailSystem.Client:16""]",[],54,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,104,0.829971181556196,45,45,0,"[""Sign.EmailSystem.Client:17""]",[],54,134
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,105,0.8410701676386746,41,41,0,"[""Sign.EmailSystem.Client:18""]",[],45,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,106,0.8456715798214657,40,40,0,"[""Sign.EmailSystem.Client:19""]",[],19,42
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,107,0.8487904486070885,36,36,0,"[""Sign.EmailSystem.Client:20""]",[],19,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,108,0.8261480574822068,49,49,0,"[""Sign.EmailSystem.Client:31"", ""Sign.EmailSystem.Client:33"", ""Verify.EmailSystem.Client:21"", ""Verify.EmailSystem.Client:22""]",[],51,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,109,0.5023430178069354,118,118,0,"[""Sign.EmailSystem.Email:14"", ""Sign.EmailSystem.Email:16"", ""Verify.EmailSystem.Email:6"", ""Verify.EmailSystem.Email:7""]",[],4,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,110,0.6337570203960982,95,96,0,"[""Sign.EmailSystem.Email:17"", ""Sign.EmailSystem.Email:18"", ""Verify.EmailSystem.Email:8""]",[],4,28
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,111,0.853633885639031,31,31,1,"[""Sign.EmailSystem.Email:21"", ""Sign.EmailSystem.Email:23""]","[""Sign.EmailSystem.Email:23""]",26,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,112,0.7783202947742908,58,58,0,"[""Sign.EmailSystem.Email:26"", ""Sign.EmailSystem.Email:28""]",[],20,69
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,113,0.7560185927231928,65,65,0,"[""Sign.EmailSystem.Email:31"", ""Sign.EmailSystem.Email:33""]",[],11,43
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,114,0.7171368045490021,78,78,0,"[""Sign.EmailSystem.Email:36"", ""Sign.EmailSystem.Email:38""]",[],18,86
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,115,0.902561445549043,23,23,0,"[""Verify.EmailSystem.Client:13"", ""Verify.EmailSystem.Client:14""]",[],78,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,116,0.9183525535420098,22,22,0,"[""Verify.EmailSystem.Client:15""]",[],78,84
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,117,0.6337570203960982,95,96,0,"[""Verify.EmailSystem.Client:16""]",[],1,7
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,118,0.9459358561004582,14,14,0,"[""Verify.EmailSystem.Client:6"", ""Verify.EmailSystem.Client:7""]",[],78,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,119,0.9555022283167638,10,10,0,"[""Verify.EmailSystem.Client:8""]",[],78,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,120,0.4921381843222771,120,120,0,"[""Verify.EmailSystem.Email:11"", ""Verify.EmailSystem.Email:12""]",[],4,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Tarantula,121,0.5477772100153296,113,113,0,"[""Verify.EmailSystem.Email:15"", ""Verify.EmailSystem.Email:16""]",[],3,30
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,0,7.96037296037296,105,105,0,"[""Addressbook.EmailSystem.Client:10""]",[],8,85
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,1,5.973426573426574,112,112,0,"[""Addressbook.EmailSystem.Client:11""]",[],6,57
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,2,41.93939393939394,64,64,0,"[""Addressbook.EmailSystem.Client:14""]",[],42,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,3,12.936130536130536,91,91,0,"[""Addressbook.EmailSystem.Client:18"", ""Addressbook.EmailSystem.Client:19""]",[],13,137
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,4,2.977156177156177,118,118,0,"[""Addressbook.EmailSystem.Client:20""]",[],3,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,5,12.93986013986014,90,90,0,"[""Addressbook.EmailSystem.Client:25"", ""Addressbook.EmailSystem.Client:26"", ""Addressbook.EmailSystem.Client:27""]",[],13,129
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,6,46.93892773892774,55,55,0,"[""Addressbook.EmailSystem.Client:32"", ""Addressbook.EmailSystem.Client:33""]",[],47,131
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,7,46.944988344988346,54,54,0,"[""Addressbook.EmailSystem.Client:35""]",[],47,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,8,5.982284382284382,111,111,0,"[""Addressbook.EmailSystem.Client:38""]",[],6,38
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,9,5.98974358974359,110,110,0,"[""Addressbook.EmailSystem.Client:44"", ""Addressbook.EmailSystem.Client:45""]",[],6,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,10,40.94965034965035,65,65,0,"[""Addressbook.EmailSystem.Client:48""]",[],41,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,11,20.903030303030302,78,78,0,"[""Addressbook.EmailSystem.Client:56"", ""Addressbook.EmailSystem.Client:57"", ""Addressbook.EmailSystem.Client:58"", ""Addressbook.EmailSystem.Client:59""]",[],21,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,12,16.923076923076923,87,87,0,"[""Addressbook.EmailSystem.Client:62"", ""Addressbook.EmailSystem.Client:63""]",[],17,165
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,13,11.931468531468532,99,99,0,"[""Addressbook.EmailSystem.Client:66"", ""Addressbook.EmailSystem.Client:67""]",[],12,147
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,14,9.955244755244756,103,103,0,"[""Addressbook.EmailSystem.Client:70"", ""Addressbook.EmailSystem.Client:71""]",[],10,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,15,47.92167832167832,53,53,0,"[""Addressbook.EmailSystem.Client:8"", ""Addressbook.EmailSystem.Client:9""]",[],48,168
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,16,45.981818181818184,56,56,1,"[""AutoResponder.EmailSystem.Client:12"", ""AutoResponder.EmailSystem.Client:14""]","[""AutoResponder.EmailSystem.Client:14""]",46,39
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,17,122.89184149184149,15,15,0,"[""AutoResponder.EmailSystem.Client:17"", ""AutoResponder.EmailSystem.Client:19""]",[],123,232
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,18,42.97902097902098,63,63,0,"[""AutoResponder.EmailSystem.Client:22"", ""AutoResponder.EmailSystem.Client:24"", ""AutoResponder.EmailSystem.Client:25""]",[],43,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,19,42.98088578088578,62,62,0,"[""AutoResponder.EmailSystem.Client:26""]",[],43,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,20,42.98927738927739,61,61,0,"[""AutoResponder.EmailSystem.Client:27""]",[],43,23
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,21,42.98974358974359,60,60,0,"[""AutoResponder.EmailSystem.Client:28""]",[],43,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,22,105.97156177156177,20,20,0,"[""AutoResponder.EmailSystem.Client:31"", ""AutoResponder.EmailSystem.Client:33"", ""AutoResponder.EmailSystem.Client:34""]",[],106,61
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,23,16.996270396270397,85,85,0,"[""AutoResponder.EmailSystem.Client:35""]",[],17,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,24,170.4083916083916,2,2,0,"[""Base.EmailSystem.Client:12"", ""Base.EmailSystem.Client:13"", ""Base.EmailSystem.Client:54"", ""Base.EmailSystem.Client:55"", ""Base.EmailSystem.Client:56"", ""Base.EmailSystem.Client:65"", ""Base.EmailSystem.Client:66"", ""Base.EmailSystem.Client:67""]",[],171,1269
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,25,152.9235431235431,5,5,0,"[""Base.EmailSystem.Client:18"", ""Base.EmailSystem.Client:19""]",[],153,164
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,26,152.95384615384614,4,4,0,"[""Base.EmailSystem.Client:23"", ""Base.EmailSystem.Client:24""]",[],153,99
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,27,98.88438228438228,23,23,0,"[""Base.EmailSystem.Client:29"", ""Base.EmailSystem.Client:30""]",[],99,248
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,28,97.9030303030303,25,25,0,"[""Base.EmailSystem.Client:35"", ""Base.EmailSystem.Client:36""]",[],98,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,29,97.9048951048951,24,24,0,"[""Base.EmailSystem.Client:37""]",[],98,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,30,49.934731934731936,52,52,0,"[""Base.EmailSystem.Client:40"", ""Base.EmailSystem.Client:42"", ""Base.EmailSystem.Client:43"", ""Base.EmailSystem.Client:44""]",[],50,140
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,31,49.94965034965035,51,51,0,"[""Base.EmailSystem.Client:45""]",[],50,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,32,49.95337995337995,50,50,0,"[""Base.EmailSystem.Client:46""]",[],50,100
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,33,49.981351981351985,49,49,0,"[""Base.EmailSystem.Client:47""]",[],50,40
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,34,112.75431235431236,18,18,0,"[""Base.EmailSystem.Client:59"", ""Base.EmailSystem.Client:60""]",[],113,527
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,35,170.41911421911422,1,1,0,"[""Base.EmailSystem.Client:68""]",[],171,1246
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,36,1.9226107226107225,120,120,0,"[""Base.EmailSystem.Client:73"", ""Base.EmailSystem.Client:74""]",[],2,166
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,37,80.82703962703962,32,32,0,"[""Base.EmailSystem.Client:78"", ""Base.EmailSystem.Client:79""]",[],81,371
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,38,80.82890442890442,31,31,0,"[""Base.EmailSystem.Client:80""]",[],81,367
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,39,69.92494172494173,37,37,0,"[""Base.EmailSystem.Client:81""]",[],70,161
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,40,26.904895104895104,73,73,0,"[""Base.EmailSystem.Client:84""]",[],27,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,41,19.944988344988346,81,81,0,"[""Base.EmailSystem.Client:87"", ""Base.EmailSystem.Client:88"", ""Base.EmailSystem.Client:89""]",[],20,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,42,19.95291375291375,80,80,0,"[""Base.EmailSystem.Client:90""]",[],20,101
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,43,44.85594405594406,58,58,0,"[""Base.EmailSystem.Client:94"", ""Base.EmailSystem.Client:96""]",[],45,309
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,44,161.41118881118882,3,3,0,"[""Base.EmailSystem.Email:13"", ""Base.EmailSystem.Email:14""]",[],162,1263
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,45,120.65734265734265,17,17,0,"[""Base.EmailSystem.Email:17"", ""Base.EmailSystem.Email:18"", ""Base.EmailSystem.Email:19"", ""Base.EmailSystem.Email:20"", ""Base.EmailSystem.Email:21"", ""Base.EmailSystem.Email:22"", ""Base.EmailSystem.Email:23""]",[],121,735
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,46,9.964568764568764,102,102,0,"[""Base.EmailSystem.Email:26"", ""Base.EmailSystem.Email:27""]",[],10,76
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,47,11.951981351981352,96,96,0,"[""Base.EmailSystem.Email:30"", ""Base.EmailSystem.Email:31""]",[],12,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,48,11.954312354312354,95,95,0,"[""Base.EmailSystem.Email:32""]",[],12,98
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,49,11.974825174825174,94,94,0,"[""Base.EmailSystem.Email:33"", ""Base.EmailSystem.Email:34"", ""Base.EmailSystem.Email:35"", ""Base.EmailSystem.Email:36""]",[],12,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,50,101.82331002331003,21,21,0,"[""Base.EmailSystem.Email:47"", ""Base.EmailSystem.Email:48""]",[],102,379
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,51,59.851748251748255,38,38,0,"[""Base.EmailSystem.Email:51"", ""Base.EmailSystem.Email:52""]",[],60,318
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,52,11.937062937062937,97,98,0,"[""Base.EmailSystem.Email:55"", ""Base.EmailSystem.Email:56""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,53,83.84615384615384,30,30,0,"[""Base.EmailSystem.Email:59"", ""Base.EmailSystem.Email:60""]",[],84,330
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,54,121.64568764568764,16,16,0,"[""Base.EmailSystem.Email:63"", ""Base.EmailSystem.Email:64""]",[],122,760
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,55,131.63216783216782,11,11,0,"[""Base.EmailSystem.Email:67"", ""Base.EmailSystem.Email:68""]",[],132,789
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,56,126.64848484848486,14,14,0,"[""Base.EmailSystem.Email:71"", ""Base.EmailSystem.Email:72""]",[],127,754
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,57,127.64895104895105,12,12,0,"[""Base.EmailSystem.Email:75"", ""Base.EmailSystem.Email:76""]",[],128,753
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,58,11.937062937062937,97,98,0,"[""Base.EmailSystem.Email:79"", ""Base.EmailSystem.Email:80""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,59,152.72727272727272,6,6,0,"[""Base.EmailSystem.Util:5""]",[],153,585
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,60,86.97622377622378,28,28,0,"[""Decrypt.EmailSystem.Client:10"", ""Decrypt.EmailSystem.Client:19""]",[],87,51
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,61,36.98461538461538,68,68,0,"[""Decrypt.EmailSystem.Client:11""]",[],37,33
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,62,0.9962703962703963,122,122,0,"[""Decrypt.EmailSystem.Client:13"", ""Decrypt.EmailSystem.Client:14""]",[],1,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,63,86.96829836829836,29,29,0,"[""Decrypt.EmailSystem.Client:6"", ""Decrypt.EmailSystem.Client:9""]",[],87,68
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,64,54.945454545454545,42,42,0,"[""Encrypt.EmailSystem.Client:11"", ""Encrypt.EmailSystem.Client:14""]",[],55,117
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,65,54.94871794871795,41,41,0,"[""Encrypt.EmailSystem.Client:15""]",[],55,110
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,66,54.95244755244755,40,40,0,"[""Encrypt.EmailSystem.Client:16"", ""Encrypt.EmailSystem.Client:26""]",[],55,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,67,7.991142191142191,104,104,0,"[""Encrypt.EmailSystem.Client:17"", ""Encrypt.EmailSystem.Client:18"", ""Encrypt.EmailSystem.Client:19""]",[],8,19
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,68,55.94265734265734,39,39,0,"[""Encrypt.EmailSystem.Client:36"", ""Encrypt.EmailSystem.Client:38""]",[],56,123
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,69,86.97715617715617,27,27,0,"[""Encrypt.EmailSystem.Client:42"", ""Encrypt.EmailSystem.Client:44""]",[],87,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,70,1.9925407925407925,119,119,0,"[""Encrypt.EmailSystem.Email:11""]",[],2,16
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,71,6.97948717948718,107,107,0,"[""Encrypt.EmailSystem.Email:14"", ""Encrypt.EmailSystem.Email:15""]",[],7,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,72,6.987878787878788,106,106,0,"[""Encrypt.EmailSystem.Email:16""]",[],7,26
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,73,39.95244755244755,66,66,0,"[""Encrypt.EmailSystem.Email:20"", ""Encrypt.EmailSystem.Email:21""]",[],40,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,74,24.976689976689975,75,75,0,"[""Encrypt.EmailSystem.Email:25"", ""Encrypt.EmailSystem.Email:26""]",[],25,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,75,9.978554778554779,101,101,0,"[""Encrypt.EmailSystem.Email:29"", ""Encrypt.EmailSystem.Email:30""]",[],10,46
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,76,6.976689976689976,109,109,0,"[""Encrypt.EmailSystem.Email:33"", ""Encrypt.EmailSystem.Email:34""]",[],7,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,77,6.977622377622378,108,108,0,"[""Encrypt.EmailSystem.Email:7"", ""Encrypt.EmailSystem.Email:8""]",[],7,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,78,4.985081585081585,113,113,0,"[""Encrypt.EmailSystem.Email:9""]",[],5,32
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,79,12.975291375291375,89,89,0,"[""Forward.EmailSystem.Client:12"", ""Forward.EmailSystem.Client:14""]",[],13,53
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,80,134.97109557109556,8,8,0,"[""Forward.EmailSystem.Client:17"", ""Forward.EmailSystem.Client:19""]",[],135,62
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,81,11.979020979020978,93,93,0,"[""Forward.EmailSystem.Client:22"", ""Forward.EmailSystem.Client:24"", ""Forward.EmailSystem.Client:25""]",[],12,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,82,11.988344988344988,92,92,0,"[""Forward.EmailSystem.Client:26""]",[],12,25
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,83,142.99067599067598,7,7,0,"[""Forward.EmailSystem.Client:29"", ""Forward.EmailSystem.Client:31""]",[],143,20
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,84,133.9934731934732,10,10,0,"[""Forward.EmailSystem.Client:32""]",[],134,14
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,85,133.995337995338,9,9,1,"[""Forward.EmailSystem.Client:33""]","[""Forward.EmailSystem.Client:33""]",134,10
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,86,127.0,13,13,0,"[""Forward.EmailSystem.Client:34""]",[],127,0
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,87,37.91608391608391,67,67,0,"[""Keys.EmailSystem.Client:10"", ""Keys.EmailSystem.Client:9""]",[],38,180
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,88,111.82983682983684,19,19,0,"[""Keys.EmailSystem.Client:13"", ""Keys.EmailSystem.Client:14""]",[],112,365
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,89,26.93799533799534,71,71,0,"[""Keys.EmailSystem.Client:18"", ""Keys.EmailSystem.Client:19""]",[],27,133
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,90,14.943589743589744,88,88,0,"[""Keys.EmailSystem.Client:22"", ""Keys.EmailSystem.Client:23""]",[],15,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,91,99.8913752913753,22,22,0,"[""Keys.EmailSystem.Client:27"", ""Keys.EmailSystem.Client:28""]",[],100,233
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,92,20.94825174825175,77,77,0,"[""Keys.EmailSystem.Client:29""]",[],21,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,93,16.965501165501166,86,86,0,"[""Keys.EmailSystem.Client:30""]",[],17,74
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,94,89.92540792540792,26,26,0,"[""Keys.EmailSystem.Client:33""]",[],90,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,95,50.925874125874124,48,48,0,"[""Keys.EmailSystem.Client:36"", ""Keys.EmailSystem.Client:37"", ""Keys.EmailSystem.Client:38""]",[],51,159
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,96,33.96923076923077,69,69,0,"[""Keys.EmailSystem.Client:39""]",[],34,66
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,97,22.955244755244756,76,76,0,"[""Keys.EmailSystem.Client:40""]",[],23,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,98,43.90769230769231,59,59,0,"[""Keys.EmailSystem.Client:48"", ""Keys.EmailSystem.Client:49"", ""Keys.EmailSystem.Client:50"", ""Keys.EmailSystem.Client:51""]",[],44,198
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,99,26.933333333333334,72,72,0,"[""Keys.EmailSystem.Client:54"", ""Keys.EmailSystem.Client:55""]",[],27,143
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,100,27.943589743589744,70,70,0,"[""Keys.EmailSystem.Client:58"", ""Keys.EmailSystem.Client:59""]",[],28,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,101,50.94079254079254,46,46,0,"[""Sign.EmailSystem.Client:10"", ""Sign.EmailSystem.Client:11""]",[],51,127
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,102,50.94825174825175,45,45,0,"[""Sign.EmailSystem.Client:12""]",[],51,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,103,53.925407925407924,44,44,0,"[""Sign.EmailSystem.Client:15"", ""Sign.EmailSystem.Client:16""]",[],54,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,104,53.93752913752914,43,43,0,"[""Sign.EmailSystem.Client:17""]",[],54,134
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,105,44.95198135198135,57,57,0,"[""Sign.EmailSystem.Client:18""]",[],45,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,106,18.980419580419582,83,83,0,"[""Sign.EmailSystem.Client:19""]",[],19,42
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,107,18.98088578088578,82,82,0,"[""Sign.EmailSystem.Client:20""]",[],19,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,108,50.93939393939394,47,47,0,"[""Sign.EmailSystem.Client:31"", ""Sign.EmailSystem.Client:33"", ""Verify.EmailSystem.Client:21"", ""Verify.EmailSystem.Client:22""]",[],51,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,109,3.9776223776223776,115,115,0,"[""Sign.EmailSystem.Email:14"", ""Sign.EmailSystem.Email:16"", ""Verify.EmailSystem.Email:6"", ""Verify.EmailSystem.Email:7""]",[],4,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,110,3.986946386946387,114,114,0,"[""Sign.EmailSystem.Email:17"", ""Sign.EmailSystem.Email:18"", ""Verify.EmailSystem.Email:8""]",[],4,28
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,111,25.974825174825174,74,74,1,"[""Sign.EmailSystem.Email:21"", ""Sign.EmailSystem.Email:23""]","[""Sign.EmailSystem.Email:23""]",26,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,112,19.967832167832167,79,79,0,"[""Sign.EmailSystem.Email:26"", ""Sign.EmailSystem.Email:28""]",[],20,69
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,113,10.97995337995338,100,100,0,"[""Sign.EmailSystem.Email:31"", ""Sign.EmailSystem.Email:33""]",[],11,43
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,114,17.95990675990676,84,84,0,"[""Sign.EmailSystem.Email:36"", ""Sign.EmailSystem.Email:38""]",[],18,86
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,115,77.95244755244755,36,36,0,"[""Verify.EmailSystem.Client:13"", ""Verify.EmailSystem.Client:14""]",[],78,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,116,77.96083916083916,35,35,0,"[""Verify.EmailSystem.Client:15""]",[],78,84
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,117,0.9967365967365968,121,121,0,"[""Verify.EmailSystem.Client:16""]",[],1,7
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,118,77.97482517482517,34,34,0,"[""Verify.EmailSystem.Client:6"", ""Verify.EmailSystem.Client:7""]",[],78,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,119,77.97948717948718,33,33,0,"[""Verify.EmailSystem.Client:8""]",[],78,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,120,3.976689976689977,116,116,0,"[""Verify.EmailSystem.Email:11"", ""Verify.EmailSystem.Email:12""]",[],4,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Op2,121,2.986013986013986,117,117,0,"[""Verify.EmailSystem.Email:15"", ""Verify.EmailSystem.Email:16""]",[],3,30
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,0,0.08602150537634409,115,115,0,"[""Addressbook.EmailSystem.Client:10""]",[],8,85
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,1,0.09523809523809523,108,108,0,"[""Addressbook.EmailSystem.Client:11""]",[],6,57
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,2,0.2441860465116279,55,55,0,"[""Addressbook.EmailSystem.Client:14""]",[],42,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,3,0.08666666666666667,114,114,0,"[""Addressbook.EmailSystem.Client:18"", ""Addressbook.EmailSystem.Client:19""]",[],13,137
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,4,0.057692307692307696,121,121,0,"[""Addressbook.EmailSystem.Client:20""]",[],3,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,5,0.09154929577464789,112,112,0,"[""Addressbook.EmailSystem.Client:25"", ""Addressbook.EmailSystem.Client:26"", ""Addressbook.EmailSystem.Client:27""]",[],13,129
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,6,0.2640449438202247,52,52,0,"[""Addressbook.EmailSystem.Client:32"", ""Addressbook.EmailSystem.Client:33""]",[],47,131
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,7,0.28484848484848485,48,48,0,"[""Addressbook.EmailSystem.Client:35""]",[],47,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,8,0.13636363636363635,91,91,0,"[""Addressbook.EmailSystem.Client:38""]",[],6,38
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,9,0.21428571428571427,60,60,0,"[""Addressbook.EmailSystem.Client:44"", ""Addressbook.EmailSystem.Client:45""]",[],6,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,10,0.2751677852348993,51,51,0,"[""Addressbook.EmailSystem.Client:48""]",[],41,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,11,0.09170305676855896,111,111,0,"[""Addressbook.EmailSystem.Client:56"", ""Addressbook.EmailSystem.Client:57"", ""Addressbook.EmailSystem.Client:58"", ""Addressbook.EmailSystem.Client:59""]",[],21,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,12,0.09340659340659341,110,110,0,"[""Addressbook.EmailSystem.Client:62"", ""Addressbook.EmailSystem.Client:63""]",[],17,165
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,13,0.07547169811320754,119,119,0,"[""Addressbook.EmailSystem.Client:66"", ""Addressbook.EmailSystem.Client:67""]",[],12,147
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,14,0.09433962264150944,109,109,0,"[""Addressbook.EmailSystem.Client:70"", ""Addressbook.EmailSystem.Client:71""]",[],10,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,15,0.2222222222222222,59,59,0,"[""Addressbook.EmailSystem.Client:8"", ""Addressbook.EmailSystem.Client:9""]",[],48,168
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,16,0.5411764705882353,17,17,1,"[""AutoResponder.EmailSystem.Client:12"", ""AutoResponder.EmailSystem.Client:14""]","[""AutoResponder.EmailSystem.Client:14""]",46,39
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,17,0.3464788732394366,26,26,0,"[""AutoResponder.EmailSystem.Client:17"", ""AutoResponder.EmailSystem.Client:19""]",[],123,232
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,18,0.48863636363636365,20,20,0,"[""AutoResponder.EmailSystem.Client:22"", ""AutoResponder.EmailSystem.Client:24"", ""AutoResponder.EmailSystem.Client:25""]",[],43,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,19,0.5119047619047619,19,19,0,"[""AutoResponder.EmailSystem.Client:26""]",[],43,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,20,0.6515151515151515,8,8,0,"[""AutoResponder.EmailSystem.Client:27""]",[],43,23
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,21,0.6615384615384615,7,7,0,"[""AutoResponder.EmailSystem.Client:28""]",[],43,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,22,0.6347305389221557,11,11,0,"[""AutoResponder.EmailSystem.Client:31"", ""AutoResponder.EmailSystem.Client:33"", ""AutoResponder.EmailSystem.Client:34""]",[],106,61
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,23,0.68,6,6,0,"[""AutoResponder.EmailSystem.Client:35""]",[],17,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,24,0.11875,99,99,0,"[""Base.EmailSystem.Client:12"", ""Base.EmailSystem.Client:13"", ""Base.EmailSystem.Client:54"", ""Base.EmailSystem.Client:55"", ""Base.EmailSystem.Client:56"", ""Base.EmailSystem.Client:65"", ""Base.EmailSystem.Client:66"", ""Base.EmailSystem.Client:67""]",[],171,1269
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,25,0.48264984227129337,21,21,0,"[""Base.EmailSystem.Client:18"", ""Base.EmailSystem.Client:19""]",[],153,164
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,26,0.6071428571428571,13,13,0,"[""Base.EmailSystem.Client:23"", ""Base.EmailSystem.Client:24""]",[],153,99
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,27,0.28530259365994237,47,47,0,"[""Base.EmailSystem.Client:29"", ""Base.EmailSystem.Client:30""]",[],99,248
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,28,0.3202614379084967,34,34,0,"[""Base.EmailSystem.Client:35"", ""Base.EmailSystem.Client:36""]",[],98,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,29,0.32450331125827814,32,32,0,"[""Base.EmailSystem.Client:37""]",[],98,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,30,0.2631578947368421,53,53,0,"[""Base.EmailSystem.Client:40"", ""Base.EmailSystem.Client:42"", ""Base.EmailSystem.Client:43"", ""Base.EmailSystem.Client:44""]",[],50,140
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,31,0.31645569620253167,37,37,0,"[""Base.EmailSystem.Client:45""]",[],50,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,32,0.3333333333333333,28,30,0,"[""Base.EmailSystem.Client:46""]",[],50,100
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,33,0.5555555555555556,16,16,0,"[""Base.EmailSystem.Client:47""]",[],50,40
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,34,0.1765625,76,76,0,"[""Base.EmailSystem.Client:59"", ""Base.EmailSystem.Client:60""]",[],113,527
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,35,0.12067748764996472,98,98,0,"[""Base.EmailSystem.Client:68""]",[],171,1246
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,36,0.011904761904761904,122,122,0,"[""Base.EmailSystem.Client:73"", ""Base.EmailSystem.Client:74""]",[],2,166
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,37,0.17920353982300885,74,74,0,"[""Base.EmailSystem.Client:78"", ""Base.EmailSystem.Client:79""]",[],81,371
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,38,0.18080357142857142,73,73,0,"[""Base.EmailSystem.Client:80""]",[],81,367
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,39,0.30303030303030304,42,42,0,"[""Base.EmailSystem.Client:81""]",[],70,161
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,40,0.11688311688311688,100,100,0,"[""Base.EmailSystem.Client:84""]",[],27,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,41,0.14492753623188406,85,85,0,"[""Base.EmailSystem.Client:87"", ""Base.EmailSystem.Client:88"", ""Base.EmailSystem.Client:89""]",[],20,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,42,0.1652892561983471,80,80,0,"[""Base.EmailSystem.Client:90""]",[],20,101
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,43,0.1271186440677966,94,94,0,"[""Base.EmailSystem.Client:94"", ""Base.EmailSystem.Client:96""]",[],45,309
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,44,0.11368421052631579,102,102,0,"[""Base.EmailSystem.Email:13"", ""Base.EmailSystem.Email:14""]",[],162,1263
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,45,0.1413551401869159,88,88,0,"[""Base.EmailSystem.Email:17"", ""Base.EmailSystem.Email:18"", ""Base.EmailSystem.Email:19"", ""Base.EmailSystem.Email:20"", ""Base.EmailSystem.Email:21"", ""Base.EmailSystem.Email:22"", ""Base.EmailSystem.Email:23""]",[],121,735
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,46,0.11627906976744186,101,101,0,"[""Base.EmailSystem.Email:26"", ""Base.EmailSystem.Email:27""]",[],10,76
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,47,0.10434782608695652,107,107,0,"[""Base.EmailSystem.Email:30"", ""Base.EmailSystem.Email:31""]",[],12,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,48,0.10909090909090909,106,106,0,"[""Base.EmailSystem.Email:32""]",[],12,98
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,49,0.18181818181818182,71,72,0,"[""Base.EmailSystem.Email:33"", ""Base.EmailSystem.Email:34"", ""Base.EmailSystem.Email:35"", ""Base.EmailSystem.Email:36""]",[],12,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,50,0.21205821205821207,62,62,0,"[""Base.EmailSystem.Email:47"", ""Base.EmailSystem.Email:48""]",[],102,379
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,51,0.15873015873015872,83,83,0,"[""Base.EmailSystem.Email:51"", ""Base.EmailSystem.Email:52""]",[],60,318
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,52,0.08163265306122448,116,117,0,"[""Base.EmailSystem.Email:55"", ""Base.EmailSystem.Email:56""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,53,0.2028985507246377,66,66,0,"[""Base.EmailSystem.Email:59"", ""Base.EmailSystem.Email:60""]",[],84,330
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,54,0.1383219954648526,89,89,0,"[""Base.EmailSystem.Email:63"", ""Base.EmailSystem.Email:64""]",[],122,760
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,55,0.14332247557003258,87,87,0,"[""Base.EmailSystem.Email:67"", ""Base.EmailSystem.Email:68""]",[],132,789
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,56,0.1441543700340522,86,86,0,"[""Base.EmailSystem.Email:71"", ""Base.EmailSystem.Email:72""]",[],127,754
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,57,0.1452894438138479,84,84,0,"[""Base.EmailSystem.Email:75"", ""Base.EmailSystem.Email:76""]",[],128,753
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,58,0.08163265306122448,116,117,0,"[""Base.EmailSystem.Email:79"", ""Base.EmailSystem.Email:80""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,59,0.2073170731707317,64,64,0,"[""Base.EmailSystem.Util:5""]",[],153,585
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,60,0.6304347826086957,12,12,0,"[""Decrypt.EmailSystem.Client:10"", ""Decrypt.EmailSystem.Client:19""]",[],87,51
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,61,0.5285714285714286,18,18,0,"[""Decrypt.EmailSystem.Client:11""]",[],37,33
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,62,0.1111111111111111,103,104,0,"[""Decrypt.EmailSystem.Client:13"", ""Decrypt.EmailSystem.Client:14""]",[],1,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,63,0.5612903225806452,15,15,0,"[""Decrypt.EmailSystem.Client:6"", ""Decrypt.EmailSystem.Client:9""]",[],87,68
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,64,0.31976744186046513,35,35,0,"[""Encrypt.EmailSystem.Client:11"", ""Encrypt.EmailSystem.Client:14""]",[],55,117
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,65,0.3333333333333333,28,30,0,"[""Encrypt.EmailSystem.Client:15""]",[],55,110
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,66,0.3503184713375796,25,25,0,"[""Encrypt.EmailSystem.Client:16"", ""Encrypt.EmailSystem.Client:26""]",[],55,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,67,0.2962962962962963,44,44,0,"[""Encrypt.EmailSystem.Client:17"", ""Encrypt.EmailSystem.Client:18"", ""Encrypt.EmailSystem.Client:19""]",[],8,19
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,68,0.3128491620111732,39,39,0,"[""Encrypt.EmailSystem.Client:36"", ""Encrypt.EmailSystem.Client:38""]",[],56,123
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,69,0.6397058823529411,9,9,0,"[""Encrypt.EmailSystem.Client:42"", ""Encrypt.EmailSystem.Client:44""]",[],87,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,70,0.1111111111111111,103,104,0,"[""Encrypt.EmailSystem.Email:11""]",[],2,16
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,71,0.13725490196078433,90,90,0,"[""Encrypt.EmailSystem.Email:14"", ""Encrypt.EmailSystem.Email:15""]",[],7,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,72,0.21212121212121213,61,61,0,"[""Encrypt.EmailSystem.Email:16""]",[],7,26
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,73,0.28169014084507044,50,50,0,"[""Encrypt.EmailSystem.Email:20"", ""Encrypt.EmailSystem.Email:21""]",[],40,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,74,0.3333333333333333,28,30,0,"[""Encrypt.EmailSystem.Email:25"", ""Encrypt.EmailSystem.Email:26""]",[],25,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,75,0.17857142857142858,75,75,0,"[""Encrypt.EmailSystem.Email:29"", ""Encrypt.EmailSystem.Email:30""]",[],10,46
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,76,0.12280701754385964,97,97,0,"[""Encrypt.EmailSystem.Email:33"", ""Encrypt.EmailSystem.Email:34""]",[],7,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,77,0.12727272727272726,93,93,0,"[""Encrypt.EmailSystem.Email:7"", ""Encrypt.EmailSystem.Email:8""]",[],7,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,78,0.13513513513513514,92,92,0,"[""Encrypt.EmailSystem.Email:9""]",[],5,32
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,79,0.19696969696969696,67,67,0,"[""Forward.EmailSystem.Client:12"", ""Forward.EmailSystem.Client:14""]",[],13,53
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,80,0.6852791878172588,5,5,0,"[""Forward.EmailSystem.Client:17"", ""Forward.EmailSystem.Client:19""]",[],135,62
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,81,0.21052631578947367,63,63,0,"[""Forward.EmailSystem.Client:22"", ""Forward.EmailSystem.Client:24"", ""Forward.EmailSystem.Client:25""]",[],12,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,82,0.32432432432432434,33,33,0,"[""Forward.EmailSystem.Client:26""]",[],12,25
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,83,0.8773006134969326,4,4,0,"[""Forward.EmailSystem.Client:29"", ""Forward.EmailSystem.Client:31""]",[],143,20
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,84,0.9054054054054054,3,3,0,"[""Forward.EmailSystem.Client:32""]",[],134,14
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,85,0.9305555555555556,2,2,1,"[""Forward.EmailSystem.Client:33""]","[""Forward.EmailSystem.Client:33""]",134,10
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,86,1.0,1,1,0,"[""Forward.EmailSystem.Client:34""]",[],127,0
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,87,0.1743119266055046,77,77,0,"[""Keys.EmailSystem.Client:10"", ""Keys.EmailSystem.Client:9""]",[],38,180
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,88,0.2348008385744235,57,57,0,"[""Keys.EmailSystem.Client:13"", ""Keys.EmailSystem.Client:14""]",[],112,365
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,89,0.16875,79,79,0,"[""Keys.EmailSystem.Client:18"", ""Keys.EmailSystem.Client:19""]",[],27,133
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,90,0.11029411764705882,105,105,0,"[""Keys.EmailSystem.Client:22"", ""Keys.EmailSystem.Client:23""]",[],15,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,91,0.3003003003003003,43,43,0,"[""Keys.EmailSystem.Client:27"", ""Keys.EmailSystem.Client:28""]",[],100,233
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,92,0.1590909090909091,81,81,0,"[""Keys.EmailSystem.Client:29""]",[],21,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,93,0.18681318681318682,70,70,0,"[""Keys.EmailSystem.Client:30""]",[],17,74
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,94,0.36,24,24,0,"[""Keys.EmailSystem.Client:33""]",[],90,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,95,0.24285714285714285,56,56,0,"[""Keys.EmailSystem.Client:36"", ""Keys.EmailSystem.Client:37"", ""Keys.EmailSystem.Client:38""]",[],51,159
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,96,0.34,27,27,0,"[""Keys.EmailSystem.Client:39""]",[],34,66
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,97,0.19327731092436976,68,68,0,"[""Keys.EmailSystem.Client:40""]",[],23,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,98,0.18181818181818182,71,72,0,"[""Keys.EmailSystem.Client:48"", ""Keys.EmailSystem.Client:49"", ""Keys.EmailSystem.Client:50"", ""Keys.EmailSystem.Client:51""]",[],44,198
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,99,0.1588235294117647,82,82,0,"[""Keys.EmailSystem.Client:54"", ""Keys.EmailSystem.Client:55""]",[],27,143
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,100,0.18791946308724833,69,69,0,"[""Keys.EmailSystem.Client:58"", ""Keys.EmailSystem.Client:59""]",[],28,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,101,0.28651685393258425,46,46,0,"[""Sign.EmailSystem.Client:10"", ""Sign.EmailSystem.Client:11""]",[],51,127
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,102,0.3148148148148148,38,38,0,"[""Sign.EmailSystem.Client:12""]",[],51,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,103,0.2523364485981308,54,54,0,"[""Sign.EmailSystem.Client:15"", ""Sign.EmailSystem.Client:16""]",[],54,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,104,0.2872340425531915,45,45,0,"[""Sign.EmailSystem.Client:17""]",[],54,134
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,105,0.30405405405405406,41,41,0,"[""Sign.EmailSystem.Client:18""]",[],45,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,106,0.3114754098360656,40,40,0,"[""Sign.EmailSystem.Client:19""]",[],19,42
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,107,0.31666666666666665,36,36,0,"[""Sign.EmailSystem.Client:20""]",[],19,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,108,0.281767955801105,49,49,0,"[""Sign.EmailSystem.Client:31"", ""Sign.EmailSystem.Client:33"", ""Verify.EmailSystem.Client:21"", ""Verify.EmailSystem.Client:22""]",[],51,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,109,0.07692307692307693,118,118,0,"[""Sign.EmailSystem.Email:14"", ""Sign.EmailSystem.Email:16"", ""Verify.EmailSystem.Email:6"", ""Verify.EmailSystem.Email:7""]",[],4,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,110,0.125,95,96,0,"[""Sign.EmailSystem.Email:17"", ""Sign.EmailSystem.Email:18"", ""Verify.EmailSystem.Email:8""]",[],4,28
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,111,0.325,31,31,1,"[""Sign.EmailSystem.Email:21"", ""Sign.EmailSystem.Email:23""]","[""Sign.EmailSystem.Email:23""]",26,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,112,0.2247191011235955,58,58,0,"[""Sign.EmailSystem.Email:26"", ""Sign.EmailSystem.Email:28""]",[],20,69
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,113,0.2037037037037037,65,65,0,"[""Sign.EmailSystem.Email:31"", ""Sign.EmailSystem.Email:33""]",[],11,43
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,114,0.17307692307692307,78,78,0,"[""Sign.EmailSystem.Email:36"", ""Sign.EmailSystem.Email:38""]",[],18,86
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,115,0.43333333333333335,23,23,0,"[""Verify.EmailSystem.Client:13"", ""Verify.EmailSystem.Client:14""]",[],78,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,116,0.48148148148148145,22,22,0,"[""Verify.EmailSystem.Client:15""]",[],78,84
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,117,0.125,95,96,0,"[""Verify.EmailSystem.Client:16""]",[],1,7
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,118,0.5909090909090909,14,14,0,"[""Verify.EmailSystem.Client:6"", ""Verify.EmailSystem.Client:7""]",[],78,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,119,0.639344262295082,10,10,0,"[""Verify.EmailSystem.Client:8""]",[],78,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,120,0.07407407407407407,120,120,0,"[""Verify.EmailSystem.Email:11"", ""Verify.EmailSystem.Email:12""]",[],4,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Barinel,121,0.09090909090909091,113,113,0,"[""Verify.EmailSystem.Email:15"", ""Verify.EmailSystem.Email:16""]",[],3,30
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,0,0.25196850393700787,105,105,0,"[""Addressbook.EmailSystem.Client:10""]",[],8,85
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,1,0.15789473684210525,112,112,0,"[""Addressbook.EmailSystem.Client:11""]",[],6,57
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,2,6.656603773584906,65,65,0,"[""Addressbook.EmailSystem.Client:14""]",[],42,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,3,0.5614617940199336,95,95,0,"[""Addressbook.EmailSystem.Client:18"", ""Addressbook.EmailSystem.Client:19""]",[],13,137
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,4,0.04035874439461883,118,118,0,"[""Addressbook.EmailSystem.Client:20""]",[],3,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,5,0.5767918088737202,94,94,0,"[""Addressbook.EmailSystem.Client:25"", ""Addressbook.EmailSystem.Client:26"", ""Addressbook.EmailSystem.Client:27""]",[],13,129
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,6,8.46360153256705,59,59,0,"[""Addressbook.EmailSystem.Client:32"", ""Addressbook.EmailSystem.Client:33""]",[],47,131
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,7,8.90725806451613,57,57,0,"[""Addressbook.EmailSystem.Client:35""]",[],47,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,8,0.1722488038277512,111,111,0,"[""Addressbook.EmailSystem.Client:38""]",[],6,38
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,9,0.18652849740932642,110,110,0,"[""Addressbook.EmailSystem.Client:44"", ""Addressbook.EmailSystem.Client:45""]",[],6,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,10,6.889344262295082,63,63,0,"[""Addressbook.EmailSystem.Client:48""]",[],41,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,11,1.2115384615384615,86,86,0,"[""Addressbook.EmailSystem.Client:56"", ""Addressbook.EmailSystem.Client:57"", ""Addressbook.EmailSystem.Client:58"", ""Addressbook.EmailSystem.Client:59""]",[],21,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,12,0.8892307692307693,87,87,0,"[""Addressbook.EmailSystem.Client:62"", ""Addressbook.EmailSystem.Client:63""]",[],17,165
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,13,0.46153846153846156,101,101,0,"[""Addressbook.EmailSystem.Client:66"", ""Addressbook.EmailSystem.Client:67""]",[],12,147
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,14,0.38022813688212925,103,103,0,"[""Addressbook.EmailSystem.Client:70"", ""Addressbook.EmailSystem.Client:71""]",[],10,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,15,7.757575757575758,62,62,0,"[""Addressbook.EmailSystem.Client:8"", ""Addressbook.EmailSystem.Client:9""]",[],48,168
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,16,12.447058823529412,43,43,1,"[""AutoResponder.EmailSystem.Client:12"", ""AutoResponder.EmailSystem.Client:14""]","[""AutoResponder.EmailSystem.Client:14""]",46,39
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,17,52.8986013986014,11,11,0,"[""AutoResponder.EmailSystem.Client:17"", ""AutoResponder.EmailSystem.Client:19""]",[],123,232
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,18,10.329608938547485,51,51,0,"[""AutoResponder.EmailSystem.Client:22"", ""AutoResponder.EmailSystem.Client:24"", ""AutoResponder.EmailSystem.Client:25""]",[],43,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,19,10.565714285714286,50,50,0,"[""AutoResponder.EmailSystem.Client:26""]",[],43,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,20,11.777070063694268,45,45,0,"[""AutoResponder.EmailSystem.Client:27""]",[],43,23
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,21,11.852564102564102,44,44,0,"[""AutoResponder.EmailSystem.Client:28""]",[],43,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,22,85.12121212121212,8,8,0,"[""AutoResponder.EmailSystem.Client:31"", ""AutoResponder.EmailSystem.Client:33"", ""AutoResponder.EmailSystem.Client:34""]",[],106,61
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,23,1.7202380952380953,80,80,0,"[""AutoResponder.EmailSystem.Client:35""]",[],17,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,24,22.934117647058823,25,25,0,"[""Base.EmailSystem.Client:12"", ""Base.EmailSystem.Client:13"", ""Base.EmailSystem.Client:54"", ""Base.EmailSystem.Client:55"", ""Base.EmailSystem.Client:56"", ""Base.EmailSystem.Client:65"", ""Base.EmailSystem.Client:66"", ""Base.EmailSystem.Client:67""]",[],171,1269
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,25,124.51595744680851,7,7,0,"[""Base.EmailSystem.Client:18"", ""Base.EmailSystem.Client:19""]",[],153,164
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,26,190.3170731707317,5,5,0,"[""Base.EmailSystem.Client:23"", ""Base.EmailSystem.Client:24""]",[],153,99
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,27,30.06441717791411,22,22,0,"[""Base.EmailSystem.Client:29"", ""Base.EmailSystem.Client:30""]",[],99,248
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,28,33.46341463414634,17,17,0,"[""Base.EmailSystem.Client:35"", ""Base.EmailSystem.Client:36""]",[],98,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,29,33.936395759717314,16,16,0,"[""Base.EmailSystem.Client:37""]",[],98,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,30,9.363295880149813,55,55,0,"[""Base.EmailSystem.Client:40"", ""Base.EmailSystem.Client:42"", ""Base.EmailSystem.Client:43"", ""Base.EmailSystem.Client:44""]",[],50,140
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,31,10.638297872340425,49,49,0,"[""Base.EmailSystem.Client:45""]",[],50,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,32,11.013215859030836,47,47,0,"[""Base.EmailSystem.Client:46""]",[],50,100
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,33,14.970059880239521,36,36,0,"[""Base.EmailSystem.Client:47""]",[],50,40
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,34,21.60575296108291,27,27,0,"[""Base.EmailSystem.Client:59"", ""Base.EmailSystem.Client:60""]",[],113,527
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,35,23.355431309904155,24,24,0,"[""Base.EmailSystem.Client:68""]",[],171,1246
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,36,0.011730205278592375,120,120,0,"[""Base.EmailSystem.Client:73"", ""Base.EmailSystem.Client:74""]",[],2,166
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,37,14.049250535331906,38,38,0,"[""Base.EmailSystem.Client:78"", ""Base.EmailSystem.Client:79""]",[],81,371
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,38,14.170626349892009,37,37,0,"[""Base.EmailSystem.Client:80""]",[],81,367
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,39,18.28358208955224,33,33,0,"[""Base.EmailSystem.Client:81""]",[],70,161
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,40,2.059322033898305,76,76,0,"[""Base.EmailSystem.Client:84""]",[],27,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,41,1.4545454545454546,83,83,0,"[""Base.EmailSystem.Client:87"", ""Base.EmailSystem.Client:88"", ""Base.EmailSystem.Client:89""]",[],20,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,42,1.550387596899225,82,82,0,"[""Base.EmailSystem.Client:90""]",[],20,101
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,43,4.591836734693878,68,68,0,"[""Base.EmailSystem.Client:94"", ""Base.EmailSystem.Client:96""]",[],45,309
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,44,20.535211267605632,29,29,0,"[""Base.EmailSystem.Email:13"", ""Base.EmailSystem.Email:14""]",[],162,1263
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,45,18.509481668773706,32,32,0,"[""Base.EmailSystem.Email:17"", ""Base.EmailSystem.Email:18"", ""Base.EmailSystem.Email:19"", ""Base.EmailSystem.Email:20"", ""Base.EmailSystem.Email:21"", ""Base.EmailSystem.Email:22"", ""Base.EmailSystem.Email:23""]",[],121,735
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,46,0.411522633744856,102,102,0,"[""Base.EmailSystem.Email:26"", ""Base.EmailSystem.Email:27""]",[],10,76
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,47,0.5373134328358209,97,97,0,"[""Base.EmailSystem.Email:30"", ""Base.EmailSystem.Email:31""]",[],12,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,48,0.5475285171102662,96,96,0,"[""Base.EmailSystem.Email:32""]",[],12,98
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,49,0.6575342465753424,92,92,0,"[""Base.EmailSystem.Email:33"", ""Base.EmailSystem.Email:34"", ""Base.EmailSystem.Email:35"", ""Base.EmailSystem.Email:36""]",[],12,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,50,22.916299559471366,26,26,0,"[""Base.EmailSystem.Email:47"", ""Base.EmailSystem.Email:48""]",[],102,379
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,51,8.275862068965518,60,60,0,"[""Base.EmailSystem.Email:51"", ""Base.EmailSystem.Email:52""]",[],60,318
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,52,0.48,98,99,0,"[""Base.EmailSystem.Email:55"", ""Base.EmailSystem.Email:56""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,53,16.680851063829788,35,35,0,"[""Base.EmailSystem.Email:59"", ""Base.EmailSystem.Email:60""]",[],84,330
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,54,18.262576687116564,34,34,0,"[""Base.EmailSystem.Email:63"", ""Base.EmailSystem.Email:64""]",[],122,760
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,55,20.892086330935253,28,28,0,"[""Base.EmailSystem.Email:67"", ""Base.EmailSystem.Email:68""]",[],132,789
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,56,20.06094527363184,31,31,0,"[""Base.EmailSystem.Email:71"", ""Base.EmailSystem.Email:72""]",[],127,754
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,57,20.428927680798004,30,30,0,"[""Base.EmailSystem.Email:75"", ""Base.EmailSystem.Email:76""]",[],128,753
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,58,0.48,98,99,0,"[""Base.EmailSystem.Email:79"", ""Base.EmailSystem.Email:80""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,59,38.4384236453202,15,15,0,"[""Base.EmailSystem.Util:5""]",[],153,585
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,60,53.680851063829785,10,10,0,"[""Decrypt.EmailSystem.Client:10"", ""Decrypt.EmailSystem.Client:19""]",[],87,51
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,61,7.913294797687861,61,61,0,"[""Decrypt.EmailSystem.Client:11""]",[],37,33
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,62,0.005434782608695652,122,122,0,"[""Decrypt.EmailSystem.Client:13"", ""Decrypt.EmailSystem.Client:14""]",[],1,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,63,47.90506329113924,12,12,0,"[""Decrypt.EmailSystem.Client:6"", ""Decrypt.EmailSystem.Client:9""]",[],87,68
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,64,12.656903765690377,42,42,0,"[""Encrypt.EmailSystem.Client:11"", ""Encrypt.EmailSystem.Client:14""]",[],55,117
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,65,13.038793103448276,40,40,0,"[""Encrypt.EmailSystem.Client:15""]",[],55,110
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,66,13.504464285714286,39,39,0,"[""Encrypt.EmailSystem.Client:16"", ""Encrypt.EmailSystem.Client:26""]",[],55,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,67,0.3404255319148936,104,104,0,"[""Encrypt.EmailSystem.Client:17"", ""Encrypt.EmailSystem.Client:18"", ""Encrypt.EmailSystem.Client:19""]",[],8,19
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,68,12.852459016393443,41,41,0,"[""Encrypt.EmailSystem.Client:36"", ""Encrypt.EmailSystem.Client:38""]",[],56,123
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,69,54.45323741007194,9,9,0,"[""Encrypt.EmailSystem.Client:42"", ""Encrypt.EmailSystem.Client:44""]",[],87,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,70,0.020942408376963352,119,119,0,"[""Encrypt.EmailSystem.Email:11""]",[],2,16
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,71,0.22897196261682243,107,107,0,"[""Encrypt.EmailSystem.Email:14"", ""Encrypt.EmailSystem.Email:15""]",[],7,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,72,0.25,106,106,0,"[""Encrypt.EmailSystem.Email:16""]",[],7,26
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,73,6.694560669456067,64,64,0,"[""Encrypt.EmailSystem.Email:20"", ""Encrypt.EmailSystem.Email:21""]",[],40,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,74,3.094059405940594,71,71,0,"[""Encrypt.EmailSystem.Email:25"", ""Encrypt.EmailSystem.Email:26""]",[],25,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,75,0.4694835680751174,100,100,0,"[""Encrypt.EmailSystem.Email:29"", ""Encrypt.EmailSystem.Email:30""]",[],10,46
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,76,0.22272727272727272,109,109,0,"[""Encrypt.EmailSystem.Email:33"", ""Encrypt.EmailSystem.Email:34""]",[],7,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,77,0.22477064220183487,108,108,0,"[""Encrypt.EmailSystem.Email:7"", ""Encrypt.EmailSystem.Email:8""]",[],7,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,78,0.12254901960784313,113,113,0,"[""Encrypt.EmailSystem.Email:9""]",[],5,32
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,79,0.7788018433179723,89,89,0,"[""Forward.EmailSystem.Client:12"", ""Forward.EmailSystem.Client:14""]",[],13,53
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,80,175.2403846153846,6,6,0,"[""Forward.EmailSystem.Client:17"", ""Forward.EmailSystem.Client:19""]",[],135,62
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,81,0.6857142857142857,91,91,0,"[""Forward.EmailSystem.Client:22"", ""Forward.EmailSystem.Client:24"", ""Forward.EmailSystem.Client:25""]",[],12,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,82,0.7578947368421053,90,90,0,"[""Forward.EmailSystem.Client:26""]",[],12,25
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,83,378.68518518518516,1,1,0,"[""Forward.EmailSystem.Client:29"", ""Forward.EmailSystem.Client:31""]",[],143,20
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,84,315.0175438596491,4,4,0,"[""Forward.EmailSystem.Client:32""]",[],134,14
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,85,338.79245283018867,2,2,1,"[""Forward.EmailSystem.Client:33""]","[""Forward.EmailSystem.Client:33""]",134,10
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,86,322.58,3,3,0,"[""Forward.EmailSystem.Client:34""]",[],127,0
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,87,4.5266457680250785,69,69,0,"[""Keys.EmailSystem.Client:10"", ""Keys.EmailSystem.Client:9""]",[],38,180
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,88,29.172093023255815,23,23,0,"[""Keys.EmailSystem.Client:13"", ""Keys.EmailSystem.Client:14""]",[],112,365
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,89,2.5759717314487633,73,73,0,"[""Keys.EmailSystem.Client:18"", ""Keys.EmailSystem.Client:19""]",[],27,133
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,90,0.7950530035335689,88,88,0,"[""Keys.EmailSystem.Client:22"", ""Keys.EmailSystem.Client:23""]",[],15,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,91,32.25806451612903,20,20,0,"[""Keys.EmailSystem.Client:27"", ""Keys.EmailSystem.Client:28""]",[],100,233
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,92,1.651685393258427,81,81,0,"[""Keys.EmailSystem.Client:29""]",[],21,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,93,1.235042735042735,85,85,0,"[""Keys.EmailSystem.Client:30""]",[],17,74
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,94,32.79352226720648,19,19,0,"[""Keys.EmailSystem.Client:33""]",[],90,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,95,9.126315789473685,56,56,0,"[""Keys.EmailSystem.Client:36"", ""Keys.EmailSystem.Client:37"", ""Keys.EmailSystem.Client:38""]",[],51,159
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,96,5.5311004784688995,67,67,0,"[""Keys.EmailSystem.Client:39""]",[],34,66
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,97,2.116,75,75,0,"[""Keys.EmailSystem.Client:40""]",[],23,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,98,5.848942598187311,66,66,0,"[""Keys.EmailSystem.Client:48"", ""Keys.EmailSystem.Client:49"", ""Keys.EmailSystem.Client:50"", ""Keys.EmailSystem.Client:51""]",[],44,198
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,99,2.4880546075085324,74,74,0,"[""Keys.EmailSystem.Client:54"", ""Keys.EmailSystem.Client:55""]",[],27,143
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,100,2.903703703703704,72,72,0,"[""Keys.EmailSystem.Client:58"", ""Keys.EmailSystem.Client:59""]",[],28,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,101,10.280632411067193,53,53,0,"[""Sign.EmailSystem.Client:10"", ""Sign.EmailSystem.Client:11""]",[],51,127
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,102,10.974683544303797,48,48,0,"[""Sign.EmailSystem.Client:12""]",[],51,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,103,10.303886925795053,52,52,0,"[""Sign.EmailSystem.Client:15"", ""Sign.EmailSystem.Client:16""]",[],54,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,104,11.346303501945526,46,46,0,"[""Sign.EmailSystem.Client:17""]",[],54,134
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,105,8.617021276595745,58,58,0,"[""Sign.EmailSystem.Client:18""]",[],45,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,106,1.805,78,78,0,"[""Sign.EmailSystem.Client:19""]",[],19,42
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,107,1.814070351758794,77,77,0,"[""Sign.EmailSystem.Client:20""]",[],19,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,108,10.16015625,54,54,0,"[""Sign.EmailSystem.Client:31"", ""Sign.EmailSystem.Client:33"", ""Verify.EmailSystem.Client:21"", ""Verify.EmailSystem.Client:22""]",[],51,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,109,0.07239819004524888,115,115,0,"[""Sign.EmailSystem.Email:14"", ""Sign.EmailSystem.Email:16"", ""Verify.EmailSystem.Email:6"", ""Verify.EmailSystem.Email:7""]",[],4,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,110,0.07960199004975124,114,114,0,"[""Sign.EmailSystem.Email:17"", ""Sign.EmailSystem.Email:18"", ""Verify.EmailSystem.Email:8""]",[],4,28
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,111,3.297560975609756,70,70,1,"[""Sign.EmailSystem.Email:21"", ""Sign.EmailSystem.Email:23""]","[""Sign.EmailSystem.Email:23""]",26,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,112,1.7699115044247788,79,79,0,"[""Sign.EmailSystem.Email:26"", ""Sign.EmailSystem.Email:28""]",[],20,69
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,113,0.5789473684210527,93,93,0,"[""Sign.EmailSystem.Email:31"", ""Sign.EmailSystem.Email:33""]",[],11,43
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,114,1.3224489795918368,84,84,0,"[""Sign.EmailSystem.Email:36"", ""Sign.EmailSystem.Email:38""]",[],18,86
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,115,30.26865671641791,21,21,0,"[""Verify.EmailSystem.Client:13"", ""Verify.EmailSystem.Client:14""]",[],78,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,116,33.24590163934426,18,18,0,"[""Verify.EmailSystem.Client:15""]",[],78,84
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,117,0.00546448087431694,121,121,0,"[""Verify.EmailSystem.Client:16""]",[],1,7
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,118,39.76470588235294,14,14,0,"[""Verify.EmailSystem.Client:6"", ""Verify.EmailSystem.Client:7""]",[],78,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,119,42.54545454545455,13,13,0,"[""Verify.EmailSystem.Client:8""]",[],78,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,120,0.07174887892376682,116,116,0,"[""Verify.EmailSystem.Email:11"", ""Verify.EmailSystem.Email:12""]",[],4,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Dstar2,121,0.04411764705882353,117,117,0,"[""Verify.EmailSystem.Email:15"", ""Verify.EmailSystem.Email:16""]",[],3,30
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,0,0.030534351145038167,109,109,0,"[""Addressbook.EmailSystem.Client:10""]",[],8,85
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,1,0.02564102564102564,112,112,0,"[""Addressbook.EmailSystem.Client:11""]",[],6,57
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,2,0.13680781758957655,58,58,0,"[""Addressbook.EmailSystem.Client:14""]",[],42,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,3,0.041401273885350316,98,98,0,"[""Addressbook.EmailSystem.Client:18"", ""Addressbook.EmailSystem.Client:19""]",[],13,137
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,4,0.01327433628318584,118,118,0,"[""Addressbook.EmailSystem.Client:20""]",[],3,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,5,0.042483660130718956,97,97,0,"[""Addressbook.EmailSystem.Client:25"", ""Addressbook.EmailSystem.Client:26"", ""Addressbook.EmailSystem.Client:27""]",[],13,129
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,6,0.1525974025974026,49,49,0,"[""Addressbook.EmailSystem.Client:32"", ""Addressbook.EmailSystem.Client:33""]",[],47,131
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,7,0.15932203389830507,47,47,0,"[""Addressbook.EmailSystem.Client:35""]",[],47,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,8,0.027906976744186046,111,111,0,"[""Addressbook.EmailSystem.Client:38""]",[],6,38
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,9,0.03015075376884422,110,110,0,"[""Addressbook.EmailSystem.Client:44"", ""Addressbook.EmailSystem.Client:45""]",[],6,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,10,0.14385964912280702,53,53,0,"[""Addressbook.EmailSystem.Client:48""]",[],41,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,11,0.05454545454545454,88,88,0,"[""Addressbook.EmailSystem.Client:56"", ""Addressbook.EmailSystem.Client:57"", ""Addressbook.EmailSystem.Client:58"", ""Addressbook.EmailSystem.Client:59""]",[],21,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,12,0.049707602339181284,93,93,0,"[""Addressbook.EmailSystem.Client:62"", ""Addressbook.EmailSystem.Client:63""]",[],17,165
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,13,0.037037037037037035,103,103,0,"[""Addressbook.EmailSystem.Client:66"", ""Addressbook.EmailSystem.Client:67""]",[],12,147
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,14,0.03663003663003663,104,104,0,"[""Addressbook.EmailSystem.Client:70"", ""Addressbook.EmailSystem.Client:71""]",[],10,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,15,0.1391304347826087,56,56,0,"[""Addressbook.EmailSystem.Client:8"", ""Addressbook.EmailSystem.Client:9""]",[],48,168
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,16,0.21296296296296297,25,25,1,"[""AutoResponder.EmailSystem.Client:12"", ""AutoResponder.EmailSystem.Client:14""]","[""AutoResponder.EmailSystem.Client:14""]",46,39
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,17,0.30073349633251834,14,14,0,"[""AutoResponder.EmailSystem.Client:17"", ""AutoResponder.EmailSystem.Client:19""]",[],123,232
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,18,0.19369369369369369,31,31,0,"[""AutoResponder.EmailSystem.Client:22"", ""AutoResponder.EmailSystem.Client:24"", ""AutoResponder.EmailSystem.Client:25""]",[],43,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,19,0.19724770642201836,29,29,0,"[""AutoResponder.EmailSystem.Client:26""]",[],43,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,20,0.215,24,24,0,"[""AutoResponder.EmailSystem.Client:27""]",[],43,23
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,21,0.21608040201005024,23,23,0,"[""AutoResponder.EmailSystem.Client:28""]",[],43,22
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,22,0.44537815126050423,8,8,0,"[""AutoResponder.EmailSystem.Client:31"", ""AutoResponder.EmailSystem.Client:33"", ""AutoResponder.EmailSystem.Client:34""]",[],106,61
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,23,0.0918918918918919,73,73,0,"[""AutoResponder.EmailSystem.Client:35""]",[],17,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,24,0.11825726141078838,65,65,0,"[""Base.EmailSystem.Client:12"", ""Base.EmailSystem.Client:13"", ""Base.EmailSystem.Client:54"", ""Base.EmailSystem.Client:55"", ""Base.EmailSystem.Client:56"", ""Base.EmailSystem.Client:65"", ""Base.EmailSystem.Client:66"", ""Base.EmailSystem.Client:67""]",[],171,1269
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,25,0.44868035190615835,7,7,0,"[""Base.EmailSystem.Client:18"", ""Base.EmailSystem.Client:19""]",[],153,164
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,26,0.5543478260869565,6,6,0,"[""Base.EmailSystem.Client:23"", ""Base.EmailSystem.Client:24""]",[],153,99
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,27,0.23294117647058823,21,21,0,"[""Base.EmailSystem.Client:29"", ""Base.EmailSystem.Client:30""]",[],99,248
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,28,0.2545454545454545,19,19,0,"[""Base.EmailSystem.Client:35"", ""Base.EmailSystem.Client:36""]",[],98,208
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,29,0.2572178477690289,18,18,0,"[""Base.EmailSystem.Client:37""]",[],98,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,30,0.15772870662460567,48,48,0,"[""Base.EmailSystem.Client:40"", ""Base.EmailSystem.Client:42"", ""Base.EmailSystem.Client:43"", ""Base.EmailSystem.Client:44""]",[],50,140
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,31,0.17543859649122806,39,39,0,"[""Base.EmailSystem.Client:45""]",[],50,108
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,32,0.18050541516245489,36,36,0,"[""Base.EmailSystem.Client:46""]",[],50,100
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,33,0.2304147465437788,22,22,0,"[""Base.EmailSystem.Client:47""]",[],50,40
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,34,0.16051136363636365,45,45,0,"[""Base.EmailSystem.Client:59"", ""Base.EmailSystem.Client:60""]",[],113,527
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,35,0.12016865776528461,64,64,0,"[""Base.EmailSystem.Client:68""]",[],171,1246
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,36,0.0058309037900874635,120,120,0,"[""Base.EmailSystem.Client:73"", ""Base.EmailSystem.Client:74""]",[],2,166
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,37,0.1478102189781022,52,52,0,"[""Base.EmailSystem.Client:78"", ""Base.EmailSystem.Client:79""]",[],81,371
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,38,0.1488970588235294,51,51,0,"[""Base.EmailSystem.Client:80""]",[],81,367
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,39,0.20710059171597633,26,26,0,"[""Base.EmailSystem.Client:81""]",[],70,161
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,40,0.07086614173228346,82,82,0,"[""Base.EmailSystem.Client:84""]",[],27,204
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,41,0.06779661016949153,84,84,0,"[""Base.EmailSystem.Client:87"", ""Base.EmailSystem.Client:88"", ""Base.EmailSystem.Client:89""]",[],20,118
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,42,0.07194244604316546,81,81,0,"[""Base.EmailSystem.Client:90""]",[],20,101
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,43,0.09259259259259259,72,72,0,"[""Base.EmailSystem.Client:94"", ""Base.EmailSystem.Client:96""]",[],45,309
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,44,0.1125,68,68,0,"[""Base.EmailSystem.Email:13"", ""Base.EmailSystem.Email:14""]",[],162,1263
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,45,0.13267543859649122,61,61,0,"[""Base.EmailSystem.Email:17"", ""Base.EmailSystem.Email:18"", ""Base.EmailSystem.Email:19"", ""Base.EmailSystem.Email:20"", ""Base.EmailSystem.Email:21"", ""Base.EmailSystem.Email:22"", ""Base.EmailSystem.Email:23""]",[],121,735
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,46,0.039525691699604744,100,100,0,"[""Base.EmailSystem.Email:26"", ""Base.EmailSystem.Email:27""]",[],10,76
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,47,0.04285714285714286,96,96,0,"[""Base.EmailSystem.Email:30"", ""Base.EmailSystem.Email:31""]",[],12,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,48,0.04363636363636364,95,95,0,"[""Base.EmailSystem.Email:32""]",[],12,98
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,49,0.05194805194805195,90,90,0,"[""Base.EmailSystem.Email:33"", ""Base.EmailSystem.Email:34"", ""Base.EmailSystem.Email:35"", ""Base.EmailSystem.Email:36""]",[],12,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,50,0.18345323741007194,35,35,0,"[""Base.EmailSystem.Email:47"", ""Base.EmailSystem.Email:48""]",[],102,379
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,51,0.12121212121212122,63,63,0,"[""Base.EmailSystem.Email:51"", ""Base.EmailSystem.Email:52""]",[],60,318
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,52,0.038461538461538464,101,102,0,"[""Base.EmailSystem.Email:55"", ""Base.EmailSystem.Email:56""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,53,0.16568047337278108,43,43,0,"[""Base.EmailSystem.Email:59"", ""Base.EmailSystem.Email:60""]",[],84,330
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,54,0.13020277481323372,62,62,0,"[""Base.EmailSystem.Email:63"", ""Base.EmailSystem.Email:64""]",[],122,760
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,55,0.13664596273291926,59,59,0,"[""Base.EmailSystem.Email:67"", ""Base.EmailSystem.Email:68""]",[],132,789
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,56,0.1364124597207304,60,60,0,"[""Base.EmailSystem.Email:71"", ""Base.EmailSystem.Email:72""]",[],127,754
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,57,0.13763440860215054,57,57,0,"[""Base.EmailSystem.Email:75"", ""Base.EmailSystem.Email:76""]",[],128,753
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,58,0.038461538461538464,101,102,0,"[""Base.EmailSystem.Email:79"", ""Base.EmailSystem.Email:80""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,59,0.20078740157480315,28,28,0,"[""Base.EmailSystem.Util:5""]",[],153,585
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,60,0.3815789473684211,10,10,0,"[""Decrypt.EmailSystem.Client:10"", ""Decrypt.EmailSystem.Client:19""]",[],87,51
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,61,0.1761904761904762,38,38,0,"[""Decrypt.EmailSystem.Client:11""]",[],37,33
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,62,0.005405405405405406,122,122,0,"[""Decrypt.EmailSystem.Client:13"", ""Decrypt.EmailSystem.Client:14""]",[],1,8
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,63,0.3551020408163265,11,11,0,"[""Decrypt.EmailSystem.Client:6"", ""Decrypt.EmailSystem.Client:9""]",[],87,68
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,64,0.1870748299319728,33,33,0,"[""Encrypt.EmailSystem.Client:11"", ""Encrypt.EmailSystem.Client:14""]",[],55,117
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,65,0.1916376306620209,32,32,0,"[""Encrypt.EmailSystem.Client:15""]",[],55,110
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,66,0.1971326164874552,30,30,0,"[""Encrypt.EmailSystem.Client:16"", ""Encrypt.EmailSystem.Client:26""]",[],55,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,67,0.04081632653061224,99,99,0,"[""Encrypt.EmailSystem.Client:17"", ""Encrypt.EmailSystem.Client:18"", ""Encrypt.EmailSystem.Client:19""]",[],8,19
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,68,0.18666666666666668,34,34,0,"[""Encrypt.EmailSystem.Client:36"", ""Encrypt.EmailSystem.Client:38""]",[],56,123
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,69,0.38495575221238937,9,9,0,"[""Encrypt.EmailSystem.Client:42"", ""Encrypt.EmailSystem.Client:44""]",[],87,49
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,70,0.010362694300518135,119,119,0,"[""Encrypt.EmailSystem.Email:11""]",[],2,16
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,71,0.03167420814479638,106,106,0,"[""Encrypt.EmailSystem.Email:14"", ""Encrypt.EmailSystem.Email:15""]",[],7,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,72,0.034482758620689655,105,105,0,"[""Encrypt.EmailSystem.Email:16""]",[],7,26
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,73,0.14336917562724014,54,54,0,"[""Encrypt.EmailSystem.Email:20"", ""Encrypt.EmailSystem.Email:21""]",[],40,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,74,0.11013215859030837,69,69,0,"[""Encrypt.EmailSystem.Email:25"", ""Encrypt.EmailSystem.Email:26""]",[],25,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,75,0.04484304932735426,94,94,0,"[""Encrypt.EmailSystem.Email:29"", ""Encrypt.EmailSystem.Email:30""]",[],10,46
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,76,0.030837004405286344,108,108,0,"[""Encrypt.EmailSystem.Email:33"", ""Encrypt.EmailSystem.Email:34""]",[],7,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,77,0.03111111111111111,107,107,0,"[""Encrypt.EmailSystem.Email:7"", ""Encrypt.EmailSystem.Email:8""]",[],7,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,78,0.023923444976076555,113,113,0,"[""Encrypt.EmailSystem.Email:9""]",[],5,32
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,79,0.05652173913043478,87,87,0,"[""Forward.EmailSystem.Client:12"", ""Forward.EmailSystem.Client:14""]",[],13,53
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,80,0.5648535564853556,5,5,0,"[""Forward.EmailSystem.Client:17"", ""Forward.EmailSystem.Client:19""]",[],135,62
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,81,0.05405405405405406,89,89,0,"[""Forward.EmailSystem.Client:22"", ""Forward.EmailSystem.Client:24"", ""Forward.EmailSystem.Client:25""]",[],12,45
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,82,0.0594059405940594,86,86,0,"[""Forward.EmailSystem.Client:26""]",[],12,25
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,83,0.7258883248730964,1,1,0,"[""Forward.EmailSystem.Client:29"", ""Forward.EmailSystem.Client:31""]",[],143,20
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,84,0.7015706806282722,4,4,0,"[""Forward.EmailSystem.Client:32""]",[],134,14
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,85,0.7165775401069518,3,3,1,"[""Forward.EmailSystem.Client:33""]","[""Forward.EmailSystem.Client:33""]",134,10
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,86,0.7175141242937854,2,2,0,"[""Forward.EmailSystem.Client:34""]",[],127,0
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,87,0.10644257703081232,70,70,0,"[""Keys.EmailSystem.Client:10"", ""Keys.EmailSystem.Client:9""]",[],38,180
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,88,0.2066420664206642,27,27,0,"[""Keys.EmailSystem.Client:13"", ""Keys.EmailSystem.Client:14""]",[],112,365
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,89,0.08709677419354839,75,75,0,"[""Keys.EmailSystem.Client:18"", ""Keys.EmailSystem.Client:19""]",[],27,133
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,90,0.050335570469798654,91,91,0,"[""Keys.EmailSystem.Client:22"", ""Keys.EmailSystem.Client:23""]",[],15,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,91,0.24390243902439024,20,20,0,"[""Keys.EmailSystem.Client:27"", ""Keys.EmailSystem.Client:28""]",[],100,233
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,92,0.07291666666666667,80,80,0,"[""Keys.EmailSystem.Client:29""]",[],21,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,93,0.06772908366533864,85,85,0,"[""Keys.EmailSystem.Client:30""]",[],17,74
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,94,0.26706231454005935,17,17,0,"[""Keys.EmailSystem.Client:33""]",[],90,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,95,0.15178571428571427,50,50,0,"[""Keys.EmailSystem.Client:36"", ""Keys.EmailSystem.Client:37"", ""Keys.EmailSystem.Client:38""]",[],51,159
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,96,0.13991769547325103,55,55,0,"[""Keys.EmailSystem.Client:39""]",[],34,66
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,97,0.08424908424908426,78,78,0,"[""Keys.EmailSystem.Client:40""]",[],23,96
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,98,0.11733333333333333,66,66,0,"[""Keys.EmailSystem.Client:48"", ""Keys.EmailSystem.Client:49"", ""Keys.EmailSystem.Client:50"", ""Keys.EmailSystem.Client:51""]",[],44,198
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,99,0.084375,77,77,0,"[""Keys.EmailSystem.Client:54"", ""Keys.EmailSystem.Client:55""]",[],27,143
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,100,0.09395973154362416,71,71,0,"[""Keys.EmailSystem.Client:58"", ""Keys.EmailSystem.Client:59""]",[],28,121
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,101,0.16776315789473684,41,41,0,"[""Sign.EmailSystem.Client:10"", ""Sign.EmailSystem.Client:11""]",[],51,127
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,102,0.17708333333333334,37,37,0,"[""Sign.EmailSystem.Client:12""]",[],51,111
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,103,0.16023738872403562,46,46,0,"[""Sign.EmailSystem.Client:15"", ""Sign.EmailSystem.Client:16""]",[],54,160
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,104,0.17363344051446947,40,40,0,"[""Sign.EmailSystem.Client:17""]",[],54,134
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,105,0.16071428571428573,44,44,0,"[""Sign.EmailSystem.Client:18""]",[],45,103
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,106,0.0867579908675799,76,76,0,"[""Sign.EmailSystem.Client:19""]",[],19,42
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,107,0.0871559633027523,74,74,0,"[""Sign.EmailSystem.Client:20""]",[],19,41
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,108,0.16612377850162866,42,42,0,"[""Sign.EmailSystem.Client:31"", ""Sign.EmailSystem.Client:33"", ""Verify.EmailSystem.Client:21"", ""Verify.EmailSystem.Client:22""]",[],51,130
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,109,0.017777777777777778,115,115,0,"[""Sign.EmailSystem.Email:14"", ""Sign.EmailSystem.Email:16"", ""Verify.EmailSystem.Email:6"", ""Verify.EmailSystem.Email:7""]",[],4,48
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,110,0.01951219512195122,114,114,0,"[""Sign.EmailSystem.Email:17"", ""Sign.EmailSystem.Email:18"", ""Verify.EmailSystem.Email:8""]",[],4,28
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,111,0.11255411255411256,67,67,1,"[""Sign.EmailSystem.Email:21"", ""Sign.EmailSystem.Email:23""]","[""Sign.EmailSystem.Email:23""]",26,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,112,0.08130081300813008,79,79,0,"[""Sign.EmailSystem.Email:26"", ""Sign.EmailSystem.Email:28""]",[],20,69
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,113,0.05,92,92,0,"[""Sign.EmailSystem.Email:31"", ""Sign.EmailSystem.Email:33""]",[],11,43
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,114,0.06844106463878327,83,83,0,"[""Sign.EmailSystem.Email:36"", ""Sign.EmailSystem.Email:38""]",[],18,86
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,115,0.27956989247311825,16,16,0,"[""Verify.EmailSystem.Client:13"", ""Verify.EmailSystem.Client:14""]",[],78,102
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,116,0.2988505747126437,15,15,0,"[""Verify.EmailSystem.Client:15""]",[],78,84
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,117,0.005434782608695652,121,121,0,"[""Verify.EmailSystem.Client:16""]",[],1,7
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,118,0.33766233766233766,13,13,0,"[""Verify.EmailSystem.Client:6"", ""Verify.EmailSystem.Client:7""]",[],78,54
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,119,0.35294117647058826,12,12,0,"[""Verify.EmailSystem.Client:8""]",[],78,44
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,120,0.01762114537444934,116,116,0,"[""Verify.EmailSystem.Email:11"", ""Verify.EmailSystem.Email:12""]",[],4,50
+email,3,_MultipleBugs_.NOB_3.ID_17,Jaccard,121,0.014492753623188406,117,117,0,"[""Verify.EmailSystem.Email:15"", ""Verify.EmailSystem.Email:16""]",[],3,30
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,0,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:10""]",[],8,85
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,1,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:11""]",[],6,57
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,2,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:14""]",[],42,130
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,3,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:18"", ""Addressbook.EmailSystem.Client:19""]",[],13,137
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,4,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:20""]",[],3,49
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,5,0.001953125,21,41,0,"[""Addressbook.EmailSystem.Client:25"", ""Addressbook.EmailSystem.Client:26"", ""Addressbook.EmailSystem.Client:27""]",[],13,129
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,6,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:32"", ""Addressbook.EmailSystem.Client:33""]",[],47,131
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,7,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:35""]",[],47,118
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,8,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:38""]",[],6,38
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,9,0.001953125,21,41,0,"[""Addressbook.EmailSystem.Client:44"", ""Addressbook.EmailSystem.Client:45""]",[],6,22
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,10,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:48""]",[],41,108
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,11,0.001953125,21,41,0,"[""Addressbook.EmailSystem.Client:56"", ""Addressbook.EmailSystem.Client:57"", ""Addressbook.EmailSystem.Client:58"", ""Addressbook.EmailSystem.Client:59""]",[],21,208
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,12,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:62"", ""Addressbook.EmailSystem.Client:63""]",[],17,165
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,13,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:66"", ""Addressbook.EmailSystem.Client:67""]",[],12,147
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,14,0.00390625,13,20,0,"[""Addressbook.EmailSystem.Client:70"", ""Addressbook.EmailSystem.Client:71""]",[],10,96
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,15,0.0,42,122,0,"[""Addressbook.EmailSystem.Client:8"", ""Addressbook.EmailSystem.Client:9""]",[],48,168
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,16,1.0,1,2,1,"[""AutoResponder.EmailSystem.Client:12"", ""AutoResponder.EmailSystem.Client:14""]","[""AutoResponder.EmailSystem.Client:14""]",46,39
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,17,0.0,42,122,0,"[""AutoResponder.EmailSystem.Client:17"", ""AutoResponder.EmailSystem.Client:19""]",[],123,232
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,18,0.009765625,9,9,0,"[""AutoResponder.EmailSystem.Client:22"", ""AutoResponder.EmailSystem.Client:24"", ""AutoResponder.EmailSystem.Client:25""]",[],43,45
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,19,0.001953125,21,41,0,"[""AutoResponder.EmailSystem.Client:26""]",[],43,41
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,20,0.0,42,122,0,"[""AutoResponder.EmailSystem.Client:27""]",[],43,23
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,21,0.0,42,122,0,"[""AutoResponder.EmailSystem.Client:28""]",[],43,22
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,22,0.00390625,13,20,0,"[""AutoResponder.EmailSystem.Client:31"", ""AutoResponder.EmailSystem.Client:33"", ""AutoResponder.EmailSystem.Client:34""]",[],106,61
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,23,0.021484375,8,8,0,"[""AutoResponder.EmailSystem.Client:35""]",[],17,8
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,24,0.0,42,122,0,"[""Base.EmailSystem.Client:12"", ""Base.EmailSystem.Client:13"", ""Base.EmailSystem.Client:54"", ""Base.EmailSystem.Client:55"", ""Base.EmailSystem.Client:56"", ""Base.EmailSystem.Client:65"", ""Base.EmailSystem.Client:66"", ""Base.EmailSystem.Client:67""]",[],171,1269
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,25,0.0,42,122,0,"[""Base.EmailSystem.Client:18"", ""Base.EmailSystem.Client:19""]",[],153,164
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,26,0.001953125,21,41,0,"[""Base.EmailSystem.Client:23"", ""Base.EmailSystem.Client:24""]",[],153,99
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,27,0.0,42,122,0,"[""Base.EmailSystem.Client:29"", ""Base.EmailSystem.Client:30""]",[],99,248
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,28,0.0,42,122,0,"[""Base.EmailSystem.Client:35"", ""Base.EmailSystem.Client:36""]",[],98,208
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,29,0.0,42,122,0,"[""Base.EmailSystem.Client:37""]",[],98,204
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,30,0.0,42,122,0,"[""Base.EmailSystem.Client:40"", ""Base.EmailSystem.Client:42"", ""Base.EmailSystem.Client:43"", ""Base.EmailSystem.Client:44""]",[],50,140
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,31,0.0,42,122,0,"[""Base.EmailSystem.Client:45""]",[],50,108
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,32,0.0,42,122,0,"[""Base.EmailSystem.Client:46""]",[],50,100
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,33,0.0,42,122,0,"[""Base.EmailSystem.Client:47""]",[],50,40
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,34,0.0,42,122,0,"[""Base.EmailSystem.Client:59"", ""Base.EmailSystem.Client:60""]",[],113,527
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,35,0.0,42,122,0,"[""Base.EmailSystem.Client:68""]",[],171,1246
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,36,0.001953125,21,41,0,"[""Base.EmailSystem.Client:73"", ""Base.EmailSystem.Client:74""]",[],2,166
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,37,0.0,42,122,0,"[""Base.EmailSystem.Client:78"", ""Base.EmailSystem.Client:79""]",[],81,371
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,38,0.0,42,122,0,"[""Base.EmailSystem.Client:80""]",[],81,367
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,39,0.0,42,122,0,"[""Base.EmailSystem.Client:81""]",[],70,161
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,40,0.0,42,122,0,"[""Base.EmailSystem.Client:84""]",[],27,204
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,41,0.0,42,122,0,"[""Base.EmailSystem.Client:87"", ""Base.EmailSystem.Client:88"", ""Base.EmailSystem.Client:89""]",[],20,118
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,42,0.0,42,122,0,"[""Base.EmailSystem.Client:90""]",[],20,101
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,43,0.0,42,122,0,"[""Base.EmailSystem.Client:94"", ""Base.EmailSystem.Client:96""]",[],45,309
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,44,0.0,42,122,0,"[""Base.EmailSystem.Email:13"", ""Base.EmailSystem.Email:14""]",[],162,1263
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,45,0.0,42,122,0,"[""Base.EmailSystem.Email:17"", ""Base.EmailSystem.Email:18"", ""Base.EmailSystem.Email:19"", ""Base.EmailSystem.Email:20"", ""Base.EmailSystem.Email:21"", ""Base.EmailSystem.Email:22"", ""Base.EmailSystem.Email:23""]",[],121,735
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,46,0.0,42,122,0,"[""Base.EmailSystem.Email:26"", ""Base.EmailSystem.Email:27""]",[],10,76
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,47,0.0,42,122,0,"[""Base.EmailSystem.Email:30"", ""Base.EmailSystem.Email:31""]",[],12,103
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,48,0.0,42,122,0,"[""Base.EmailSystem.Email:32""]",[],12,98
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,49,0.0,42,122,0,"[""Base.EmailSystem.Email:33"", ""Base.EmailSystem.Email:34"", ""Base.EmailSystem.Email:35"", ""Base.EmailSystem.Email:36""]",[],12,54
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,50,0.0,42,122,0,"[""Base.EmailSystem.Email:47"", ""Base.EmailSystem.Email:48""]",[],102,379
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,51,0.0,42,122,0,"[""Base.EmailSystem.Email:51"", ""Base.EmailSystem.Email:52""]",[],60,318
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,52,0.0,42,122,0,"[""Base.EmailSystem.Email:55"", ""Base.EmailSystem.Email:56""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,53,0.0,42,122,0,"[""Base.EmailSystem.Email:59"", ""Base.EmailSystem.Email:60""]",[],84,330
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,54,0.0,42,122,0,"[""Base.EmailSystem.Email:63"", ""Base.EmailSystem.Email:64""]",[],122,760
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,55,0.0,42,122,0,"[""Base.EmailSystem.Email:67"", ""Base.EmailSystem.Email:68""]",[],132,789
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,56,0.0,42,122,0,"[""Base.EmailSystem.Email:71"", ""Base.EmailSystem.Email:72""]",[],127,754
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,57,0.0,42,122,0,"[""Base.EmailSystem.Email:75"", ""Base.EmailSystem.Email:76""]",[],128,753
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,58,0.0,42,122,0,"[""Base.EmailSystem.Email:79"", ""Base.EmailSystem.Email:80""]",[],12,135
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,59,0.0,42,122,0,"[""Base.EmailSystem.Util:5""]",[],153,585
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,60,0.00390625,13,20,0,"[""Decrypt.EmailSystem.Client:10"", ""Decrypt.EmailSystem.Client:19""]",[],87,51
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,61,0.0,42,122,0,"[""Decrypt.EmailSystem.Client:11""]",[],37,33
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,62,0.0078125,10,10,0,"[""Decrypt.EmailSystem.Client:13"", ""Decrypt.EmailSystem.Client:14""]",[],1,8
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,63,0.005859375,11,12,0,"[""Decrypt.EmailSystem.Client:6"", ""Decrypt.EmailSystem.Client:9""]",[],87,68
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,64,0.00390625,13,20,0,"[""Encrypt.EmailSystem.Client:11"", ""Encrypt.EmailSystem.Client:14""]",[],55,117
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,65,0.0,42,122,0,"[""Encrypt.EmailSystem.Client:15""]",[],55,110
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,66,0.0,42,122,0,"[""Encrypt.EmailSystem.Client:16"", ""Encrypt.EmailSystem.Client:26""]",[],55,102
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,67,0.001953125,21,41,0,"[""Encrypt.EmailSystem.Client:17"", ""Encrypt.EmailSystem.Client:18"", ""Encrypt.EmailSystem.Client:19""]",[],8,19
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,68,0.00390625,13,20,0,"[""Encrypt.EmailSystem.Client:36"", ""Encrypt.EmailSystem.Client:38""]",[],56,123
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,69,0.0,42,122,0,"[""Encrypt.EmailSystem.Client:42"", ""Encrypt.EmailSystem.Client:44""]",[],87,49
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,70,0.00390625,13,20,0,"[""Encrypt.EmailSystem.Email:11""]",[],2,16
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,71,0.00390625,13,20,0,"[""Encrypt.EmailSystem.Email:14"", ""Encrypt.EmailSystem.Email:15""]",[],7,44
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,72,0.001953125,21,41,0,"[""Encrypt.EmailSystem.Email:16""]",[],7,26
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,73,0.0,42,122,0,"[""Encrypt.EmailSystem.Email:20"", ""Encrypt.EmailSystem.Email:21""]",[],40,102
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,74,0.001953125,21,41,0,"[""Encrypt.EmailSystem.Email:25"", ""Encrypt.EmailSystem.Email:26""]",[],25,50
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,75,0.0,42,122,0,"[""Encrypt.EmailSystem.Email:29"", ""Encrypt.EmailSystem.Email:30""]",[],10,46
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,76,0.0,42,122,0,"[""Encrypt.EmailSystem.Email:33"", ""Encrypt.EmailSystem.Email:34""]",[],7,50
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,77,0.0,42,122,0,"[""Encrypt.EmailSystem.Email:7"", ""Encrypt.EmailSystem.Email:8""]",[],7,48
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,78,0.0,42,122,0,"[""Encrypt.EmailSystem.Email:9""]",[],5,32
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,79,0.0,42,122,0,"[""Forward.EmailSystem.Client:12"", ""Forward.EmailSystem.Client:14""]",[],13,53
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,80,0.0,42,122,0,"[""Forward.EmailSystem.Client:17"", ""Forward.EmailSystem.Client:19""]",[],135,62
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,81,0.001953125,21,41,0,"[""Forward.EmailSystem.Client:22"", ""Forward.EmailSystem.Client:24"", ""Forward.EmailSystem.Client:25""]",[],12,45
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,82,0.0,42,122,0,"[""Forward.EmailSystem.Client:26""]",[],12,25
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,83,0.2578125,6,6,0,"[""Forward.EmailSystem.Client:29"", ""Forward.EmailSystem.Client:31""]",[],143,20
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,84,0.111328125,7,7,0,"[""Forward.EmailSystem.Client:32""]",[],134,14
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,85,0.642578125,4,4,1,"[""Forward.EmailSystem.Client:33""]","[""Forward.EmailSystem.Client:33""]",134,10
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,86,1.0,1,2,0,"[""Forward.EmailSystem.Client:34""]",[],127,0
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,87,0.0,42,122,0,"[""Keys.EmailSystem.Client:10"", ""Keys.EmailSystem.Client:9""]",[],38,180
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,88,0.001953125,21,41,0,"[""Keys.EmailSystem.Client:13"", ""Keys.EmailSystem.Client:14""]",[],112,365
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,89,0.0,42,122,0,"[""Keys.EmailSystem.Client:18"", ""Keys.EmailSystem.Client:19""]",[],27,133
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,90,0.001953125,21,41,0,"[""Keys.EmailSystem.Client:22"", ""Keys.EmailSystem.Client:23""]",[],15,121
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,91,0.0,42,122,0,"[""Keys.EmailSystem.Client:27"", ""Keys.EmailSystem.Client:28""]",[],100,233
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,92,0.001953125,21,41,0,"[""Keys.EmailSystem.Client:29""]",[],21,111
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,93,0.001953125,21,41,0,"[""Keys.EmailSystem.Client:30""]",[],17,74
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,94,0.0,42,122,0,"[""Keys.EmailSystem.Client:33""]",[],90,160
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,95,0.0,42,122,0,"[""Keys.EmailSystem.Client:36"", ""Keys.EmailSystem.Client:37"", ""Keys.EmailSystem.Client:38""]",[],51,159
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,96,0.0,42,122,0,"[""Keys.EmailSystem.Client:39""]",[],34,66
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,97,0.0,42,122,0,"[""Keys.EmailSystem.Client:40""]",[],23,96
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,98,0.0,42,122,0,"[""Keys.EmailSystem.Client:48"", ""Keys.EmailSystem.Client:49"", ""Keys.EmailSystem.Client:50"", ""Keys.EmailSystem.Client:51""]",[],44,198
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,99,0.0,42,122,0,"[""Keys.EmailSystem.Client:54"", ""Keys.EmailSystem.Client:55""]",[],27,143
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,100,0.0,42,122,0,"[""Keys.EmailSystem.Client:58"", ""Keys.EmailSystem.Client:59""]",[],28,121
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,101,0.0,42,122,0,"[""Sign.EmailSystem.Client:10"", ""Sign.EmailSystem.Client:11""]",[],51,127
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,102,0.001953125,21,41,0,"[""Sign.EmailSystem.Client:12""]",[],51,111
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,103,0.0,42,122,0,"[""Sign.EmailSystem.Client:15"", ""Sign.EmailSystem.Client:16""]",[],54,160
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,104,0.0,42,122,0,"[""Sign.EmailSystem.Client:17""]",[],54,134
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,105,0.001953125,21,41,0,"[""Sign.EmailSystem.Client:18""]",[],45,103
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,106,0.0,42,122,0,"[""Sign.EmailSystem.Client:19""]",[],19,42
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,107,0.0,42,122,0,"[""Sign.EmailSystem.Client:20""]",[],19,41
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,108,0.00390625,13,20,0,"[""Sign.EmailSystem.Client:31"", ""Sign.EmailSystem.Client:33"", ""Verify.EmailSystem.Client:21"", ""Verify.EmailSystem.Client:22""]",[],51,130
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,109,0.001953125,21,41,0,"[""Sign.EmailSystem.Email:14"", ""Sign.EmailSystem.Email:16"", ""Verify.EmailSystem.Email:6"", ""Verify.EmailSystem.Email:7""]",[],4,48
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,110,0.005859375,11,12,0,"[""Sign.EmailSystem.Email:17"", ""Sign.EmailSystem.Email:18"", ""Verify.EmailSystem.Email:8""]",[],4,28
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,111,0.298828125,5,5,1,"[""Sign.EmailSystem.Email:21"", ""Sign.EmailSystem.Email:23""]","[""Sign.EmailSystem.Email:23""]",26,54
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,112,0.001953125,21,41,0,"[""Sign.EmailSystem.Email:26"", ""Sign.EmailSystem.Email:28""]",[],20,69
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,113,0.703125,3,3,0,"[""Sign.EmailSystem.Email:31"", ""Sign.EmailSystem.Email:33""]",[],11,43
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,114,0.0,42,122,0,"[""Sign.EmailSystem.Email:36"", ""Sign.EmailSystem.Email:38""]",[],18,86
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,115,0.0,42,122,0,"[""Verify.EmailSystem.Client:13"", ""Verify.EmailSystem.Client:14""]",[],78,102
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,116,0.0,42,122,0,"[""Verify.EmailSystem.Client:15""]",[],78,84
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,117,0.0,42,122,0,"[""Verify.EmailSystem.Client:16""]",[],1,7
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,118,0.001953125,21,41,0,"[""Verify.EmailSystem.Client:6"", ""Verify.EmailSystem.Client:7""]",[],78,54
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,119,0.001953125,21,41,0,"[""Verify.EmailSystem.Client:8""]",[],78,44
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,120,0.001953125,21,41,0,"[""Verify.EmailSystem.Email:11"", ""Verify.EmailSystem.Email:12""]",[],4,50
+email,3,_MultipleBugs_.NOB_3.ID_17,JBI-FPPD-archived,121,0.0,42,122,0,"[""Verify.EmailSystem.Email:15"", ""Verify.EmailSystem.Email:16""]",[],3,30

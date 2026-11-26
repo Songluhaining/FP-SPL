@@ -1,0 +1,185 @@
+﻿system,stratum,version,method,group,score,best_rank,worst_rank,faulty,statements,faulty_statements,failed_hits,passed_hits
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,0,0.0,20,23,0,"[""BankAccount.Account:14""]",[],92,582
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,1,0.00390625,13,16,1,"[""BankAccount.Account:18"", ""BankAccount.Account:20"", ""BankAccount.Account:21""]","[""BankAccount.Account:21""]",50,129
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,2,1.0,1,2,0,"[""BankAccount.Account:22""]",[],49,62
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,3,0.0,20,23,0,"[""BankAccount.Account:24"", ""BankAccount.Account:25""]",[],1,75
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,4,0.005859375,9,12,0,"[""BankAccount.Account:28"", ""BankAccount.Account:30"", ""BankAccount.Account:31""]",[],22,122
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,5,0.001953125,17,19,0,"[""BankAccount.Account:34"", ""BankAccount.Account:35""]",[],22,92
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,6,1.0,1,2,1,"[""CreditWorthiness.Account:10"", ""CreditWorthiness.Account:12""]","[""CreditWorthiness.Account:12""]",28,22
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,7,0.005859375,9,12,0,"[""DailyLimit.Account:14"", ""DailyLimit.Account:16"", ""DailyLimit.Account:17""]",[],29,81
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,8,0.001953125,17,19,0,"[""DailyLimit.Account:18"", ""DailyLimit.Account:19""]",[],14,54
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,9,0.0,20,23,0,"[""DailyLimit.Account:23""]",[],29,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,10,0.0078125,5,8,0,"[""DailyLimit.Account:24""]",[],28,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,11,0.005859375,9,12,0,"[""DailyLimit.Account:26"", ""DailyLimit.Account:27""]",[],1,33
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,12,0.0078125,5,8,1,"[""DailyLimit.Account:30"", ""DailyLimit.Account:32"", ""DailyLimit.Account:33"", ""DailyLimit.Account:39""]","[""DailyLimit.Account:32""]",17,73
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,13,0.99609375,3,3,0,"[""DailyLimit.Account:34"", ""DailyLimit.Account:35""]",[],16,36
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,14,0.0078125,5,8,0,"[""DailyLimit.Account:42"", ""DailyLimit.Account:43""]",[],17,55
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,15,0.00390625,13,16,0,"[""Lock.Account:11"", ""Lock.Account:12""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,16,0.00390625,13,16,0,"[""Lock.Account:15"", ""Lock.Account:16""]",[],7,146
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,17,0.005859375,9,12,0,"[""Lock.Account:7"", ""Lock.Account:8""]",[],7,117
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,18,0.0,20,23,0,"[""Transaction.Transaction:10""]",[],7,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,19,0.0078125,5,8,0,"[""Transaction.Transaction:11""]",[],7,21
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,20,0.009765625,4,4,0,"[""Transaction.Transaction:19"", ""Transaction.Transaction:20"", ""Transaction.Transaction:27"", ""Transaction.Transaction:28"", ""Transaction.Transaction:29"", ""Transaction.Transaction:6"", ""Transaction.Transaction:7""]",[],7,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,21,0.00390625,13,16,0,"[""Transaction.Transaction:24"", ""Transaction.Transaction:25"", ""Transaction.Transaction:4"", ""Transaction.Transaction:5""]",[],7,110
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD,22,0.001953125,17,19,0,"[""Transaction.Transaction:26""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,0,0.3694570561248963,4,4,0,"[""BankAccount.Account:14""]",[],92,582
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,1,0.3896274760271631,3,3,1,"[""BankAccount.Account:18"", ""BankAccount.Account:20"", ""BankAccount.Account:21""]","[""BankAccount.Account:21""]",50,129
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,2,0.48488715216320344,1,1,0,"[""BankAccount.Account:22""]",[],49,62
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,3,0.011959121830873496,23,23,0,"[""BankAccount.Account:24"", ""BankAccount.Account:25""]",[],1,75
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,4,0.19113821288565186,11,11,0,"[""BankAccount.Account:28"", ""BankAccount.Account:30"", ""BankAccount.Account:31""]",[],22,122
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,5,0.2148208058877394,9,9,0,"[""BankAccount.Account:34"", ""BankAccount.Account:35""]",[],22,92
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,6,0.412837477233712,2,2,1,"[""CreditWorthiness.Account:10"", ""CreditWorthiness.Account:12""]","[""CreditWorthiness.Account:12""]",28,22
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,7,0.28827550502673477,7,7,0,"[""DailyLimit.Account:14"", ""DailyLimit.Account:16"", ""DailyLimit.Account:17""]",[],29,81
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,8,0.17700260809846077,13,13,0,"[""DailyLimit.Account:18"", ""DailyLimit.Account:19""]",[],14,54
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,9,0.3118459853740217,6,6,0,"[""DailyLimit.Account:23""]",[],29,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,10,0.36778485624491364,5,5,0,"[""DailyLimit.Account:24""]",[],28,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,11,0.01787996349630379,22,22,0,"[""DailyLimit.Account:26"", ""DailyLimit.Account:27""]",[],1,33
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,12,0.18682446746213965,12,12,1,"[""DailyLimit.Account:30"", ""DailyLimit.Account:32"", ""DailyLimit.Account:33"", ""DailyLimit.Account:39""]","[""DailyLimit.Account:32""]",17,73
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,13,0.23132597278649608,8,8,0,"[""DailyLimit.Account:34"", ""DailyLimit.Account:35""]",[],16,36
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,14,0.20887610455277095,10,10,0,"[""DailyLimit.Account:42"", ""DailyLimit.Account:43""]",[],17,55
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,15,0.07527316888338455,17,18,0,"[""Lock.Account:11"", ""Lock.Account:12""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,16,0.05900086936615359,21,21,0,"[""Lock.Account:15"", ""Lock.Account:16""]",[],7,146
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,17,0.0655380150488996,20,20,0,"[""Lock.Account:7"", ""Lock.Account:8""]",[],7,117
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,18,0.11261065411536271,15,15,0,"[""Transaction.Transaction:10""]",[],7,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,19,0.13791932109184263,14,14,0,"[""Transaction.Transaction:11""]",[],7,21
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,20,0.08600780775702332,16,16,0,"[""Transaction.Transaction:19"", ""Transaction.Transaction:20"", ""Transaction.Transaction:27"", ""Transaction.Transaction:28"", ""Transaction.Transaction:29"", ""Transaction.Transaction:6"", ""Transaction.Transaction:7""]",[],7,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,21,0.06747007539606135,19,19,0,"[""Transaction.Transaction:24"", ""Transaction.Transaction:25"", ""Transaction.Transaction:4"", ""Transaction.Transaction:5""]",[],7,110
+bank,3,_MultipleBugs_.NOB_3.ID_6,Ochiai,22,0.07527316888338455,17,18,0,"[""Transaction.Transaction:26""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,0,0.5,15,15,0,"[""BankAccount.Account:14""]",[],92,582
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,1,0.7103104862331576,6,6,1,"[""BankAccount.Account:18"", ""BankAccount.Account:20"", ""BankAccount.Account:21""]","[""BankAccount.Account:21""]",50,129
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,2,0.8333235930103442,3,3,0,"[""BankAccount.Account:22""]",[],49,62
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,3,0.07778668805132317,23,23,0,"[""BankAccount.Account:24"", ""BankAccount.Account:25""]",[],1,75
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,4,0.5328783086399201,14,14,0,"[""BankAccount.Account:28"", ""BankAccount.Account:30"", ""BankAccount.Account:31""]",[],22,122
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,5,0.6020312206131277,11,11,0,"[""BankAccount.Account:34"", ""BankAccount.Account:35""]",[],22,92
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,6,0.8895196506550218,1,1,1,"[""CreditWorthiness.Account:10"", ""CreditWorthiness.Account:12""]","[""CreditWorthiness.Account:12""]",28,22
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,7,0.693711467324291,7,7,0,"[""DailyLimit.Account:14"", ""DailyLimit.Account:16"", ""DailyLimit.Account:17""]",[],29,81
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,8,0.6212259835315646,10,10,0,"[""DailyLimit.Account:18"", ""DailyLimit.Account:19""]",[],14,54
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,9,0.7383848105696036,4,4,0,"[""DailyLimit.Account:23""]",[],29,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,10,0.8350071736011477,2,2,0,"[""DailyLimit.Account:24""]",[],28,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,11,0.16086235489220563,22,22,0,"[""DailyLimit.Account:26"", ""DailyLimit.Account:27""]",[],1,33
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,12,0.5956652618904275,12,12,1,"[""DailyLimit.Account:30"", ""DailyLimit.Account:32"", ""DailyLimit.Account:33"", ""DailyLimit.Account:39""]","[""DailyLimit.Account:32""]",17,73
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,13,0.7376425855513308,5,5,0,"[""DailyLimit.Account:34"", ""DailyLimit.Account:35""]",[],16,36
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,14,0.6616289955864652,9,9,0,"[""DailyLimit.Account:42"", ""DailyLimit.Account:43""]",[],17,55
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,15,0.3373075012419275,17,18,0,"[""Lock.Account:11"", ""Lock.Account:12""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,16,0.23272021021364103,21,21,0,"[""Lock.Account:15"", ""Lock.Account:16""]",[],7,146
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,17,0.27456530529720985,20,20,0,"[""Lock.Account:7"", ""Lock.Account:8""]",[],7,117
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,18,0.5585412667946257,13,13,0,"[""Transaction.Transaction:10""]",[],7,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,19,0.6783216783216783,8,8,0,"[""Transaction.Transaction:11""]",[],7,21
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,20,0.4052118559777203,16,16,0,"[""Transaction.Transaction:19"", ""Transaction.Transaction:20"", ""Transaction.Transaction:27"", ""Transaction.Transaction:28"", ""Transaction.Transaction:29"", ""Transaction.Transaction:6"", ""Transaction.Transaction:7""]",[],7,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,21,0.2870226856418205,19,19,0,"[""Transaction.Transaction:24"", ""Transaction.Transaction:25"", ""Transaction.Transaction:4"", ""Transaction.Transaction:5""]",[],7,110
+bank,3,_MultipleBugs_.NOB_3.ID_6,Tarantula,22,0.3373075012419275,17,18,0,"[""Transaction.Transaction:26""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,0,91.00171526586621,1,1,0,"[""BankAccount.Account:14""]",[],92,582
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,1,49.77873070325901,2,2,1,"[""BankAccount.Account:18"", ""BankAccount.Account:20"", ""BankAccount.Account:21""]","[""BankAccount.Account:21""]",50,129
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,2,48.893653516295025,3,3,0,"[""BankAccount.Account:22""]",[],49,62
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,3,0.8713550600343053,23,23,0,"[""BankAccount.Account:24"", ""BankAccount.Account:25""]",[],1,75
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,4,21.79073756432247,9,9,0,"[""BankAccount.Account:28"", ""BankAccount.Account:30"", ""BankAccount.Account:31""]",[],22,122
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,5,21.842195540308747,8,8,0,"[""BankAccount.Account:34"", ""BankAccount.Account:35""]",[],22,92
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,6,27.962264150943398,6,6,1,"[""CreditWorthiness.Account:10"", ""CreditWorthiness.Account:12""]","[""CreditWorthiness.Account:12""]",28,22
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,7,28.86106346483705,5,5,0,"[""DailyLimit.Account:14"", ""DailyLimit.Account:16"", ""DailyLimit.Account:17""]",[],29,81
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,8,13.9073756432247,13,13,0,"[""DailyLimit.Account:18"", ""DailyLimit.Account:19""]",[],14,54
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,9,28.8885077186964,4,4,0,"[""DailyLimit.Account:23""]",[],29,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,10,27.939965694682677,7,7,0,"[""DailyLimit.Account:24""]",[],28,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,11,0.9433962264150944,22,22,0,"[""DailyLimit.Account:26"", ""DailyLimit.Account:27""]",[],1,33
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,12,16.874785591766724,11,11,1,"[""DailyLimit.Account:30"", ""DailyLimit.Account:32"", ""DailyLimit.Account:33"", ""DailyLimit.Account:39""]","[""DailyLimit.Account:32""]",17,73
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,13,15.938250428816467,12,12,0,"[""DailyLimit.Account:34"", ""DailyLimit.Account:35""]",[],16,36
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,14,16.90566037735849,10,10,0,"[""DailyLimit.Account:42"", ""DailyLimit.Account:43""]",[],17,55
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,15,6.850771869639794,17,18,0,"[""Lock.Account:11"", ""Lock.Account:12""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,16,6.7495711835334475,21,21,0,"[""Lock.Account:15"", ""Lock.Account:16""]",[],7,146
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,17,6.799313893653516,20,20,0,"[""Lock.Account:7"", ""Lock.Account:8""]",[],7,117
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,18,6.939965694682676,15,15,0,"[""Transaction.Transaction:10""]",[],7,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,19,6.963979416809606,14,14,0,"[""Transaction.Transaction:11""]",[],7,21
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,20,6.888507718696398,16,16,0,"[""Transaction.Transaction:19"", ""Transaction.Transaction:20"", ""Transaction.Transaction:27"", ""Transaction.Transaction:28"", ""Transaction.Transaction:29"", ""Transaction.Transaction:6"", ""Transaction.Transaction:7""]",[],7,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,21,6.811320754716981,19,19,0,"[""Transaction.Transaction:24"", ""Transaction.Transaction:25"", ""Transaction.Transaction:4"", ""Transaction.Transaction:5""]",[],7,110
+bank,3,_MultipleBugs_.NOB_3.ID_6,Op2,22,6.850771869639794,17,18,0,"[""Transaction.Transaction:26""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,0,0.13649851632047477,15,15,0,"[""BankAccount.Account:14""]",[],92,582
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,1,0.27932960893854747,6,6,1,"[""BankAccount.Account:18"", ""BankAccount.Account:20"", ""BankAccount.Account:21""]","[""BankAccount.Account:21""]",50,129
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,2,0.44144144144144143,3,3,0,"[""BankAccount.Account:22""]",[],49,62
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,3,0.013157894736842105,23,23,0,"[""BankAccount.Account:24"", ""BankAccount.Account:25""]",[],1,75
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,4,0.1527777777777778,14,14,0,"[""BankAccount.Account:28"", ""BankAccount.Account:30"", ""BankAccount.Account:31""]",[],22,122
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,5,0.19298245614035087,11,11,0,"[""BankAccount.Account:34"", ""BankAccount.Account:35""]",[],22,92
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,6,0.56,1,1,1,"[""CreditWorthiness.Account:10"", ""CreditWorthiness.Account:12""]","[""CreditWorthiness.Account:12""]",28,22
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,7,0.2636363636363636,7,7,0,"[""DailyLimit.Account:14"", ""DailyLimit.Account:16"", ""DailyLimit.Account:17""]",[],29,81
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,8,0.20588235294117646,10,10,0,"[""DailyLimit.Account:18"", ""DailyLimit.Account:19""]",[],14,54
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,9,0.30851063829787234,4,4,0,"[""DailyLimit.Account:23""]",[],29,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,10,0.4444444444444444,2,2,0,"[""DailyLimit.Account:24""]",[],28,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,11,0.029411764705882353,22,22,0,"[""DailyLimit.Account:26"", ""DailyLimit.Account:27""]",[],1,33
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,12,0.18888888888888888,12,12,1,"[""DailyLimit.Account:30"", ""DailyLimit.Account:32"", ""DailyLimit.Account:33"", ""DailyLimit.Account:39""]","[""DailyLimit.Account:32""]",17,73
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,13,0.3076923076923077,5,5,0,"[""DailyLimit.Account:34"", ""DailyLimit.Account:35""]",[],16,36
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,14,0.2361111111111111,9,9,0,"[""DailyLimit.Account:42"", ""DailyLimit.Account:43""]",[],17,55
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,15,0.07446808510638298,17,18,0,"[""Lock.Account:11"", ""Lock.Account:12""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,16,0.0457516339869281,21,21,0,"[""Lock.Account:15"", ""Lock.Account:16""]",[],7,146
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,17,0.056451612903225805,20,20,0,"[""Lock.Account:7"", ""Lock.Account:8""]",[],7,117
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,18,0.16666666666666666,13,13,0,"[""Transaction.Transaction:10""]",[],7,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,19,0.25,8,8,0,"[""Transaction.Transaction:11""]",[],7,21
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,20,0.09722222222222222,16,16,0,"[""Transaction.Transaction:19"", ""Transaction.Transaction:20"", ""Transaction.Transaction:27"", ""Transaction.Transaction:28"", ""Transaction.Transaction:29"", ""Transaction.Transaction:6"", ""Transaction.Transaction:7""]",[],7,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,21,0.05982905982905983,19,19,0,"[""Transaction.Transaction:24"", ""Transaction.Transaction:25"", ""Transaction.Transaction:4"", ""Transaction.Transaction:5""]",[],7,110
+bank,3,_MultipleBugs_.NOB_3.ID_6,Barinel,22,0.07446808510638298,17,18,0,"[""Transaction.Transaction:26""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,0,14.542955326460481,3,3,0,"[""BankAccount.Account:14""]",[],92,582
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,1,14.619883040935672,2,2,1,"[""BankAccount.Account:18"", ""BankAccount.Account:20"", ""BankAccount.Account:21""]","[""BankAccount.Account:21""]",50,129
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,2,22.866666666666667,1,1,0,"[""BankAccount.Account:22""]",[],49,62
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,3,0.006024096385542169,23,23,0,"[""BankAccount.Account:24"", ""BankAccount.Account:25""]",[],1,75
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,4,2.5208333333333335,9,9,0,"[""BankAccount.Account:28"", ""BankAccount.Account:30"", ""BankAccount.Account:31""]",[],22,122
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,5,2.9876543209876543,8,8,0,"[""BankAccount.Account:34"", ""BankAccount.Account:35""]",[],22,92
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,6,9.116279069767442,4,4,1,"[""CreditWorthiness.Account:10"", ""CreditWorthiness.Account:12""]","[""CreditWorthiness.Account:12""]",28,22
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,7,5.840277777777778,7,7,0,"[""DailyLimit.Account:14"", ""DailyLimit.Account:16"", ""DailyLimit.Account:17""]",[],29,81
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,8,1.4848484848484849,13,13,0,"[""DailyLimit.Account:18"", ""DailyLimit.Account:19""]",[],14,54
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,9,6.5703125,6,6,0,"[""DailyLimit.Account:23""]",[],29,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,10,7.91919191919192,5,5,0,"[""DailyLimit.Account:24""]",[],28,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,11,0.008064516129032258,22,22,0,"[""DailyLimit.Account:26"", ""DailyLimit.Account:27""]",[],1,33
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,12,1.9527027027027026,12,12,1,"[""DailyLimit.Account:30"", ""DailyLimit.Account:32"", ""DailyLimit.Account:33"", ""DailyLimit.Account:39""]","[""DailyLimit.Account:32""]",17,73
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,13,2.2857142857142856,10,10,0,"[""DailyLimit.Account:34"", ""DailyLimit.Account:35""]",[],16,36
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,14,2.223076923076923,11,11,0,"[""DailyLimit.Account:42"", ""DailyLimit.Account:43""]",[],17,55
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,15,0.28488372093023256,17,18,0,"[""Lock.Account:11"", ""Lock.Account:12""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,16,0.21212121212121213,21,21,0,"[""Lock.Account:15"", ""Lock.Account:16""]",[],7,146
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,17,0.24257425742574257,20,20,0,"[""Lock.Account:7"", ""Lock.Account:8""]",[],7,117
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,18,0.4083333333333333,15,15,0,"[""Transaction.Transaction:10""]",[],7,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,19,0.46226415094339623,14,14,0,"[""Transaction.Transaction:11""]",[],7,21
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,20,0.32666666666666666,16,16,0,"[""Transaction.Transaction:19"", ""Transaction.Transaction:20"", ""Transaction.Transaction:27"", ""Transaction.Transaction:28"", ""Transaction.Transaction:29"", ""Transaction.Transaction:6"", ""Transaction.Transaction:7""]",[],7,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,21,0.2512820512820513,19,19,0,"[""Transaction.Transaction:24"", ""Transaction.Transaction:25"", ""Transaction.Transaction:4"", ""Transaction.Transaction:5""]",[],7,110
+bank,3,_MultipleBugs_.NOB_3.ID_6,Dstar2,22,0.28488372093023256,17,18,0,"[""Transaction.Transaction:26""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,0,0.13649851632047477,7,7,0,"[""BankAccount.Account:14""]",[],92,582
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,1,0.22624434389140272,3,3,1,"[""BankAccount.Account:18"", ""BankAccount.Account:20"", ""BankAccount.Account:21""]","[""BankAccount.Account:21""]",50,129
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,2,0.3181818181818182,1,1,0,"[""BankAccount.Account:22""]",[],49,62
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,3,0.005988023952095809,23,23,0,"[""BankAccount.Account:24"", ""BankAccount.Account:25""]",[],1,75
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,4,0.102803738317757,12,12,0,"[""BankAccount.Account:28"", ""BankAccount.Account:30"", ""BankAccount.Account:31""]",[],22,122
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,5,0.11956521739130435,9,9,0,"[""BankAccount.Account:34"", ""BankAccount.Account:35""]",[],22,92
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,6,0.24561403508771928,2,2,1,"[""CreditWorthiness.Account:10"", ""CreditWorthiness.Account:12""]","[""CreditWorthiness.Account:12""]",28,22
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,7,0.1676300578034682,6,6,0,"[""DailyLimit.Account:14"", ""DailyLimit.Account:16"", ""DailyLimit.Account:17""]",[],29,81
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,8,0.0958904109589041,13,13,0,"[""DailyLimit.Account:18"", ""DailyLimit.Account:19""]",[],14,54
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,9,0.18471337579617833,5,5,0,"[""DailyLimit.Account:23""]",[],29,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,10,0.2204724409448819,4,4,0,"[""DailyLimit.Account:24""]",[],28,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,11,0.008,22,22,0,"[""DailyLimit.Account:26"", ""DailyLimit.Account:27""]",[],1,33
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,12,0.10303030303030303,11,11,1,"[""DailyLimit.Account:30"", ""DailyLimit.Account:32"", ""DailyLimit.Account:33"", ""DailyLimit.Account:39""]","[""DailyLimit.Account:32""]",17,73
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,13,0.125,8,8,0,"[""DailyLimit.Account:34"", ""DailyLimit.Account:35""]",[],16,36
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,14,0.11564625850340136,10,10,0,"[""DailyLimit.Account:42"", ""DailyLimit.Account:43""]",[],17,55
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,15,0.03910614525139665,17,18,0,"[""Lock.Account:11"", ""Lock.Account:12""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,16,0.029411764705882353,21,21,0,"[""Lock.Account:15"", ""Lock.Account:16""]",[],7,146
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,17,0.03349282296650718,20,20,0,"[""Lock.Account:7"", ""Lock.Account:8""]",[],7,117
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,18,0.05511811023622047,15,15,0,"[""Transaction.Transaction:10""]",[],7,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,19,0.061946902654867256,14,14,0,"[""Transaction.Transaction:11""]",[],7,21
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,20,0.044585987261146494,16,16,0,"[""Transaction.Transaction:19"", ""Transaction.Transaction:20"", ""Transaction.Transaction:27"", ""Transaction.Transaction:28"", ""Transaction.Transaction:29"", ""Transaction.Transaction:6"", ""Transaction.Transaction:7""]",[],7,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,21,0.034653465346534656,19,19,0,"[""Transaction.Transaction:24"", ""Transaction.Transaction:25"", ""Transaction.Transaction:4"", ""Transaction.Transaction:5""]",[],7,110
+bank,3,_MultipleBugs_.NOB_3.ID_6,Jaccard,22,0.03910614525139665,17,18,0,"[""Transaction.Transaction:26""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,0,0.0,20,23,0,"[""BankAccount.Account:14""]",[],92,582
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,1,0.00390625,13,16,1,"[""BankAccount.Account:18"", ""BankAccount.Account:20"", ""BankAccount.Account:21""]","[""BankAccount.Account:21""]",50,129
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,2,1.0,1,2,0,"[""BankAccount.Account:22""]",[],49,62
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,3,0.0,20,23,0,"[""BankAccount.Account:24"", ""BankAccount.Account:25""]",[],1,75
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,4,0.005859375,9,12,0,"[""BankAccount.Account:28"", ""BankAccount.Account:30"", ""BankAccount.Account:31""]",[],22,122
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,5,0.001953125,17,19,0,"[""BankAccount.Account:34"", ""BankAccount.Account:35""]",[],22,92
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,6,1.0,1,2,1,"[""CreditWorthiness.Account:10"", ""CreditWorthiness.Account:12""]","[""CreditWorthiness.Account:12""]",28,22
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,7,0.005859375,9,12,0,"[""DailyLimit.Account:14"", ""DailyLimit.Account:16"", ""DailyLimit.Account:17""]",[],29,81
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,8,0.001953125,17,19,0,"[""DailyLimit.Account:18"", ""DailyLimit.Account:19""]",[],14,54
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,9,0.0,20,23,0,"[""DailyLimit.Account:23""]",[],29,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,10,0.0078125,5,8,0,"[""DailyLimit.Account:24""]",[],28,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,11,0.005859375,9,12,0,"[""DailyLimit.Account:26"", ""DailyLimit.Account:27""]",[],1,33
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,12,0.0078125,5,8,1,"[""DailyLimit.Account:30"", ""DailyLimit.Account:32"", ""DailyLimit.Account:33"", ""DailyLimit.Account:39""]","[""DailyLimit.Account:32""]",17,73
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,13,0.99609375,3,3,0,"[""DailyLimit.Account:34"", ""DailyLimit.Account:35""]",[],16,36
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,14,0.0078125,5,8,0,"[""DailyLimit.Account:42"", ""DailyLimit.Account:43""]",[],17,55
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,15,0.00390625,13,16,0,"[""Lock.Account:11"", ""Lock.Account:12""]",[],7,87
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,16,0.00390625,13,16,0,"[""Lock.Account:15"", ""Lock.Account:16""]",[],7,146
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,17,0.005859375,9,12,0,"[""Lock.Account:7"", ""Lock.Account:8""]",[],7,117
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,18,0.0,20,23,0,"[""Transaction.Transaction:10""]",[],7,35
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,19,0.0078125,5,8,0,"[""Transaction.Transaction:11""]",[],7,21
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,20,0.009765625,4,4,0,"[""Transaction.Transaction:19"", ""Transaction.Transaction:20"", ""Transaction.Transaction:27"", ""Transaction.Transaction:28"", ""Transaction.Transaction:29"", ""Transaction.Transaction:6"", ""Transaction.Transaction:7""]",[],7,65
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,21,0.00390625,13,16,0,"[""Transaction.Transaction:24"", ""Transaction.Transaction:25"", ""Transaction.Transaction:4"", ""Transaction.Transaction:5""]",[],7,110
+bank,3,_MultipleBugs_.NOB_3.ID_6,JBI-FPPD-archived,22,0.001953125,17,19,0,"[""Transaction.Transaction:26""]",[],7,87
