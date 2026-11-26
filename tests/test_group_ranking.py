@@ -46,6 +46,15 @@ class GroupRankingTests(unittest.TestCase):
         self.assertTrue(np.isposinf(s['Dstar2'][0]))
         self.assertEqual(s['Dstar2'][1], 4)
 
+    def test_equivalent_fractions_preserve_mathematical_ties(self):
+        # 两组的失败/通过次数为1/3及2/6；两公式都必须保留精确并列。
+        a = np.array([[1, 1], [0, 1], [1, 1], [0, 1]])
+        s = spectrum_scores(a, np.array([0, 0, 3, 3]), np.array([1, 1, 0, 0]))
+        self.assertEqual(s['Tarantula'][0], s['Tarantula'][1])
+        self.assertEqual(s['Barinel'][0], s['Barinel'][1])
+        self.assertEqual(metrics(s['Tarantula'], [True, False])[0]['rank'], 2)
+        self.assertEqual(metrics(s['Barinel'], [True, False])[0]['rank'], 2)
+
 
 if __name__ == '__main__':
     unittest.main()

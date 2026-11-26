@@ -1,5 +1,6 @@
 """RQ3：只在评价层读取真实缺陷，计算同一语句组空间上的定位指标。"""
 from pathlib import Path
+from fractions import Fraction
 import numpy as np
 
 METHODS = ('JBI-FPPD', 'Ochiai', 'Tarantula', 'Op2', 'Barinel', 'Dstar2', 'Jaccard')
@@ -25,13 +26,20 @@ def spectrum_scores(execution, passed, failed):
     total_p, total_f = float(np.sum(passed)), float(np.sum(failed))
     if total_f <= 0 or np.any(f <= 0):
         raise ValueError('候选组必须被失败测试执行')
-    tarantula = (f / total_f) / (f / total_f + p / total_p) if total_p else np.ones_like(f)
-    denominator = p + total_f - f
-    dstar = np.full_like(f, np.inf)
-    np.divide(f * f, denominator, out=dstar, where=denominator > 0)
-    return dict(Ochiai=f / np.sqrt(total_f * (f + p)), Tarantula=tarantula,
-                Op2=f - p / (total_p + 1), Barinel=f / (f + p), Dstar2=dstar,
-                Jaccard=f / (total_f + p))
+    if not np.array_equal(f, f.astype(np.int64)) or not np.array_equal(p, p.astype(np.int64)):
+        raise ValueError('覆盖次数必须是整数')
+    # 先按整数计算精确分数，再转为浮点；避免同一数学分数因运算次序不同被拆成两个名次。
+    scores = {m: [] for m in METHODS if m != 'JBI-FPPD'}
+    total_f, total_p = int(total_f), int(total_p)
+    for ef, ep in zip(f.astype(np.int64), p.astype(np.int64)):
+        ef, ep = int(ef), int(ep)
+        scores['Ochiai'].append(np.sqrt(float(Fraction(ef * ef, total_f * (ef + ep)))))
+        scores['Tarantula'].append(float(Fraction(ef * total_p, ef * total_p + ep * total_f)) if total_p else 1.)
+        scores['Op2'].append(float(Fraction(ef * (total_p + 1) - ep, total_p + 1)))
+        scores['Barinel'].append(float(Fraction(ef, ef + ep)))
+        scores['Dstar2'].append(float(Fraction(ef * ef, ep + total_f - ef)) if ep + total_f - ef else np.inf)
+        scores['Jaccard'].append(float(Fraction(ef, total_f + ep)))
+    return {m: np.asarray(values) for m, values in scores.items()}
 
 
 def positions(scores):

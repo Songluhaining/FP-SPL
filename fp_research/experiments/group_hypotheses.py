@@ -177,8 +177,13 @@ def pilot(selected, output):
         key = (job['system'], job['stratum'])
         if key not in chosen or m['seconds'] < chosen[key][0]:
             chosen[key] = (m['seconds'], job)
-    results = []
+    results = read(output / 'pilot.json') if (output / 'pilot.json').exists() else []
     for _, job in chosen.values():
+        if any(r['system'] == job['system'] and r['stratum'] == job['stratum']
+               and r['version'] == job['version'] and r['raw_evidence_equal'] and r['both_seed_states_equal']
+               for r in results):
+            print('PILOT', job['system'], job['stratum'], job['version'], 'PREVIOUSLY VERIFIED', flush=True)
+            continue
         folder = inference_folder(job)
         saved = evidence_from(folder)
         fresh, info = load_evidence(job['path'])
