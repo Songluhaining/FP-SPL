@@ -29,3 +29,13 @@ python -m fp_research.evaluation.verify_single_fault_multifault --output experim
 [完整报告](../experimental_results/single_fault_multifault/full-20261127/verified/report.md)及[对照表](../experimental_results/single_fault_multifault/full-20261127/verified/comparison.csv)已经完成，覆盖716个多缺陷案例、5325个原本通过配置，全部成功评分。旧版总体准确率54.27%，当前联合方法95.19%；旧版在电梯上较高，不能概括为当前联合方法在每个系统均更好。
 
 [旧版结果](../experimental_results/single_fault_multifault/full-20261127/verified/legacy_single_fault/metrics.csv)与[当前联合结果](../experimental_results/single_fault_multifault/full-20261127/verified/current_joint/metrics.csv)分别保存。338个单缺陷案例、11465个配置的旧版预测与历史记录全部一致；结果不作为新增的多缺陷案例。47项自动核验通过。
+
+## 与CLAP和PULP比较
+
+独立对照见[报告](../experimental_results/legacy_baseline_multifault/20261127/report.md)和[完整指标](../experimental_results/legacy_baseline_multifault/20261127/comparison.csv)。该目录只比较旧版与CLAP、PULP，不混入当前联合方法。PULP等量抽样和默认5%抽样明确分列。
+
+全部5325配置包含CLAP在考试数据库上的968个无分数回退记录；另在四种方法共同成功评分的4357配置上比较。前者旧版准确率54.27%、调和平均值66.60%；后者旧版准确率61.97%、调和平均值74.56%。数值变化来自评价子集不同，不是重跑或修改模型。共同评分下CLAP调和平均值87.23%，默认PULP为74.82%，等量PULP为28.72%。
+
+```powershell
+python -m fp_research.evaluation.compare_legacy_baselines --legacy experimental_results/single_fault_multifault/full-20261127/verified/legacy_single_fault --baseline experimental_results/statement_localization/fp_predictions.csv --output experimental_results/legacy_baseline_multifault/new-run
+```
