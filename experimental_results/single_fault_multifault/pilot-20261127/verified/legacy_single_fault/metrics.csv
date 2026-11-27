@@ -1,0 +1,10 @@
+﻿method,scope,cases,candidates,scored,insufficient,n,positives,tp,fp,tn,fn,accuracy,precision,recall,f1
+legacy_single_fault,all_multifault,8,35,35,0,35,31,31,4,0,0,0.8857142857142857,0.8857142857142857,1.0,0.9393939393939394
+legacy_single_fault,bank_2,1,7,7,0,7,7,7,0,0,0,1.0,1.0,1.0,1.0
+legacy_single_fault,bank_3,1,10,10,0,10,10,10,0,0,0,1.0,1.0,1.0,1.0
+legacy_single_fault,elevator_2,1,4,4,0,4,4,4,0,0,0,1.0,1.0,1.0,1.0
+legacy_single_fault,elevator_3,1,4,4,0,4,4,4,0,0,0,1.0,1.0,1.0,1.0
+legacy_single_fault,email_2,1,2,2,0,2,2,2,0,0,0,1.0,1.0,1.0,1.0
+legacy_single_fault,email_3,1,4,4,0,4,4,4,0,0,0,1.0,1.0,1.0,1.0
+legacy_single_fault,examdb_2,1,2,2,0,2,0,0,2,0,0,0.0,0.0,,0.0
+legacy_single_fault,examdb_3,1,2,2,0,2,0,0,2,0,0,0.0,0.0,,0.0
