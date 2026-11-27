@@ -23,3 +23,9 @@ python -m fp_research.evaluation.verify_single_fault_multifault --output experim
 若存在未评分配置，准确率只对已评分部分计算，不能直接与完整分母比较。`comparison_common_scored.csv`保留双方共同评分配置上的比较。考试数据库多缺陷没有基准假通过正例，应报告精确率、召回率的不可评价状态，不能将100%准确率解释为检出能力。
 
 试跑已通过14个实际案例及三项手算、边界核验。独立核查程序以伽马函数和逐配置求和重新计算每个系统各缺陷层的首个案例，不调用旧版推断函数；另从完整明细重新统计全部混淆矩阵，核对配置集合无遗漏、无重复。
+
+## 完整结果
+
+[完整报告](../experimental_results/single_fault_multifault/full-20261127/verified/report.md)及[对照表](../experimental_results/single_fault_multifault/full-20261127/verified/comparison.csv)已经完成，覆盖716个多缺陷案例、5325个原本通过配置，全部成功评分。旧版总体准确率54.27%，当前联合方法95.19%；旧版在电梯上较高，不能概括为当前联合方法在每个系统均更好。
+
+[旧版结果](../experimental_results/single_fault_multifault/full-20261127/verified/legacy_single_fault/metrics.csv)与[当前联合结果](../experimental_results/single_fault_multifault/full-20261127/verified/current_joint/metrics.csv)分别保存。338个单缺陷案例、11465个配置的旧版预测与历史记录全部一致；结果不作为新增的多缺陷案例。47项自动核验通过。

@@ -1,6 +1,6 @@
 # 代码架构
 
-当前仓库只维护联合贝叶斯假通过识别、CLAP/PULP比较、修正配置报告后的定位对照及结果核验。旧BRFL因子图工程、早期单故障推断、六步深度学习方案、补测与历史控制脚本已经从当前工作树删除，历史源码保留在 `archive/pre-refactor-20261119` 标签中。
+当前仓库维护联合贝叶斯假通过识别、CLAP/PULP比较、修正配置报告后的定位对照及结果核验。另保留忠实复现历史单故障模型的独立对照模块，见[旧版多缺陷比较](LEGACY_MULTIFAULT.md)。旧BRFL因子图工程、六步深度学习方案、补测与历史控制脚本仍保留在 `archive/pre-refactor-20261119` 标签中，不恢复旧批处理架构。
 
 ```text
 BRFL/
@@ -35,6 +35,8 @@ BRFL/
 |detection/model.py|设置先验，执行序贯蒙特卡洛采样，计算联合后验和配置风险|
 |detection/runner.py|逐案例初始化，核对两种种子并升级粒子数，保存结果和摘要|
 |detection/cli.py|人工选择案例，隔离本次输出并生成修正报告|
+
+历史单故障对照在`detection/single_fault.py`，独立实验入口为`experiments/single_fault_multifault.py`，独立复核入口为`evaluation/verify_single_fault_multifault.py`。这些模块不改变`detect`默认方法；两种方法的结果分目录保存。
 
 主方法调用关系为：
 
