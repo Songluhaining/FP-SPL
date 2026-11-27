@@ -19,6 +19,7 @@ python -m fp_research detect --system bank --stratum 2 --version _MultipleBugs_.
 - [RQ3语句组故障假设定位实验](docs/RQ3.md)
 - [RQ3单缺陷与多缺陷分开比较](experimental_results/rq3_group_localization/rq3-split-20261127/RQ3分场景实验报告.md)
 - [RQ3来源实验与数值诊断](experimental_results/rq3_group_localization/README.md)
+- [故障组定位与配置分类差异的独立审计](docs/CLASSIFICATION_AUDIT.md)
 - [历史语句级实验结果入口](experimental_results/语句级实验结果入口.md)
 
 ## 目录
