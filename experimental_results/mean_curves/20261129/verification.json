@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "tests": 57,
+  "common_configurations": 11404,
+  "systems": 6,
+  "excluded_missing_scores": 61,
+  "macro_evaluable_systems": 5,
+  "png_pixels": [
+    1400,
+    1300
+  ],
+  "pdf_points": [
+    252,
+    234
+  ],
+  "independent_auc_check": "average-rank Mann-Whitney identity",
+  "independent_ap_check": "grouped-score cumulative precision weighted by recall increments",
+  "input_sha256": "aa2a134af7b92c1fc78e280b208090922c139067d3ebdb1168eabc620ae29b98",
+  "source_sha256": {
+    "plot_mean_roc.py": "ca23bf959cd8228b996168ad2204d598189b6d4da355b7e74f39af2f16c16cd8",
+    "plot_mean_pr.py": "599cf731b2433f914ef084412ab2b5b30e677e93b417631cdb4266bc2544ca54"
+  },
+  "artifacts": {
+    "pr.log": "9783b11c6dac0d0631f6736f96a5ba70ff4766349a144512d6b2a9f0f9f1bf85",
+    "pr_micro.pdf": "b4a92c3690d41e57b8d3a7adf5d2096e6203ba9f6be0d73bba28a421704d494a",
+    "pr_micro.png": "f570f42c04e10998ad78df909d40068040fae59ebd9ac853ec469c992258c193",
+    "pr_micro.svg": "5d5147b81852fea1c865479c168cccc909ab15d2d7990ad16276094a7d61849c",
+    "pr_micro_points.csv": "9fc610f7f6bf1022742b06d8c88def8b886c85433363ec1ffab22754ddb1774b",
+    "pr_micro_summary.json": "028a9aa6768c7bb3c384bdd55c51c8f8e75a9294f54d7307a17d01abf3086451",
+    "roc.log": "c456de54203f8f8505f56367bb0794e3446777c5f696f79f6ee6cf6d4d2b6700",
+    "roc_micro.pdf": "fcb9032c08266264408d7d0737bec1887fd94e1a93680f974428a8e3f60a8146",
+    "roc_micro.png": "77fb187d36a80090cf60ba3da5312c9f492138a0293920871e1b1429f2decacf",
+    "roc_micro.svg": "ba1de28b7307797c62f228fb82b2c0c4de1afa1a48ef07a1a627af5e5c72b649",
+    "roc_micro_points.csv": "5a6a7e38df4be8a6602ca1e29de23d940ac2268a1ca92cbc0c5b68023b0c595c",
+    "roc_micro_summary.json": "dc54ef8144eeb6ec8d38c45bf42e9dbfd222cbd8506ab9a8a0c74fbcc1eed691",
+    "tests.log": "8e0a3199c4cc76bdbcaf7ece79802c4da83221f4e3bf42c887e53f20ffebe1c2"
+  },
+  "visually_reviewed": [
+    "roc_micro.png",
+    "pr_micro.png"
+  ]
+}

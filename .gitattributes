@@ -64,3 +64,7 @@ experimental_results/classic_classifiers/** -text whitespace=cr-at-eol
 experimental_results/classic-classifiers*.log -text whitespace=cr-at-eol
 experimental_results/classic_classifiers/**/*.svg -whitespace
 experimental_results/classic_classifiers/**/*.log -whitespace
+tools/plot_mean_*.py -text whitespace=cr-at-eol
+experimental_results/mean_curves/** -text whitespace=cr-at-eol
+experimental_results/mean_curves/**/*.svg -whitespace
+experimental_results/mean_curves/**/*.log -whitespace

@@ -1,0 +1,119 @@
+{
+  "positive_class": "false-passing",
+  "input": "E:\\Myself\\\u6295\u7a3f\\work7\\BRFL\\experimental_results\\paper_assets\\single-current-20261129\\roc_input.csv",
+  "figure_inches": [
+    3.5,
+    3.25
+  ],
+  "dpi": 400,
+  "diagnostics": [
+    {
+      "system": "bank",
+      "candidates": 1697,
+      "common_scored": 1697,
+      "excluded_missing_scores": 0,
+      "original_positives": 724,
+      "excluded_positives": 0,
+      "positives": 724
+    },
+    {
+      "system": "elevator",
+      "candidates": 231,
+      "common_scored": 231,
+      "excluded_missing_scores": 0,
+      "original_positives": 112,
+      "excluded_positives": 0,
+      "positives": 112
+    },
+    {
+      "system": "email",
+      "candidates": 505,
+      "common_scored": 505,
+      "excluded_missing_scores": 0,
+      "original_positives": 205,
+      "excluded_positives": 0,
+      "positives": 205
+    },
+    {
+      "system": "examdb",
+      "candidates": 323,
+      "common_scored": 262,
+      "excluded_missing_scores": 61,
+      "original_positives": 1,
+      "excluded_positives": 1,
+      "positives": 0
+    },
+    {
+      "system": "gpl",
+      "candidates": 8020,
+      "common_scored": 8020,
+      "excluded_missing_scores": 0,
+      "original_positives": 1204,
+      "excluded_positives": 0,
+      "positives": 1204
+    },
+    {
+      "system": "zipme",
+      "candidates": 689,
+      "common_scored": 689,
+      "excluded_missing_scores": 0,
+      "original_positives": 447,
+      "excluded_positives": 0,
+      "positives": 447
+    }
+  ],
+  "results": [
+    {
+      "method": "CLAP",
+      "averaging": "micro",
+      "systems": [
+        "bank",
+        "elevator",
+        "email",
+        "examdb",
+        "gpl",
+        "zipme"
+      ],
+      "system_count": 6,
+      "evaluated_configurations": 11404,
+      "evaluated_folds": null,
+      "average_precision": 0.7594022731631811,
+      "prevalence_baseline": 0.23605752367590319
+    },
+    {
+      "method": "PULP",
+      "averaging": "micro",
+      "systems": [
+        "bank",
+        "elevator",
+        "email",
+        "examdb",
+        "gpl",
+        "zipme"
+      ],
+      "system_count": 6,
+      "evaluated_configurations": 11404,
+      "evaluated_folds": null,
+      "average_precision": 0.8674373290182303,
+      "prevalence_baseline": 0.23605752367590319
+    },
+    {
+      "method": "JBI-FPPD",
+      "averaging": "micro",
+      "systems": [
+        "bank",
+        "elevator",
+        "email",
+        "examdb",
+        "gpl",
+        "zipme"
+      ],
+      "system_count": 6,
+      "evaluated_configurations": 11404,
+      "evaluated_folds": null,
+      "average_precision": 0.9743903983996571,
+      "prevalence_baseline": 0.23605752367590319
+    }
+  ],
+  "note": "AP is average precision, not trapezoidal PR area. Micro pools configurations, not equal system weights. Scores are archived and not cross-model calibrated. Macro excludes non-evaluable folds/systems. No missing score is filled."
+}

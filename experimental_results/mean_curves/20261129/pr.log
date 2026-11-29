@@ -1,0 +1,54 @@
+meta NOT subset; don't know how to subset; dropped
+[
+  {
+    "method": "CLAP",
+    "averaging": "micro",
+    "systems": [
+      "bank",
+      "elevator",
+      "email",
+      "examdb",
+      "gpl",
+      "zipme"
+    ],
+    "system_count": 6,
+    "evaluated_configurations": 11404,
+    "evaluated_folds": null,
+    "average_precision": 0.7594022731631811,
+    "prevalence_baseline": 0.23605752367590319
+  },
+  {
+    "method": "PULP",
+    "averaging": "micro",
+    "systems": [
+      "bank",
+      "elevator",
+      "email",
+      "examdb",
+      "gpl",
+      "zipme"
+    ],
+    "system_count": 6,
+    "evaluated_configurations": 11404,
+    "evaluated_folds": null,
+    "average_precision": 0.8674373290182303,
+    "prevalence_baseline": 0.23605752367590319
+  },
+  {
+    "method": "JBI-FPPD",
+    "averaging": "micro",
+    "systems": [
+      "bank",
+      "elevator",
+      "email",
+      "examdb",
+      "gpl",
+      "zipme"
+    ],
+    "system_count": 6,
+    "evaluated_configurations": 11404,
+    "evaluated_folds": null,
+    "average_precision": 0.9743903983996571,
+    "prevalence_baseline": 0.23605752367590319
+  }
+]
