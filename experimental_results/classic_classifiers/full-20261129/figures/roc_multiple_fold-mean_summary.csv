@@ -1,0 +1,43 @@
+﻿system,method,aggregation,candidates,common_scored,excluded_missing_scores,common_positives,usable_folds,curve_n,curve_positives,status,auc_mean,auc_sd,area_under_mean_curve
+bank,K-Means,fold-mean,2972,2972,0,1723,10,2972,1723,scored,0.5848100998153514,0.10894647242392691,0.5848466806681776
+bank,Hierarchical,fold-mean,2972,2972,0,1723,10,2972,1723,scored,0.6343668316117451,0.07885284395195087,0.634409599971633
+bank,Isolation Forest,fold-mean,2972,2972,0,1723,10,2972,1723,scored,0.8276215008017955,0.06211303051786027,0.827636283777242
+bank,One-class SVM,fold-mean,2972,2972,0,1723,10,2972,1723,scored,0.8088883660603802,0.03760204386386682,0.8089091732634781
+bank,Two-stage PU,fold-mean,2972,2972,0,1723,10,2972,1723,scored,0.807844161595745,0.03914325804947636,0.8078537963200922
+bank,JBI-FPPD,fold-mean,2972,2972,0,1723,10,2972,1723,scored,1.0,3.510833468576701e-17,1.0
+elevator,K-Means,fold-mean,617,617,0,528,10,617,528,scored,0.581294251006684,0.18768501630422244,0.5814726446392212
+elevator,Hierarchical,fold-mean,617,617,0,528,10,617,528,scored,0.5773142445367017,0.18355240896154215,0.5774701178502939
+elevator,Isolation Forest,fold-mean,617,617,0,528,10,617,528,scored,0.4126028856879683,0.16245466019711657,0.4128804050132942
+elevator,One-class SVM,fold-mean,617,617,0,528,10,617,528,scored,0.5592613523051113,0.14064873137816955,0.5594879536203339
+elevator,Two-stage PU,fold-mean,617,617,0,528,10,617,528,scored,0.4578016310147436,0.19309788376781828,0.45801738678861026
+elevator,JBI-FPPD,fold-mean,617,617,0,528,10,617,528,scored,0.9772414848003084,0.03118812993038098,0.9772514618441972
+email,K-Means,fold-mean,768,768,0,261,10,768,261,scored,0.7699869087462679,0.11257872152214526,0.7700531679309253
+email,Hierarchical,fold-mean,768,768,0,261,10,768,261,scored,0.7409003672149421,0.15531682645027325,0.7410175754678328
+email,Isolation Forest,fold-mean,768,768,0,261,10,768,261,scored,0.5991009225271309,0.05342712355278193,0.5991741277227675
+email,One-class SVM,fold-mean,768,768,0,261,10,768,261,scored,0.5531585041380314,0.07232906453976128,0.553214651761637
+email,Two-stage PU,fold-mean,768,768,0,261,10,768,261,scored,0.6906201094673117,0.10046472651163425,0.6906463273107459
+email,JBI-FPPD,fold-mean,768,768,0,261,10,768,261,scored,0.9950636685935331,0.00840335538419611,0.9950708123210124
+examdb,K-Means,fold-mean,968,968,0,0,0,0,0,single_class_or_no_scores,,,
+examdb,Hierarchical,fold-mean,968,968,0,0,0,0,0,single_class_or_no_scores,,,
+examdb,Isolation Forest,fold-mean,968,968,0,0,0,0,0,single_class_or_no_scores,,,
+examdb,One-class SVM,fold-mean,968,968,0,0,0,0,0,single_class_or_no_scores,,,
+examdb,Two-stage PU,fold-mean,968,968,0,0,0,0,0,single_class_or_no_scores,,,
+examdb,JBI-FPPD,fold-mean,968,968,0,0,0,0,0,single_class_or_no_scores,,,
+gpl,K-Means,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+gpl,Hierarchical,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+gpl,Isolation Forest,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+gpl,One-class SVM,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+gpl,Two-stage PU,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+gpl,JBI-FPPD,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+zipme,K-Means,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+zipme,Hierarchical,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+zipme,Isolation Forest,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+zipme,One-class SVM,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+zipme,Two-stage PU,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+zipme,JBI-FPPD,fold-mean,0,0,0,0,0,0,0,single_class_or_no_scores,,,
+all,K-Means,fold-mean,5325,5325,0,2512,30,4357,2512,scored,0.6453637531894343,0.16640467209599938,0.645457497746108
+all,Hierarchical,fold-mean,5325,5325,0,2512,30,4357,2512,scored,0.6508604811211297,0.16105986970806646,0.6509657644299199
+all,Isolation Forest,fold-mean,5325,5325,0,2512,30,4357,2512,scored,0.6131084363389648,0.1995983832777544,0.6132302721711014
+all,One-class SVM,fold-mean,5325,5325,0,2512,30,4357,2512,scored,0.6404360741678408,0.1516688907476576,0.6405372595484831
+all,Two-stage PU,fold-mean,5325,5325,0,2512,30,4357,2512,scored,0.6520886340259333,0.19356656662649258,0.6521725034731496
+all,JBI-FPPD,fold-mean,5325,5325,0,2512,30,4357,2512,scored,0.9907683844646139,0.0210552054999624,0.9907740913884033

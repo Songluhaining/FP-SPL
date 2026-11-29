@@ -43,3 +43,21 @@ python -m fp_research.evaluation.verify_classic_classifiers --output experimenta
 每折保存独立预测、参数候选、验证集分数、版本清单及源码/输入摘要。恢复运行时摘要必须一致。独立统计程序检查训练、验证和评价版本关系，逐方法配置分母、标签对应及每个混淆矩阵，并从原始两类计数重算精确率、召回率、F1及准确率。
 
 CLAP在考试数据库存在未评分回退，应分别报告完整记录和各方法共同有分数的结果。考试数据库多缺陷没有假通过正例，不能根据其100%准确率评价检出能力。PULP等量抽样与本地默认5%设置始终分列。
+
+## 完整结果与论文导出
+
+[完整报告](../experimental_results/classic_classifiers/full-20261129/published/report.md)已完成，70折、1054案例、16790配置，五种方法83950条预测全部有有限分数。独立核验288行两类别指标，并重新核对全部版本划分、验证集标签范围、参数选择及原始特征文件摘要。54项自动核验通过。
+
+- [单缺陷指标](../experimental_results/classic_classifiers/full-20261129/published/single_metrics.csv)与[多缺陷指标](../experimental_results/classic_classifiers/full-20261129/published/multiple_metrics.csv)明确分开。
+- [共同成功评分指标](../experimental_results/classic_classifiers/full-20261129/published/common_scored_metrics.csv)覆盖单缺陷11404、多缺陷4357配置。
+- [四张ACM模板表格预览](../experimental_results/classic_classifiers/full-20261129/published/review_classics.pdf)，同目录保留四份LaTeX源码。
+- `figures`目录提供五种新增方法与当前联合方法的单、多缺陷曲线、矢量图及曲线面积明细。
+
+单缺陷新增方法中，两阶段正例学习总体假通过F1最高，为83.04%；当前联合为90.92%。多缺陷新增方法中，孤立森林总体假通过F1最高，为73.54%；当前联合为94.66%。这些为全部原本通过配置的微平均，不代表每个系统都最好，电梯单缺陷的孤立森林F1高于当前联合方法。
+
+```powershell
+python -m fp_research.evaluation.publish_classic_results --source experimental_results/classic_classifiers/new-full
+python tools/plot_roc_tosem.py --input experimental_results/classic_classifiers/new-full/roc_input.csv --output experimental_results/classic_classifiers/new-full/figures --methods "K-Means,Hierarchical,Isolation Forest,One-class SVM,Two-stage PU,JBI-FPPD" --stratum single
+```
+
+将最后的`single`改为`multiple`可绘制多缺陷曲线。曲线按版本折等权平均，不能将其总面积等同于微平均分类指标。考试数据库多缺陷没有正例，曲线不适用；单缺陷只有一个正例时仅一个可评价折，面积估计不稳定。绘图代码同时支持原三方法输入。

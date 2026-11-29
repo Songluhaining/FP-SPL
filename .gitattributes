@@ -62,3 +62,5 @@ experimental_results/paper_assets/**/*.log -whitespace
 tools/plot_roc_tosem.py -text whitespace=cr-at-eol
 experimental_results/classic_classifiers/** -text whitespace=cr-at-eol
 experimental_results/classic-classifiers*.log -text whitespace=cr-at-eol
+experimental_results/classic_classifiers/**/*.svg -whitespace
+experimental_results/classic_classifiers/**/*.log -whitespace

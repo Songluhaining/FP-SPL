@@ -1,0 +1,15 @@
+{
+  "positive_class": "false-passing",
+  "methods": [
+    "K-Means",
+    "Hierarchical",
+    "Isolation Forest",
+    "One-class SVM",
+    "Two-stage PU",
+    "JBI-FPPD"
+  ],
+  "aggregation": "fold-mean",
+  "missing_scores": "same common scored configurations for all methods",
+  "auc": "mean of fold AUCs",
+  "caution": "Fold mean is not micro-averaged table performance. Pooled SVM margins need not be calibrated across folds/systems."
+}

@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Classification accuracy on single-fault cases.}
+\label{tab:classic_single_accuracy}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+System & K-Means & Hierarchical & \shortstack{Isolation\\Forest} & \shortstack{One-class\\SVM} & \shortstack{Two-stage\\PU} & CLAP & PULP & JBI-FPPD \\
+\midrule
+BankAccountTP & 87.80\% & 87.39\% & 78.96\% & 68.59\% & 92.34\% & 88.10\% & 75.66\% & \textbf{93.52\%} \\
+Elevator & 81.82\% & 83.55\% & \textbf{87.88\%} & 77.92\% & 84.42\% & 68.83\% & 68.83\% & 85.71\% \\
+Email & 76.04\% & 62.57\% & 58.42\% & 62.57\% & 72.48\% & 64.36\% & 73.86\% & \textbf{89.31\%} \\
+ExamDB & 64.71\% & 64.71\% & 99.69\% & 99.69\% & 98.45\% & 99.69\% & \textbf{100.00\%} & \textbf{100.00\%} \\
+GPL & 91.63\% & 93.74\% & 94.08\% & 94.70\% & 94.81\% & 90.86\% & 94.34\% & \textbf{96.77\%} \\
+ZipMe & 30.62\% & 30.77\% & 69.81\% & 54.28\% & 70.25\% & 75.47\% & 54.43\% & \textbf{98.98\%} \\
+\midrule
+Total & 85.76\% & 86.62\% & 88.84\% & 86.79\% & 91.88\% & 88.16\% & 87.92\% & \textbf{95.96\%} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize PULP uses equal-sized proxy-negative sampling. Total pools all evaluated products. CLAP includes unscored true-passing fallbacks in ExamDB; common-scored comparisons are reported separately. A dash means no false-passing positive sample. JBI-FPPD is the current joint model.}
+\end{table*}

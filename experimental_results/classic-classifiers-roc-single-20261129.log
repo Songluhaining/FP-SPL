@@ -1,0 +1,45 @@
+meta NOT subset; don't know how to subset; dropped
+meta NOT subset; don't know how to subset; dropped
+  system           method aggregation  candidates  common_scored  excluded_missing_scores  common_positives  usable_folds  curve_n  curve_positives status  auc_mean   auc_sd  area_under_mean_curve
+    bank          K-Means   fold-mean        1697           1697                        0               724             5     1697              724 scored  0.944548 0.029508               0.944578
+    bank     Hierarchical   fold-mean        1697           1697                        0               724             5     1697              724 scored  0.944196 0.031079               0.944209
+    bank Isolation Forest   fold-mean        1697           1697                        0               724             5     1697              724 scored  0.869292 0.021550               0.869334
+    bank    One-class SVM   fold-mean        1697           1697                        0               724             5     1697              724 scored  0.763902 0.042001               0.764029
+    bank     Two-stage PU   fold-mean        1697           1697                        0               724             5     1697              724 scored  0.962736 0.025233               0.962732
+    bank         JBI-FPPD   fold-mean        1697           1697                        0               724             5     1697              724 scored  0.999601 0.000798               0.999603
+elevator          K-Means   fold-mean         231            231                        0               112             5      231              112 scored  0.934943 0.069355               0.934949
+elevator     Hierarchical   fold-mean         231            231                        0               112             5      231              112 scored  0.935313 0.078113               0.935310
+elevator Isolation Forest   fold-mean         231            231                        0               112             5      231              112 scored  0.965503 0.026791               0.965481
+elevator    One-class SVM   fold-mean         231            231                        0               112             5      231              112 scored  0.928586 0.046667               0.928621
+elevator     Two-stage PU   fold-mean         231            231                        0               112             5      231              112 scored  0.935166 0.057791               0.935205
+elevator         JBI-FPPD   fold-mean         231            231                        0               112             5      231              112 scored  0.935038 0.094061               0.934973
+   email          K-Means   fold-mean         505            505                        0               205             5      505              205 scored  0.815865 0.142824               0.815901
+   email     Hierarchical   fold-mean         505            505                        0               205             5      505              205 scored  0.671544 0.274922               0.671583
+   email Isolation Forest   fold-mean         505            505                        0               205             5      505              205 scored  0.662642 0.061392               0.662732
+   email    One-class SVM   fold-mean         505            505                        0               205             5      505              205 scored  0.654408 0.147392               0.654476
+   email     Two-stage PU   fold-mean         505            505                        0               205             5      505              205 scored  0.848609 0.078663               0.848603
+   email         JBI-FPPD   fold-mean         505            505                        0               205             5      505              205 scored  0.992375 0.015249               0.992373
+  examdb          K-Means   fold-mean         323            323                        0                 1             1       61                1 scored  0.700000 0.000000               0.700500
+  examdb     Hierarchical   fold-mean         323            323                        0                 1             1       61                1 scored  0.700000 0.000000               0.700500
+  examdb Isolation Forest   fold-mean         323            323                        0                 1             1       61                1 scored  1.000000 0.000000               1.000000
+  examdb    One-class SVM   fold-mean         323            323                        0                 1             1       61                1 scored  0.966667 0.000000               0.966500
+  examdb     Two-stage PU   fold-mean         323            323                        0                 1             1       61                1 scored  1.000000 0.000000               1.000000
+  examdb         JBI-FPPD   fold-mean         323            323                        0                 1             1       61                1 scored  1.000000 0.000000               1.000000
+     gpl          K-Means   fold-mean        8020           8020                        0              1204             5     8020             1204 scored  0.962669 0.027794               0.962636
+     gpl     Hierarchical   fold-mean        8020           8020                        0              1204             5     8020             1204 scored  0.965057 0.026174               0.965009
+     gpl Isolation Forest   fold-mean        8020           8020                        0              1204             5     8020             1204 scored  0.933340 0.048750               0.933339
+     gpl    One-class SVM   fold-mean        8020           8020                        0              1204             5     8020             1204 scored  0.955301 0.039582               0.955270
+     gpl     Two-stage PU   fold-mean        8020           8020                        0              1204             5     8020             1204 scored  0.942489 0.054842               0.942477
+     gpl         JBI-FPPD   fold-mean        8020           8020                        0              1204             5     8020             1204 scored  0.989983 0.007314               0.989958
+   zipme          K-Means   fold-mean         689            689                        0               447             5      689              447 scored  0.110017 0.045886               0.110338
+   zipme     Hierarchical   fold-mean         689            689                        0               447             5      689              447 scored  0.112288 0.045578               0.112620
+   zipme Isolation Forest   fold-mean         689            689                        0               447             5      689              447 scored  0.720543 0.080842               0.720577
+   zipme    One-class SVM   fold-mean         689            689                        0               447             5      689              447 scored  0.605095 0.061847               0.605109
+   zipme     Two-stage PU   fold-mean         689            689                        0               447             5      689              447 scored  0.792614 0.046486               0.792598
+   zipme         JBI-FPPD   fold-mean         689            689                        0               447             5      689              447 scored  0.983721 0.032558               0.983721
+     all          K-Means   fold-mean       11465          11465                        0              2693            26    11203             2693 scored  0.751546 0.328353               0.751635
+     all     Hierarchical   fold-mean       11465          11465                        0              2693            26    11203             2693 scored  0.724692 0.343544               0.724775
+     all Isolation Forest   fold-mean       11465          11465                        0              2693            26    11203             2693 scored  0.836792 0.131542               0.836820
+     all    One-class SVM   fold-mean       11465          11465                        0              2693            26    11203             2693 scored  0.788582 0.162360               0.788616
+     all     Two-stage PU   fold-mean       11465          11465                        0              2693            26    11203             2693 scored  0.900310 0.086027               0.900311
+     all         JBI-FPPD   fold-mean       11465          11465                        0              2693            26    11203             2693 scored  0.980907 0.049889               0.980890

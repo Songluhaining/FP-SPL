@@ -17,6 +17,10 @@ ORDER = [('bank', 'BankAccountTP'), ('elevator', 'Elevator'), ('email', 'Email')
          ('examdb', 'ExamDB'), ('gpl', 'GPL'), ('zipme', 'ZipMe')]
 COLORS = {'CLAP': '#0072B2', 'PULP': '#D55E00', 'JBI-FPPD': '#009E73'}
 STYLES = {'CLAP': '--', 'PULP': '-.', 'JBI-FPPD': '-'}
+COLORS.update({'K-Means': '#CC79A7', 'Hierarchical': '#E69F00', 'Isolation Forest': '#56B4E9',
+               'One-class SVM': '#222222', 'Two-stage PU': '#8C564B'})
+STYLES.update({'K-Means': '--', 'Hierarchical': '-.', 'Isolation Forest': ':',
+               'One-class SVM': (0, (4, 1, 1, 1)), 'Two-stage PU': (0, (5, 2))})
 
 
 def curves(frame, methods, aggregation):
@@ -62,9 +66,15 @@ def curves(frame, methods, aggregation):
     return result, pd.DataFrame(summary), pd.DataFrame(point_rows)
 
 
-def plot(input_path, output, methods, aggregation):
+def plot(input_path, output, methods, aggregation, stratum='single'):
     output = Path(output); output.mkdir(parents=True, exist_ok=True)
-    results, summary, points = curves(pd.read_csv(input_path), methods, aggregation)
+    data = pd.read_csv(input_path, low_memory=False)
+    if 'stratum' in data:
+        data = data[data.stratum.eq(1) if stratum == 'single' else data.stratum.gt(1)]
+    elif stratum != 'single': raise ValueError('多缺陷绘图需要stratum列')
+    active = [(s, n) for s, n in ORDER if data.system.eq(s).any()]
+    if not active: raise ValueError('没有指定场景的数据')
+    results, summary, points = curves(data, methods, aggregation)
     plt.rcParams.update({'font.family': 'serif', 'font.serif': ['Times New Roman', 'DejaVu Serif'],
         'font.size': 9, 'axes.labelsize': 9, 'axes.titlesize': 10, 'legend.fontsize': 7.5,
         'xtick.labelsize': 8, 'ytick.labelsize': 8, 'pdf.fonttype': 42, 'ps.fonttype': 42,
@@ -80,12 +90,15 @@ def plot(input_path, output, methods, aggregation):
         ax.set(xlim=(0, 1), ylim=(0, 1.02), xlabel='False positive rate', ylabel='True positive rate', title=title)
         ax.set_aspect('equal', adjustable='box'); ax.set_xticks([0, .25, .5, .75, 1]); ax.set_yticks([0, .25, .5, .75, 1])
         ax.grid(True, color='#E6E6E6', linewidth=.4); ax.set_axisbelow(True)
-        if available: ax.legend(loc='lower right', frameon=False)
+        if available: ax.legend(loc='lower right', frameon=False, fontsize=6.3 if len(methods) > 3 else 7.5)
         else: ax.text(.5, .53, 'ROC unavailable\nNo positive samples in\nthe common scored subset',
                       ha='center', va='center', transform=ax.transAxes, fontsize=8, bbox=dict(facecolor='white', edgecolor='none'))
-    fig, axes = plt.subplots(2, 3, figsize=(7.0, 4.95), layout='constrained')
-    for ax, (s, title) in zip(axes.flat, ORDER): draw(ax, s, title)
-    prefix = f'roc_single_{aggregation}'
+    columns = 3 if len(active) > 4 else min(2, len(active))
+    rows = int(np.ceil(len(active) / columns))
+    fig, axes = plt.subplots(rows, columns, figsize=(7.0, 2.475 * rows), layout='constrained', squeeze=False)
+    for ax, (s, title) in zip(axes.flat, active): draw(ax, s, title)
+    for ax in list(axes.flat)[len(active):]: ax.set_visible(False)
+    prefix = f'roc_{stratum}_{aggregation}'
     for suffix in ('pdf', 'svg', 'png'): fig.savefig(output / f'{prefix}.{suffix}', dpi=400)
     plt.close(fig)
     total, ax = plt.subplots(figsize=(3.35, 3.15), layout='constrained'); draw(ax, 'all', 'All evaluable folds')
@@ -106,5 +119,6 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--methods', default='CLAP,PULP,JBI-FPPD')
     parser.add_argument('--aggregation', choices=['fold-mean', 'pooled'], default='fold-mean')
+    parser.add_argument('--stratum', choices=['single', 'multiple'], default='single')
     args = parser.parse_args()
-    plot(args.input, args.output, args.methods.split(','), args.aggregation)
+    plot(args.input, args.output, args.methods.split(','), args.aggregation, args.stratum)

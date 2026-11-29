@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering\footnotesize
+\caption{False-passing F1-scores on multiple-fault cases.}
+\label{tab:classic_multiple_f1}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+System & Faults & K-Means & Hierarchical & \shortstack{Isolation\\Forest} & \shortstack{One-class\\SVM} & \shortstack{Two-stage\\PU} & CLAP & PULP & JBI-FPPD \\
+\midrule
+BankAccountTP & 2 & 29.03\% & 27.70\% & 72.93\% & 77.43\% & 79.04\% & 90.67\% & 29.45\% & \textbf{97.39\%} \\
+BankAccountTP & 3 & 14.89\% & 67.16\% & 85.53\% & 81.63\% & 80.78\% & 92.11\% & 14.89\% & \textbf{98.58\%} \\
+Elevator & 2 & 44.52\% & 39.18\% & 84.77\% & 79.83\% & 69.40\% & 87.15\% & 30.82\% & \textbf{90.87\%} \\
+Elevator & 3 & 23.42\% & 22.36\% & 94.28\% & 87.52\% & 76.13\% & \textbf{96.71\%} & 19.05\% & 95.07\% \\
+Email & 2 & 63.47\% & 64.33\% & 53.21\% & 45.60\% & 62.07\% & 27.27\% & 53.57\% & \textbf{69.88\%} \\
+Email & 3 & 38.34\% & 55.56\% & 39.51\% & 40.00\% & 48.19\% & 39.63\% & 36.55\% & \textbf{77.60\%} \\
+ExamDB & 2 & -- & -- & -- & -- & -- & -- & -- & -- \\
+ExamDB & 3 & -- & -- & -- & -- & -- & -- & -- & -- \\
+\midrule
+Total & -- & 27.77\% & 35.26\% & 73.54\% & 71.23\% & 71.70\% & 87.23\% & 28.60\% & \textbf{94.66\%} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize PULP uses equal-sized proxy-negative sampling. Total pools all evaluated products. CLAP includes unscored true-passing fallbacks in ExamDB; common-scored comparisons are reported separately. A dash means no false-passing positive sample. JBI-FPPD is the current joint model.}
+\end{table*}
