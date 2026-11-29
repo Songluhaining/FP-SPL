@@ -1,0 +1,42 @@
+\begin{table*}[t]
+\centering\small
+\caption{Performance comparison on multiple-fault cases by system.}
+\label{tab:classifiers_multiple_by_system}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.0}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+System & Method & Acc & Pre & Recall & F1 \\
+\midrule
+\multirow{6}{*}{BankAccountTP} & K-Means & 51.01\% & \textbf{100.00\%} & 15.50\% & 26.83\% \\
+ & Hierarchical & 53.43\% & 84.80\% & 23.97\% & 37.38\% \\
+ & Isolation Forest & 67.97\% & 68.56\% & 82.65\% & 74.95\% \\
+ & One-class SVM & 74.36\% & 77.41\% & 78.76\% & 78.08\% \\
+ & Two-stage PU & 76.38\% & 80.51\% & 78.18\% & 79.33\% \\
+ & JBI-FPPD & \textbf{97.27\%} & \textbf{100.00\%} & \textbf{95.30\%} & \textbf{97.59\%} \\
+\addlinespace[3pt]
+\multirow{6}{*}{Elevator} & K-Means & 31.60\% & \textbf{100.00\%} & 20.08\% & 33.44\% \\
+ & Hierarchical & 29.66\% & \textbf{100.00\%} & 17.80\% & 30.23\% \\
+ & Isolation Forest & 81.85\% & 85.99\% & \textbf{94.13\%} & 89.87\% \\
+ & One-class SVM & 73.42\% & 86.69\% & 81.44\% & 83.98\% \\
+ & Two-stage PU & 59.81\% & 85.53\% & 63.83\% & 73.10\% \\
+ & JBI-FPPD & \textbf{88.82\%} & 96.93\% & 89.77\% & \textbf{93.22\%} \\
+\addlinespace[3pt]
+\multirow{6}{*}{Email} & K-Means & 76.56\% & 90.91\% & 34.48\% & 50.00\% \\
+ & Hierarchical & 77.47\% & 77.16\% & 47.89\% & 59.10\% \\
+ & Isolation Forest & 48.70\% & 35.57\% & 62.84\% & 45.43\% \\
+ & One-class SVM & 47.92\% & 33.80\% & 55.56\% & 42.03\% \\
+ & Two-stage PU & 61.07\% & 45.08\% & \textbf{66.67\%} & 53.79\% \\
+ & JBI-FPPD & \textbf{86.20\%} & \textbf{100.00\%} & 59.39\% & \textbf{74.52\%} \\
+\addlinespace[3pt]
+\multirow{6}{*}{ExamDB} & K-Means & 63.84\% & -- & -- & -- \\
+ & Hierarchical & 65.91\% & -- & -- & -- \\
+ & Isolation Forest & 95.66\% & -- & -- & -- \\
+ & One-class SVM & 75.72\% & -- & -- & -- \\
+ & Two-stage PU & 77.48\% & -- & -- & -- \\
+ & JBI-FPPD & \textbf{100.00\%} & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize All values are percentages. Precision, recall, and F1 treat false-passing products as the positive class. A dash indicates an undefined metric or the absence of positive samples. Two- and three-fault cases are pooled within each system before computing metrics. GPL and ZipMe multiple-fault cases are not included.}
+\end{table*}

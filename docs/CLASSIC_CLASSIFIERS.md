@@ -61,3 +61,9 @@ python tools/plot_roc_tosem.py --input experimental_results/classic_classifiers/
 ```
 
 将最后的`single`改为`multiple`可绘制多缺陷曲线。曲线按版本折等权平均，不能将其总面积等同于微平均分类指标。考试数据库多缺陷没有正例，曲线不适用；单缺陷只有一个正例时仅一个可评价折，面积估计不稳定。绘图代码同时支持原三方法输入。
+
+## 两张逐系统三线表
+
+[单缺陷表](../experimental_results/classic_classifiers/by-system-tables-20261129/single_by_system.tex)和[多缺陷表](../experimental_results/classic_classifiers/by-system-tables-20261129/multiple_by_system.tex)结构一致，列为系统、方法、准确率、精确率、召回率、F1。多缺陷按系统合并双、三缺陷的逐配置预测后重算，不平均两个缺陷层的百分数。
+
+本轮独立核对60行统计计数；[排版预览](../experimental_results/classic_classifiers/by-system-tables-20261129/review.pdf)使用ACM模板编译为两页，无越界。`metrics.csv`保留混淆矩阵及分母，`verification.json`保留输入摘要。精确率分母为零时显示横线；完全没有假通过正例时不报告三项检出指标。该显示约定不修改原实验记录中的零值约定。
