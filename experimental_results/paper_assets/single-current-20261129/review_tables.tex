@@ -1,0 +1,17 @@
+\documentclass[acmsmall,nonacm]{acmart}
+\usepackage{multirow}
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\acmJournal{TOSEM}
+\begin{document}
+\pagestyle{plain}
+\input{single_f1_acc.tex}
+\clearpage
+\input{single_pre_rec.tex}
+\clearpage
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/roc_single_fold-mean.pdf}
+\caption{ROC curves on single-fault cases. Each curve averages the five evaluable version folds within a system. Only configurations with finite scores from every method are included. ExamDB has no positive sample in this common subset; its ROC is undefined. PULP uses equal-sized proxy-negative sampling.}
+\end{figure}
+\end{document}

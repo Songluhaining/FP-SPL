@@ -1,0 +1,38 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Performance comparison on single-fault cases.}
+\label{tab:single_fault_results}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+\multirow{2}{*}{System} & \multirow{2}{*}{Product} & \multicolumn{2}{c}{CLAP} & \multicolumn{2}{c}{PULP} & \multicolumn{2}{c}{JBI-FPPD} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+& & F1-score & ACC & F1-score & ACC & F1-score & ACC \\
+\midrule
+\multirow{2}{*}{BankAccountTP} & True-passing & 90.35\% & \multirow{2}{*}{88.10\%} & 82.22\% & \multirow{2}{*}{75.66\%} & \textbf{94.65\%} & \multirow{2}{*}{\textbf{93.52\%}} \\
+ & False-passing & 84.46\% &  & 61.44\% &  & \textbf{91.78\%} &  \\
+\midrule
+\multirow{2}{*}{Elevator} & True-passing & 69.49\% & \multirow{2}{*}{68.83\%} & 76.47\% & \multirow{2}{*}{68.83\%} & \textbf{85.96\%} & \multirow{2}{*}{\textbf{85.71\%}} \\
+ & False-passing & 68.14\% &  & 53.85\% &  & \textbf{85.46\%} &  \\
+\midrule
+\multirow{2}{*}{Email} & True-passing & 73.76\% & \multirow{2}{*}{64.36\%} & 81.72\% & \multirow{2}{*}{73.86\%} & \textbf{91.74\%} & \multirow{2}{*}{\textbf{89.31\%}} \\
+ & False-passing & 44.44\% &  & 54.17\% &  & \textbf{84.83\%} &  \\
+\midrule
+\multirow{2}{*}{ExamDB} & True-passing & 99.84\% & \multirow{2}{*}{99.69\%} & \textbf{100.00\%} & \multirow{2}{*}{\textbf{100.00\%}} & \textbf{100.00\%} & \multirow{2}{*}{\textbf{100.00\%}} \\
+ & False-passing & 0.00\% &  & \textbf{100.00\%} &  & \textbf{100.00\%} &  \\
+\midrule
+\multirow{2}{*}{GPL} & True-passing & 94.82\% & \multirow{2}{*}{90.86\%} & 96.77\% & \multirow{2}{*}{94.34\%} & \textbf{98.12\%} & \multirow{2}{*}{\textbf{96.77\%}} \\
+ & False-passing & 61.32\% &  & 77.35\% &  & \textbf{88.61\%} &  \\
+\midrule
+\multirow{2}{*}{ZipMe} & True-passing & 65.44\% & \multirow{2}{*}{75.47\%} & 60.35\% & \multirow{2}{*}{54.43\%} & \textbf{98.53\%} & \multirow{2}{*}{\textbf{98.98\%}} \\
+ & False-passing & 80.99\% &  & 46.42\% &  & \textbf{99.22\%} &  \\
+\midrule
+\multirow{2}{*}{Total} & True-passing & 92.58\% & \multirow{2}{*}{88.16\%} & 92.64\% & \multirow{2}{*}{87.92\%} & \textbf{97.40\%} & \multirow{2}{*}{\textbf{95.96\%}} \\
+ & False-passing & 70.72\% &  & 66.28\% &  & \textbf{90.92\%} &  \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize PULP uses equal-sized proxy-negative sampling. JBI-FPPD uses the current joint model for all systems. Total pools all products before computing metrics. CLAP includes 61 unscored fallback predictions in ExamDB; these are excluded from ROC analysis. Undefined class precision or recall is reported as zero.}
+\end{table*}

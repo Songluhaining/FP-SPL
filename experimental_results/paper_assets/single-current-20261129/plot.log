@@ -1,0 +1,24 @@
+meta NOT subset; don't know how to subset; dropped
+meta NOT subset; don't know how to subset; dropped
+  system   method aggregation  candidates  common_scored  excluded_missing_scores  common_positives  usable_folds  curve_n  curve_positives                    status  auc_mean   auc_sd  area_under_mean_curve
+    bank     CLAP   fold-mean        1697           1697                        0               724             5     1697              724                    scored  0.906887 0.061986               0.907009
+    bank     PULP   fold-mean        1697           1697                        0               724             5     1697              724                    scored  0.816427 0.070069               0.816492
+    bank JBI-FPPD   fold-mean        1697           1697                        0               724             5     1697              724                    scored  0.999601 0.000798               0.999603
+elevator     CLAP   fold-mean         231            231                        0               112             5      231              112                    scored  0.770032 0.088616               0.770019
+elevator     PULP   fold-mean         231            231                        0               112             5      231              112                    scored  0.887620 0.081971               0.887652
+elevator JBI-FPPD   fold-mean         231            231                        0               112             5      231              112                    scored  0.935038 0.094061               0.934973
+   email     CLAP   fold-mean         505            505                        0               205             5      505              205                    scored  0.728727 0.041060               0.728771
+   email     PULP   fold-mean         505            505                        0               205             5      505              205                    scored  0.868850 0.094905               0.868909
+   email JBI-FPPD   fold-mean         505            505                        0               205             5      505              205                    scored  0.992375 0.015249               0.992373
+  examdb     CLAP   fold-mean         323            262                       61                 0             0        0                0 single_class_or_no_scores       NaN      NaN                    NaN
+  examdb     PULP   fold-mean         323            262                       61                 0             0        0                0 single_class_or_no_scores       NaN      NaN                    NaN
+  examdb JBI-FPPD   fold-mean         323            262                       61                 0             0        0                0 single_class_or_no_scores       NaN      NaN                    NaN
+     gpl     CLAP   fold-mean        8020           8020                        0              1204             5     8020             1204                    scored  0.821257 0.104496               0.821268
+     gpl     PULP   fold-mean        8020           8020                        0              1204             5     8020             1204                    scored  0.944014 0.052225               0.944030
+     gpl JBI-FPPD   fold-mean        8020           8020                        0              1204             5     8020             1204                    scored  0.989983 0.007314               0.989958
+   zipme     CLAP   fold-mean         689            689                        0               447             5      689              447                    scored  0.817237 0.039734               0.817276
+   zipme     PULP   fold-mean         689            689                        0               447             5      689              447                    scored  0.710859 0.057560               0.710872
+   zipme JBI-FPPD   fold-mean         689            689                        0               447             5      689              447                    scored  0.983721 0.032558               0.983721
+     all     CLAP   fold-mean       11465          11404                       61              2692            25    11142             2692                    scored  0.808828 0.093425               0.808869
+     all     PULP   fold-mean       11465          11404                       61              2692            25    11142             2692                    scored  0.845554 0.107400               0.845591
+     all JBI-FPPD   fold-mean       11465          11404                       61              2692            25    11142             2692                    scored  0.980144 0.050728               0.980125
