@@ -21,6 +21,8 @@ python -m fp_research detect --system bank --stratum 2 --version _MultipleBugs_.
 - [RQ3来源实验与数值诊断](experimental_results/rq3_group_localization/README.md)
 - [故障组定位与配置分类差异的独立审计](docs/CLASSIFICATION_AUDIT.md)
 - [旧版单故障模型的独立多缺陷对照](docs/LEGACY_MULTIFAULT.md)
+- [当前单缺陷论文表格与曲线](docs/PAPER_TABLES_ROC.md)
+- [五种经典分类器的实验协议](docs/CLASSIC_CLASSIFIERS.md)
 - [历史语句级实验结果入口](experimental_results/语句级实验结果入口.md)
 
 ## 目录

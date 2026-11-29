@@ -1,0 +1,67 @@
+test_detection_does_not_import_baselines_localization_or_evaluation (test_architecture.ArchitectureChecks.test_detection_does_not_import_baselines_localization_or_evaluation) ... ok
+test_every_relative_import_resolves_in_current_package (test_architecture.ArchitectureChecks.test_every_relative_import_resolves_in_current_package) ... ok
+test_legacy_engines_and_single_fault_inference_are_gone (test_architecture.ArchitectureChecks.test_legacy_engines_and_single_fault_inference_are_gone) ... ok
+test_combined_dependencies (test_baseline_cache.Equivalence.test_combined_dependencies) ... ok
+test_coverage_patterns (test_baseline_cache.Equivalence.test_coverage_patterns) ... ok
+test_directional_path_coverage (test_baseline_cache.Equivalence.test_directional_path_coverage) ... ok
+test_original_formulas (test_baseline_cache.Equivalence.test_original_formulas) ... ok
+test_chunked_distance_matches_direct_computation (test_classic.ClassicClassifierTests.test_chunked_distance_matches_direct_computation) ... ok
+test_cluster_orientation_uses_only_known_failures (test_classic.ClassicClassifierTests.test_cluster_orientation_uses_only_known_failures) ... ok
+test_isolation_contamination_quantile_matches_explicit_fit (test_classic.ClassicClassifierTests.test_isolation_contamination_quantile_matches_explicit_fit) ... ok
+test_single_class_validation_uses_fixed_default (test_classic.ClassicClassifierTests.test_single_class_validation_uses_fixed_default) ... ok
+test_two_stage_negative_selection_and_class_direction (test_classic.ClassicClassifierTests.test_two_stage_negative_selection_and_class_direction) ... ok
+test_all_six_systems_and_deferred_layers (test_detection_cli.ManualJointChecks.test_all_six_systems_and_deferred_layers) ... ok
+test_reports_use_only_predictions_and_preserve_original_bytes (test_detection_cli.ManualJointChecks.test_reports_use_only_predictions_and_preserve_original_bytes) ... ok
+test_run_name_cannot_escape_case_derived_directory (test_detection_cli.ManualJointChecks.test_run_name_cannot_escape_case_derived_directory) ... ok
+完成：bank / tmpe7fohj_w；候选1，识别假通过1，稳定性True；test wrapper only
+本次结果：C:\Users\Admin\AppData\Local\Temp\tmpe7fohj_w\.fp_research\manual_joint_detection\check-one
+test_wrapper_uses_existing_fit_and_restores_case_output_namespace (test_detection_cli.ManualJointChecks.test_wrapper_uses_existing_fit_and_restores_case_output_namespace) ... ok
+test_empty_truth_not_reported_as_perfect_localization (test_group_ranking.GroupRankingTests.test_empty_truth_not_reported_as_perfect_localization) ... ok
+test_equivalent_fractions_preserve_mathematical_ties (test_group_ranking.GroupRankingTests.test_equivalent_fractions_preserve_mathematical_ties) ... ok
+test_manual_spectrum_and_permutation (test_group_ranking.GroupRankingTests.test_manual_spectrum_and_permutation) ... ok
+test_two_bugs_in_same_tie_first_expected (test_group_ranking.GroupRankingTests.test_two_bugs_in_same_tie_first_expected) ... ok
+test_worst_ties_and_expected_budget (test_group_ranking.GroupRankingTests.test_worst_ties_and_expected_budget) ... ok
+test_zero_dstar_denominator_does_not_use_finite_sentinel (test_group_ranking.GroupRankingTests.test_zero_dstar_denominator_does_not_use_finite_sentinel) ... ok
+test_duplicate_cases_are_rejected (test_group_split.SplitRankingTests.test_duplicate_cases_are_rejected) ... ok
+test_multiple_pools_cases_instead_of_equal_stratum_averages (test_group_split.SplitRankingTests.test_multiple_pools_cases_instead_of_equal_stratum_averages) ... ok
+test_only_requested_formulas_are_admitted (test_group_split.SplitRankingTests.test_only_requested_formulas_are_admitted) ... ok
+test_single_exam_is_case_average_not_ratio_of_totals (test_group_split.SplitRankingTests.test_single_exam_is_case_average_not_ratio_of_totals) ... ok
+test_conditional_sufficient_counts_match_full_likelihood (test_model.JointFaultTests.test_conditional_sufficient_counts_match_full_likelihood) ... ok
+test_identification_interval_contains_allocations (test_model.JointFaultTests.test_identification_interval_contains_allocations) ... ok
+test_joint_risk_not_product_of_marginals (test_model.JointFaultTests.test_joint_risk_not_product_of_marginals) ... ok
+test_particles_match_exact_and_preserve_order (test_model.JointFaultTests.test_particles_match_exact_and_preserve_order) ... ok
+test_two_disjoint_faults_can_coexist (test_model.JointFaultTests.test_two_disjoint_faults_can_coexist) ... ok
+test_roc_never_invents_missing_positive_score (test_paper_assets.PaperAssetsTests.test_roc_never_invents_missing_positive_score) ... 2026-11-29 10:26:51 [DEBUG] [__init__] matplotlib data path: D:\SoftInstall\Lib\site-packages\matplotlib\mpl-data
+2026-11-29 10:26:51 [DEBUG] [__init__] CONFIGDIR=C:\Users\Admin\.matplotlib
+2026-11-29 10:26:51 [DEBUG] [__init__] interactive is False
+2026-11-29 10:26:51 [DEBUG] [__init__] platform is win32
+2026-11-29 10:26:51 [DEBUG] [__init__] CACHEDIR=C:\Users\Admin\.matplotlib
+2026-11-29 10:26:51 [DEBUG] [font_manager] Using fontManager instance from C:\Users\Admin\.matplotlib\fontlist-v330.json
+ok
+test_two_class_metrics_have_correct_polarity (test_paper_assets.PaperAssetsTests.test_two_class_metrics_have_correct_polarity) ... ok
+test_cannot_train_a_classifier_on_the_only_evaluated_version (test_partitions.PartitionChecks.test_cannot_train_a_classifier_on_the_only_evaluated_version) ... ok
+test_every_version_held_out_once_within_system_and_fault_layer (test_partitions.PartitionChecks.test_every_version_held_out_once_within_system_and_fault_layer) ... ok
+test_independent_enumeration_matches_analytic_one_group_posterior (test_projection_audit.ProjectionAuditTests.test_independent_enumeration_matches_analytic_one_group_posterior) ... ok
+test_independent_projection_matches_production_for_fractional_memberships (test_projection_audit.ProjectionAuditTests.test_independent_projection_matches_production_for_fractional_memberships) ... ok
+test_source_markers_parse_feature_and_original_range (test_projection_audit.ProjectionAuditTests.test_source_markers_parse_feature_and_original_range) ... ok
+test_top_ties_project_without_ground_truth (test_projection_audit.ProjectionAuditTests.test_top_ties_project_without_ground_truth) ... ok
+test_wrong_localization_can_give_exact_classification (test_projection_audit.ProjectionAuditTests.test_wrong_localization_can_give_exact_classification) ... ok
+test_all_bound_report_readers_and_failure_control (test_reports.ReportRelabelChecks.test_all_bound_report_readers_and_failure_control) ... ok
+test_changed_status_actually_changes_feature_combinations (test_reports.ReportRelabelChecks.test_changed_status_actually_changes_feature_combinations) ... ok
+test_exact_last_field_replacement_and_retention (test_reports.ReportRelabelChecks.test_exact_last_field_replacement_and_retention) ... ok
+test_index_preserves_first_match_missing_and_restoration (test_reports.ReportRelabelChecks.test_index_preserves_first_match_missing_and_restoration) ... ok
+test_keep_report_failure_without_fabricating_failed_coverage (test_reports.ReportRelabelChecks.test_keep_report_failure_without_fabricating_failed_coverage) ... ok
+test_distinct_faults_can_both_be_excluded_by_intersection (test_single_fault.HistoricalSingleFaultTests.test_distinct_faults_can_both_be_excluded_by_intersection) ... ok
+test_manual_equal_posterior_and_threshold (test_single_fault.HistoricalSingleFaultTests.test_manual_equal_posterior_and_threshold) ... ok
+test_no_common_candidate_is_explicit_failure (test_single_fault.HistoricalSingleFaultTests.test_no_common_candidate_is_explicit_failure) ... ok
+test_intersection_backward_disabled_and_duplicate_combinations (test_slicing.SliceChecks.test_intersection_backward_disabled_and_duplicate_combinations) ... ok
+test_missing_later_feature_preserves_official_break_behavior (test_slicing.SliceChecks.test_missing_later_feature_preserves_official_break_behavior) ... ok
+test_multiple_processes_initialize_and_wait_for_byte_lock (test_slicing.SliceChecks.test_multiple_processes_initialize_and_wait_for_byte_lock) ... ok
+test_tie_permutation_is_equivalent_but_score_change_is_not (test_slicing.SliceChecks.test_tie_permutation_is_equivalent_but_score_change_is_not) ... ok
+test_random_configurations_match_original_exhaustive_search (test_spcs.SPCChecks.test_random_configurations_match_original_exhaustive_search) ... ok
+test_small_switches (test_spcs.SPCChecks.test_small_switches) ... ok
+
+----------------------------------------------------------------------
+Ran 54 tests in 3.297s
+
+OK

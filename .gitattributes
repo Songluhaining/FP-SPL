@@ -57,3 +57,8 @@ experimental_results/single_fault_multifault/** -text whitespace=cr-at-eol
 experimental_results/single_fault_multifault*.log -text whitespace=cr-at-eol
 experimental_results/legacy_baseline_multifault/** -text whitespace=cr-at-eol
 experimental_results/paper_assets/** -text whitespace=cr-at-eol
+experimental_results/paper_assets/**/*.svg -whitespace
+experimental_results/paper_assets/**/*.log -whitespace
+tools/plot_roc_tosem.py -text whitespace=cr-at-eol
+experimental_results/classic_classifiers/** -text whitespace=cr-at-eol
+experimental_results/classic-classifiers*.log -text whitespace=cr-at-eol
