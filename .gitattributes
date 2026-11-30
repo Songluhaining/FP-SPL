@@ -68,3 +68,7 @@ tools/plot_mean_*.py -text whitespace=cr-at-eol
 experimental_results/mean_curves/** -text whitespace=cr-at-eol
 experimental_results/mean_curves/**/*.svg -whitespace
 experimental_results/mean_curves/**/*.log -whitespace
+
+# GPL新增多缺陷的源码、逐配置结果与输入摘要保留原始字节。
+experimental_results/gpl_multifault/** -text whitespace=cr-at-eol
+experimental_results/gpl-multi-*.log -text whitespace=cr-at-eol

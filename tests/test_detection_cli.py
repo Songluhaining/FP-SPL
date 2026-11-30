@@ -73,6 +73,24 @@ class ManualJointChecks(unittest.TestCase):
             predictions.write_text('configuration,prediction\na,0\nc,0\n')
             with self.assertRaises(ValueError): corrected_report(original, predictions, target)
 
+    def test_layer_override_keeps_original_single_fault_path_and_zipme_deferred(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            locations = dict(systems={'gpl': str(root/'old'/'GPL'), 'zipme': str(root/'old'/'ZipMe')},
+                             layers={'gpl': {'2': str(root/'new'/'4wise-GPL-2BUG-Full')}},
+                             deferred_multifault=['zipme'])
+            for layer, n in [(root/'old'/'GPL'/'4wise-GPL-1BUG-Full', 1),
+                             (root/'new'/'4wise-GPL-2BUG-Full', 2)]:
+                case = layer/f'_MultipleBugs_.NOB_{n}.ID_1'
+                case.mkdir(parents=True)
+                (case/'config.report.csv.done').write_text('Product,Base,__TEST_OUTPUT__\na,T,__PASSED__\nb,T,__FAILED__\n')
+            single = select_jobs(locations, 'gpl', '1')
+            multi = select_jobs(locations, 'gpl', '2')
+            self.assertIn(str((root/'old').resolve()), single[0]['path'])
+            self.assertIn(str((root/'new').resolve()), multi[0]['path'])
+            self.assertEqual(select_jobs(locations, case=multi[0]['path']), multi)
+            with self.assertRaises(ValueError): select_jobs(locations, 'zipme', '2')
+
     def test_run_name_cannot_escape_case_derived_directory(self):
         self.assertEqual(scenario('manual-20261119_1'), 'manual_joint_detection/manual-20261119_1')
         for invalid in ['../original', 'a/b', 'a\\b', 'C:\\case', '', '.', '..']:

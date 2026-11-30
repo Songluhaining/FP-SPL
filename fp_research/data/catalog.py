@@ -23,6 +23,15 @@ def make_job(case, system, stratum):
                 configurations=len(rows)-1,
                 candidates=sum(r[-1].strip() == "__PASSED__" for r in rows[1:]))
 
+
+def layer_path(locations, system, stratum):
+    """缺陷层可单独迁移；未覆盖的层继续使用原系统路径。"""
+    configured = locations.get('layers', {}).get(system, {}).get(str(stratum))
+    if configured is not None:
+        return Path(configured).resolve()
+    base = Path(locations['systems'][system]).resolve()
+    return base / f"4wise-{base.name}-{stratum}BUG-Full"
+
 def select_jobs(locations, system=None, stratum="1", version=None, case=None):
     systems = locations["systems"]
     deferred = set(locations.get("deferred_multifault", []))
@@ -35,8 +44,7 @@ def select_jobs(locations, system=None, stratum="1", version=None, case=None):
             raise ValueError("案例名应为_MultipleBugs_.NOB_缺陷数.ID_编号")
         count = int(match[1])
         for name, raw in systems.items():
-            base = Path(raw).resolve()
-            if case.parent == base / f"4wise-{base.name}-{count}BUG-Full":
+            if case.parent == layer_path(locations, name, count):
                 if name in deferred and count > 1:
                     raise ValueError("当前协议暂缓该系统双、三缺陷案例")
                 return [make_job(case, name, count)]
@@ -51,13 +59,12 @@ def select_jobs(locations, system=None, stratum="1", version=None, case=None):
         raise ValueError("缺陷层只能为1、2、3或all")
     jobs = []
     for name in chosen:
-        base = Path(systems[name]).resolve()
         for count in counts:
             if name in deferred and count > 1:
                 if system != "all" and str(stratum) != "all":
                     raise ValueError("当前协议暂缓该系统双、三缺陷案例")
                 continue
-            layer = base / f"4wise-{base.name}-{count}BUG-Full"
+            layer = layer_path(locations, name, count)
             if not layer.is_dir():
                 raise ValueError(f"系统缺陷层不存在：{layer}")
             for candidate in sorted(layer.glob(f"_MultipleBugs_.NOB_{count}.ID_*")):

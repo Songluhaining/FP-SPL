@@ -18,7 +18,7 @@ _SLICE_TIMEOUT=int(os.environ.get('FP_SLICE_TIMEOUT','7200'))
 _SLICE_BACKEND=os.environ.get('FP_SLICE_BACKEND','indexed')
 _SLICE_HEAP_MB=int(os.environ.get('FP_SLICE_HEAP_MB','1536'))
 _SLICE_SLOTS=threading.BoundedSemaphore(_SLICE_WORKERS)
-def slices(source,output,cache):
+def slices(source,output,cache,variant_names=None):
     from .signatures import signatures
     from .compiler import compiled_runner
     jar=tool("pulp")/"plugins/all-statements-slicing.jar"
@@ -92,6 +92,9 @@ def slices(source,output,cache):
                 except OSError:
                     temporary.write_bytes(payload)
                 os.replace(temporary,dest/name)
+    selected = sorted((source/"variants").iterdir()) if variant_names is None else sorted(source/'variants'/n for n in variant_names)
+    if any(p.parent.resolve() != (source/'variants').resolve() or not p.is_dir() for p in selected):
+        raise ValueError('切片产品必须属于当前案例')
     with ThreadPoolExecutor(max_workers=_SLICE_WORKERS) as pool:
-        list(pool.map(one,sorted((source/"variants").iterdir())))
+        list(pool.map(one,selected))
     atomic_json(output/"slice-cache.json",{k:str(v) for k,v in references.items()})

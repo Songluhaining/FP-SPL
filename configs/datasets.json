@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "systems": {
     "bank": "D:/dataset/whn/BankAccountTP",
     "email": "F:/datasets/Email-FH-JML",
@@ -8,8 +8,13 @@
     "gpl": "D:/dataset/whn/GPL",
     "zipme": "D:/dataset/whn/ZipMe"
   },
+  "layers": {
+    "gpl": {
+      "2": "G:/datasets/work7/4wise-GPL-2BUG-Full",
+      "3": "G:/datasets/work7/4wise-GPL-3BUG-Full"
+    }
+  },
   "deferred_multifault": [
-    "gpl",
     "zipme"
   ]
 }
