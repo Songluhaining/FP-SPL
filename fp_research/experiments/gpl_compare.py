@@ -159,8 +159,14 @@ def finish():
         assert digest(receipt_path)==completion['receipts'][j['version']]
         receipt = read(receipt_path); out = Path(receipt['output']); marker = read(out/'joint.json')
         assert receipt['status']=='complete' and marker['code']==manifest['joint_source']
+        assert digest(out/'joint.json')==receipt['marker_sha256']
+        assert marker['parameters']==manifest['parameters'] and marker['numerical_threads']==1
         for name,sha in marker['artifacts'].items(): assert digest(out/name)==sha
         info = read(out/'evidence.json')
+        baseline_inputs=read(folder(j)/'inputs.json')
+        baseline_inputs={p.replace('\\','/'):sha for p,sha in baseline_inputs.items()}
+        for item in info['input_files']:
+            assert baseline_inputs[item['path']]==item['sha256'],'主方法与比较方法未使用同一原始证据'
         with np.load(out/'evidence.npz',allow_pickle=False) as evidence: membership=evidence['membership']
         with np.load(out/'posterior-states.npz',allow_pickle=False) as states:
             risk=independent_risk(np.concatenate([states['seed42'],states['seed2026']]),membership)

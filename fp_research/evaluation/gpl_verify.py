@@ -1,5 +1,6 @@
 """从逐配置明细独立重算GPL新增实验，不调用运行端的指标函数。"""
 import csv
+from concurrent.futures import ProcessPoolExecutor,as_completed
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -10,6 +11,16 @@ from ..io import read, digest, atomic_json
 OUTPUT=ROOT/'experimental_results/gpl_multifault/20261130'
 KEYS=['system','version','configuration']
 ORDER=['CLAP','PULP','PULP-default','K-Means','Hierarchical','Isolation Forest','One-class SVM','Two-stage PU','JBI-FPPD']
+
+
+def original_input_audit(job):
+    from ..baselines.cli import input_hashes
+    from ..baselines.gpl_features import folder
+    source=folder(job)/'inputs.json'
+    saved=read(source);current=input_hashes(Path(job['path']))
+    assert saved==current,'原始输入改变: '+job['version']
+    return dict(version=job['version'],stratum=job['stratum'],files=len(current),
+        original_input_manifest_sha256=digest(source),unchanged=True)
 
 
 def recalculate(data):
@@ -43,6 +54,37 @@ def table(data,caption,label):
     return '\n'.join(lines)
 
 
+def unified(new):
+    """把既有已核验六系统预测与新增GPL多缺陷合并重算，另存新表。"""
+    source=ROOT/'experimental_results/classic_classifiers/full-20261129'
+    proof=read(source/'completion.json');verified=read(source/'verification.json')
+    assert verified['status']=='passed' and digest(source/'completion.json')==verified['completion_sha256']
+    old_path=source/'comparison_predictions.csv'
+    assert digest(old_path)==proof['artifacts']['comparison_predictions.csv']
+    old=pd.read_csv(old_path)
+    assert not old.duplicated(KEYS+['method']).any()
+    assert not set(map(tuple,old[KEYS].to_numpy())) & set(map(tuple,new[KEYS].to_numpy()))
+    combined=pd.concat([old,new],ignore_index=True)
+    assert set(combined.system)=={'bank','email','elevator','examdb','gpl','zipme'}
+    assert not ((combined.system=='zipme') & (combined.stratum>1)).any()
+    rows=[]
+    for system,data in [('Total',combined)]+list(combined.groupby('system')):
+        for scenario,part in [('single',data[data.stratum==1]),('multiple',data[data.stratum>1])]:
+            if part.empty:continue
+            universe=None
+            for method,frame in part.groupby('method'):
+                ids=set(map(tuple,frame[KEYS].to_numpy()))
+                if universe is None:universe=ids
+                assert universe==ids
+                rows.extend(dict(system=system,scenario=scenario,method=method,**r) for r in recalculate(frame))
+    target=OUTPUT/'六系统单缺陷及多缺陷对比_20261130.csv'
+    pd.DataFrame(rows).to_csv(target,index=False,encoding='utf-8-sig')
+    atomic_json(OUTPUT/'unified-sources.json',dict(status='passed',
+        previous_predictions_sha256=digest(old_path),new_predictions_sha256=digest(OUTPUT/'predictions.csv'),
+        prior_cases=proof['cases'],added_cases=267,unique_configurations=len(combined[KEYS].drop_duplicates()),
+        methods=ORDER,zipme_multifault='deferred',summary_sha256=digest(target)))
+
+
 def verify():
     ready=read(OUTPUT/'results-ready.json');manifest=read(OUTPUT/'manifest.json')
     for name,sha in ready['artifacts'].items():assert digest(OUTPUT/name)==sha
@@ -60,6 +102,22 @@ def verify():
         assert len(candidates)==job['candidates'];report_candidates |= candidates
         case_strata[job['version']]=job['stratum']
     assert expected==report_candidates and len(expected)==15292 and len(manifest['jobs'])==267
+    # 整个实验结束后仅做一次完整内容核验，避免每个方法、每个折重复读数百万文件。
+    audited=[]
+    with ProcessPoolExecutor(max_workers=4) as pool:
+        tasks=[pool.submit(original_input_audit,j) for j in manifest['jobs']]
+        for i,future in enumerate(as_completed(tasks),1):
+            audited.append(future.result())
+            if i%25==0:print('FINAL ORIGINAL INPUT AUDIT',i,'/',len(tasks),flush=True)
+    pd.DataFrame(audited).sort_values('version').to_csv(OUTPUT/'original_input_audit.csv',index=False,encoding='utf-8-sig')
+    from .truth import ground_truth
+    final_truth=[]
+    for stratum in [2,3]:
+        layer=Path(next(j['path'] for j in manifest['jobs'] if j['stratum']==stratum)).parent
+        for row in ground_truth(layer.parent,{'gpl':(layer.name,)}):
+            row['stratum']=stratum;final_truth.append(row)
+    pd.testing.assert_frame_equal(truth.sort_values(KEYS).reset_index(drop=True),
+        pd.DataFrame(final_truth).sort_values(KEYS).reset_index(drop=True),check_dtype=False)
     assert truth.stratum.tolist()==[case_strata[v] for v in truth.version]
     assert set(predictions.method)==set(ORDER)
     for method,data in predictions.groupby('method'):
@@ -108,6 +166,7 @@ def verify():
     pd.testing.assert_frame_equal(recomputed[earlier.columns],earlier,check_dtype=False,rtol=1.e-12,atol=1.e-12)
     recomputed.to_csv(OUTPUT/'metrics_verified.csv',index=False,encoding='utf-8-sig')
     pd.DataFrame(rankings).to_csv(OUTPUT/'ranking_metrics.csv',index=False,encoding='utf-8-sig')
+    unified(predictions)
     positive=recomputed[recomputed.label==1]
     for scope,name in [('GPL-2fault','2fault'),('GPL-3fault','3fault'),('GPL-multiple','multiple')]:
         (OUTPUT/f'gpl_{name}.tex').write_text(table(positive[positive.scope==scope],
@@ -141,8 +200,8 @@ def verify():
         '```powershell',
         'python -m fp_research.experiments.gpl_multifault joint --workers 4',
         'python -m fp_research.baselines.gpl_slice_cache index --workers 4',
-        'python -m fp_research.baselines.gpl_features slices --workers 12',
-        'python -m fp_research.baselines.gpl_features features --workers 2',
+        'python -m fp_research.experiments.gpl_slice_recover --workers 12',
+        'python -m fp_research.experiments.gpl_feature_queue --workers 12',
         'python -m fp_research.experiments.gpl_compare truth',
         'python -m fp_research.experiments.gpl_driver',
         'python -m fp_research.evaluation.gpl_verify','```','',
@@ -151,16 +210,19 @@ def verify():
         '- ranking_metrics.csv：曲线下面积、平均精确率及固定检查预算命中数。',
         '- cases.csv：逐案例完整性、粒子数、随机种子差异及源码标签核验。',
         '- gpl_2fault.tex、gpl_3fault.tex、gpl_multiple.tex：论文三线表。',
+        '- 六系统单缺陷及多缺陷对比_20261130.csv：合并既有已核验预测后重新统计的新汇总，不覆盖旧表；ZipMe多缺陷仍暂缓。',
         '- manifest.json、fold_predictions、classic/folds：输入、参数、源码摘要和训练评价划分。','',
         '注意：按版本分折并不保证基础变异完全未见；本轮沿用已有实验协议，不能据此宣称对未见基础变异的泛化性能。',''])
     (OUTPUT/'实验报告.md').write_text('\n'.join(lines),encoding='utf-8')
-    files=['metrics_verified.csv','ranking_metrics.csv','gpl_2fault.tex','gpl_3fault.tex','gpl_multiple.tex','实验报告.md']
+    files=['metrics_verified.csv','ranking_metrics.csv','gpl_2fault.tex','gpl_3fault.tex','gpl_multiple.tex','实验报告.md',
+        '六系统单缺陷及多缺陷对比_20261130.csv','unified-sources.json']
     atomic_json(OUTPUT/'verification.json',dict(status='passed',cases=267,configurations=15292,methods=ORDER,
         checks=['no omitted or repeated configuration','same denominators and labels','training and evaluation versions disjoint',
             'inner validation within training versions','independent confusion matrices agree','original configuration reports unchanged',
-            'joint risk independently recomputed from saved particles during finish'],
+        'joint risk independently recomputed from saved particles during finish',
+            'all original source test report and coverage file contents unchanged','evaluation truth rebuilt after all computations'],
         source_sha256=digest(Path(__file__)),predictions_sha256=digest(OUTPUT/'predictions.csv'),
-        artifacts={n:digest(OUTPUT/n) for n in files}))
+        artifacts={n:digest(OUTPUT/n) for n in files+['original_input_audit.csv']}))
     print('GPL VERIFIED',267,15292,flush=True)
 
 

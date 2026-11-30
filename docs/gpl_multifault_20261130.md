@@ -14,8 +14,8 @@
 
 1. `python -m fp_research.experiments.gpl_multifault joint --workers 4`：当前联合方法。
 2. `python -m fp_research.baselines.gpl_slice_cache index --workers 4`：首次建立切片输入索引；已建立索引的运行不要重复此步。
-3. `python -m fp_research.baselines.gpl_features slices --workers 12`：计算尚未完成的精确切片。
-4. `python -m fp_research.baselines.gpl_features features --workers 2`：准备已具备全部切片的案例。
+3. `python -m fp_research.experiments.gpl_slice_recover --workers 12`：逐项生成、登记异常和重试精确切片；每个代表产品使用独立调度报告。
+4. `python -m fp_research.experiments.gpl_feature_queue --workers 12`：按去重后的文件依赖调度已具备全部切片的案例，实际特征计算入口不变。
 5. `python -m fp_research.experiments.gpl_compare truth`：独立评价标签，不进入当前方法。
 6. `python -m fp_research.experiments.gpl_driver`：等待准备完成后运行比较方法、汇总及独立统计核验。
 

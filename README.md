@@ -24,13 +24,14 @@ python -m fp_research detect --system bank --stratum 2 --version _MultipleBugs_.
 - [当前单缺陷论文表格与曲线](docs/PAPER_TABLES_ROC.md)
 - [五种经典分类器的实验协议](docs/CLASSIC_CLASSIFIERS.md)
 - [两张独立同尺寸的汇总曲线](docs/MEAN_CURVES.md)
+- [GPL双、三缺陷新增实验与核验入口](docs/gpl_multifault_20261130.md)
 - [历史语句级实验结果入口](experimental_results/语句级实验结果入口.md)
 
 ## 目录
 
 活动源码统一在 `fp_research/data`、`detection`、`baselines`、`localization`、`experiments`、`evaluation`；测试统一在 `tests`，Java切片辅助程序在 `tools/java`。`fp_research/vendor/varcop` 是固定官方版本的只读源码快照。`experimental_results` 保留研究结果，`result` 保留既有工具与历史中间数据。
 
-当前六系统为银行账户、邮件、电梯、考试数据库、图处理和压缩；前四个支持单、双、三缺陷，后两个多缺陷仍暂缓。每个案例独立初始化，不跨案例训练主方法；比较方法的有监督与正例学习流程单独保存版本划分。
+当前六系统为银行账户、邮件、电梯、考试数据库、图处理和压缩；前五个支持单、双、三缺陷，压缩系统的多缺陷继续暂缓。图处理的单缺陷仍位于D盘，双、三缺陷读取G盘新增案例。每个案例独立初始化，不跨案例训练主方法；比较方法的有监督与正例学习流程单独保存版本划分。
 
 ```powershell
 python -m unittest discover -s tests -v
