@@ -109,6 +109,10 @@ def verify(recheck_raw=False):
         print('EXISTING GPL RESULT VERIFIED; historical files preserved',flush=True)
         return
     ready=read(OUTPUT/'results-ready.json');manifest=read(OUTPUT/'manifest.json')
+    sampler=read(OUTPUT/'sampler-audit.json')
+    assert sampler['status']=='passed' and sampler['cases']==267 and sampler['beta_final']==1
+    sampled={r['version']:r for r in sampler['cases_detail']}
+    assert set(sampled)=={j['version'] for j in manifest['jobs']}
     for name,sha in ready['artifacts'].items():assert digest(OUTPUT/name)==sha
     assert digest(OUTPUT/'truth.csv')==read(OUTPUT/'truth-proof.json')['sha256']
     predictions=pd.read_csv(OUTPUT/'predictions.csv');truth=pd.read_csv(OUTPUT/'truth.csv')
@@ -116,6 +120,9 @@ def verify(recheck_raw=False):
     expected=set(map(tuple,truth[KEYS].to_numpy()));report_candidates=set();case_strata={}
     truth_by_key=truth.set_index(KEYS)[['label','executed_label','base']].to_dict('index')
     for job in manifest['jobs']:
+        main=read(OUTPUT/'joint_receipts'/f"{job['version']}.json")
+        marker=read(Path(main['output'])/'joint.json')
+        assert sampled[job['version']]['posterior_sha256']==marker['artifacts']['posterior-states.npz']
         path=Path(job['path'])/'config.report.csv.done'
         assert digest(path)==manifest['reports'][job['version']]
         with path.open(encoding='utf-8-sig',newline='') as f:
@@ -218,6 +225,7 @@ def verify(recheck_raw=False):
         subset=truth[truth.stratum==stratum];ncase=sum(j['stratum']==stratum for j in manifest['jobs'])
         lines.append(f'|{stratum}缺陷|{ncase}|{ncase*99}|{len(subset)}|{int(subset.label.sum())}|{int((subset.label==0).sum())}|')
     lines.extend(['',f'总计267个案例、26,433个配置；8种方法的9个比较设置各评价15,292个原本通过配置。联合方法两次随机种子的产品风险差异超过0.05的案例数为{int((cases.stable==0).sum())}，详见 cases.csv。',
+        '全部案例的两组最终粒子均达到完整证据强度1，粒子形状及离散取值范围均通过独立核验；详见 sampler-audit.json。',
         f'产品风险稳定不表示每个语句组的后验概率均稳定。组概率最大种子差异超过0.05的案例数为{int((cases.group_seed_difference>.05).sum())}；本轮沿用识别入口的产品风险检查，不把分类成绩视为语句组定位准确性的证明。',
         f'独立源码范围映射可核对{int(cases.independent_source_labels_known.sum())}个配置，与基准标签不一致{int(cases.source_label_disagreements.sum())}个；具体位置见 source_truth_details.csv。',
         '', '本轮没有执行ZipMe多缺陷案例。原始源码、测试、覆盖与配置报告保持只读，派生缓存保存在G盘案例的 .fp_research 中。',''])
@@ -251,7 +259,7 @@ def verify(recheck_raw=False):
         '注意：按版本分折并不保证基础变异完全未见；本轮沿用已有实验协议，不能据此宣称对未见基础变异的泛化性能。',''])
     (OUTPUT/'实验报告.md').write_text('\n'.join(lines),encoding='utf-8')
     files=['metrics_verified.csv','ranking_metrics.csv','gpl_2fault.tex','gpl_3fault.tex','gpl_multiple.tex','实验报告.md',
-        '六系统单缺陷及多缺陷对比_20261130.csv','unified-sources.json','environment.json','model-provenance.json']
+        '六系统单缺陷及多缺陷对比_20261130.csv','unified-sources.json','environment.json','model-provenance.json','sampler-audit.json']
     atomic_json(OUTPUT/'verification.json',dict(status='passed',cases=267,configurations=15292,methods=ORDER,
         checks=['no omitted or repeated configuration','same denominators and labels','training and evaluation versions disjoint',
             'inner validation within training versions','independent confusion matrices agree','original configuration reports unchanged',

@@ -40,6 +40,8 @@ def main():
         print('DONE',name,flush=True)
     for log in logs:log.close()
     wait_for('joint-completion.json');wait_for('slice-completion.json')
+    if not (OUTPUT/'sampler-audit.json').exists():
+        subprocess.run(command('fp_research.evaluation.gpl_sampler_audit'),cwd=ROOT,env=env,check=True)
     subprocess.run(command('fp_research.experiments.gpl_compare','finish'),cwd=ROOT,env=env,check=True)
     subprocess.run(command('fp_research.evaluation.gpl_verify'),cwd=ROOT,env=env,check=True)
     print('ALL EXPERIMENTS VERIFIED',flush=True)
