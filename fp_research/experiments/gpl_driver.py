@@ -31,14 +31,14 @@ def main():
         log=(OUTPUT/f'{name}-run.log').open('w',encoding='utf-8');logs.append(log)
         tasks.append((name,subprocess.Popen(command('fp_research.experiments.gpl_compare','baseline','--method',name),
             cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT)))
+    if not (OUTPUT/'classic-completion.json').exists():
+        log=(OUTPUT/'classics-run.log').open('w',encoding='utf-8');logs.append(log)
+        tasks.append(('Classics',subprocess.Popen(command('fp_research.experiments.gpl_compare','classic','--workers','2'),
+            cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT)))
     for name,process in tasks:
         if process.wait()!=0:raise RuntimeError('比较方法失败，请检查日志: '+name)
         print('DONE',name,flush=True)
     for log in logs:log.close()
-    if not (OUTPUT/'classic-completion.json').exists():
-        with (OUTPUT/'classics-run.log').open('w',encoding='utf-8') as log:
-            subprocess.run(command('fp_research.experiments.gpl_compare','classic','--workers','2'),
-                cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT,check=True)
     wait_for('joint-completion.json');wait_for('slice-completion.json')
     subprocess.run(command('fp_research.experiments.gpl_compare','finish'),cwd=ROOT,env=env,check=True)
     subprocess.run(command('fp_research.evaluation.gpl_verify'),cwd=ROOT,env=env,check=True)
