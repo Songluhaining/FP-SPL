@@ -169,7 +169,9 @@ def finish():
             assert baseline_inputs[item['path']]==item['sha256'],'主方法与比较方法未使用同一原始证据'
         with np.load(out/'evidence.npz',allow_pickle=False) as evidence: membership=evidence['membership']
         with np.load(out/'posterior-states.npz',allow_pickle=False) as states:
-            risk=independent_risk(np.concatenate([states['seed42'],states['seed2026']]),membership)
+            seed_a,seed_b=states['seed42'],states['seed2026']
+            risk=independent_risk(np.concatenate([seed_a,seed_b]),membership)
+            group_difference=float(np.max(np.abs((seed_a>0).mean(axis=0)-(seed_b>0).mean(axis=0))))
         chosen=np.asarray(info['passing'],dtype=bool)
         names=np.asarray(info['configurations'])[chosen]
         joint=pd.read_csv(out/'joint.csv').set_index('configuration').loc[names].reset_index()
@@ -188,6 +190,7 @@ def finish():
         case_rows.append(dict(version=j['version'],stratum=j['stratum'],configurations=len(info['configurations']),
             candidates=len(joint),positive_labels=int(expected.label.sum()),stable=int(marker['stable']),
             particles=marker['attempts'][-1]['particles'],seed_difference=marker['attempts'][-1]['difference'],
+            group_seed_difference=group_difference,
             tests=marker['tests'],groups=marker['classes'],seconds=marker['seconds'],
             independent_source_labels_known=len(known),source_label_disagreements=disagree))
     joint=pd.concat(frames,ignore_index=True)

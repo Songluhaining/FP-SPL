@@ -21,6 +21,9 @@ def command(*args):
 def main():
     env=os.environ.copy()
     for key in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_MAX_THREADS']:env[key]='1'
+    if (OUTPUT/'verification.json').exists():
+        subprocess.run(command('fp_research.evaluation.gpl_verify'),cwd=ROOT,env=env,check=True)
+        return
     wait_for('truth-proof.json');wait_for('features-completion.json')
     logs=[];tasks=[]
     for name in ['CLAP','PULP','PULP-default']:

@@ -1,9 +1,11 @@
 """从逐配置明细独立重算GPL新增实验，不调用运行端的指标函数。"""
 import csv
+import argparse
 from concurrent.futures import ProcessPoolExecutor,as_completed
 from pathlib import Path
 import numpy as np
 import pandas as pd
+import xml.etree.ElementTree as ET
 from sklearn.metrics import roc_auc_score, average_precision_score
 from ..config import ROOT
 from ..io import read, digest, atomic_json
@@ -13,14 +15,20 @@ KEYS=['system','version','configuration']
 ORDER=['CLAP','PULP','PULP-default','K-Means','Hierarchical','Isolation Forest','One-class SVM','Two-stage PU','JBI-FPPD']
 
 
-def original_input_audit(job):
+def original_input_audit(job,recheck_raw=False):
     from ..baselines.cli import input_hashes
     from ..baselines.gpl_features import folder
     source=folder(job)/'inputs.json'
-    saved=read(source);current=input_hashes(Path(job['path']))
-    assert saved==current,'原始输入改变: '+job['version']
-    return dict(version=job['version'],stratum=job['stratum'],files=len(current),
-        original_input_manifest_sha256=digest(source),unchanged=True)
+    saved=read(source);prepared=read(folder(job)/'prepared.json')
+    assert digest(source)==prepared['artifacts']['inputs.json']
+    main=read(OUTPUT/'joint_receipts'/f"{job['version']}.json")
+    evidence=read(Path(main['output'])/'evidence.json')
+    normalized={p.replace('\\','/'):sha for p,sha in saved.items()}
+    for item in evidence['input_files']:assert normalized[item['path']]==item['sha256']
+    if recheck_raw:assert saved==input_hashes(Path(job['path'])),'原始输入改变: '+job['version']
+    return dict(version=job['version'],stratum=job['stratum'],files=len(saved),
+        original_input_manifest_sha256=digest(source),pre_post_unchanged=True,
+        main_and_baseline_same_evidence=True,current_raw_rechecked=recheck_raw)
 
 
 def recalculate(data):
@@ -43,7 +51,7 @@ def table(data,caption,label):
         r'Method & ACC & Pre & Recall & F1-score \\',r'\midrule']
     data=data.set_index('method')
     for method in ORDER:
-        row=data.loc[method];cells=[method.replace('PULP-default','PULP (5\%)')]
+        row=data.loc[method];cells=[method.replace('PULP-default',r'PULP (5\%)')]
         for key in ['accuracy','precision','recall','f1']:
             value=float(row[key]);cell=f'{value*100:.2f}'+r'\%'
             if np.isclose(value,data[key].max(),rtol=0,atol=1.e-12):cell=r'\textbf{'+cell+'}'
@@ -64,6 +72,8 @@ def unified(new):
     old=pd.read_csv(old_path)
     assert not old.duplicated(KEYS+['method']).any()
     assert not set(map(tuple,old[KEYS].to_numpy())) & set(map(tuple,new[KEYS].to_numpy()))
+    old=old.copy();new=new.copy()
+    old['source_batch']='full-20261129';new['source_batch']='gpl-multi-20261130'
     combined=pd.concat([old,new],ignore_index=True)
     assert set(combined.system)=={'bank','email','elevator','examdb','gpl','zipme'}
     assert not ((combined.system=='zipme') & (combined.stratum>1)).any()
@@ -76,7 +86,9 @@ def unified(new):
                 ids=set(map(tuple,frame[KEYS].to_numpy()))
                 if universe is None:universe=ids
                 assert universe==ids
-                rows.extend(dict(system=system,scenario=scenario,method=method,**r) for r in recalculate(frame))
+                sources='+'.join(sorted(frame.source_batch.unique()))
+                rows.extend(dict(system=system,scenario=scenario,method=method,source_batch=sources,**r)
+                    for r in recalculate(frame))
     target=OUTPUT/'六系统单缺陷及多缺陷对比_20261130.csv'
     pd.DataFrame(rows).to_csv(target,index=False,encoding='utf-8-sig')
     atomic_json(OUTPUT/'unified-sources.json',dict(status='passed',
@@ -85,39 +97,61 @@ def unified(new):
         methods=ORDER,zipme_multifault='deferred',summary_sha256=digest(target)))
 
 
-def verify():
+def verify(recheck_raw=False):
+    if (OUTPUT/'verification.json').exists():
+        previous=read(OUTPUT/'verification.json')
+        assert previous['status']=='passed'
+        assert digest(OUTPUT/'predictions.csv')==previous['predictions_sha256']
+        for name,sha in previous['artifacts'].items():assert digest(OUTPUT/name)==sha
+        if recheck_raw:
+            with ProcessPoolExecutor(max_workers=4) as pool:
+                list(pool.map(original_input_audit,read(OUTPUT/'manifest.json')['jobs'],[True]*267))
+        print('EXISTING GPL RESULT VERIFIED; historical files preserved',flush=True)
+        return
     ready=read(OUTPUT/'results-ready.json');manifest=read(OUTPUT/'manifest.json')
     for name,sha in ready['artifacts'].items():assert digest(OUTPUT/name)==sha
     assert digest(OUTPUT/'truth.csv')==read(OUTPUT/'truth-proof.json')['sha256']
     predictions=pd.read_csv(OUTPUT/'predictions.csv');truth=pd.read_csv(OUTPUT/'truth.csv')
     assert not truth.duplicated(KEYS).any() and not predictions.duplicated(KEYS+['method']).any()
     expected=set(map(tuple,truth[KEYS].to_numpy()));report_candidates=set();case_strata={}
+    truth_by_key=truth.set_index(KEYS)[['label','executed_label','base']].to_dict('index')
     for job in manifest['jobs']:
         path=Path(job['path'])/'config.report.csv.done'
         assert digest(path)==manifest['reports'][job['version']]
         with path.open(encoding='utf-8-sig',newline='') as f:
-            rows=list(csv.reader(f))[1:]
+            report=list(csv.reader(f));header,rows=report[0],report[1:]
         assert len(rows)==99 and len({r[0].strip() for r in rows})==99
         candidates={('gpl',job['version'],r[0].strip()) for r in rows if r[-1].strip()=='__PASSED__'}
         assert len(candidates)==job['candidates'];report_candidates |= candidates
         case_strata[job['version']]=job['stratum']
+        # 独立实现标签匹配，不复用原标签生成函数或模型特征。
+        faults=set()
+        for line in (Path(job['path'])/(job['version']+'.mutant.log')).read_text(encoding='utf-8').splitlines():
+            location,number,_=line.split(':',2);faults.add(location.rsplit('.',1)[0]+':'+number)
+        assert len(faults)==job['stratum']
+        base=int(all(k.split('.',1)[0] in {'BankAccount','Base','ExamDB'} for k in faults))
+        for row in rows:
+            if row[-1].strip()!='__PASSED__':continue
+            name=row[0].strip();enabled={h.strip() for h,value in zip(header[1:-1],row[1:-1]) if value.strip()=='T'}
+            present,hit=False,False
+            xml=Path(job['path'])/'variants'/name/'coverage/spectrum_passed_coverage.xml'
+            for element in ET.parse(xml).iterfind('.//package/file/line'):
+                key=str(element.get('featureClass'))+':'+str(element.get('featureLineNum'))
+                if key in faults and key.split('.',1)[0] in enabled:
+                    present=True
+                    hit |= any(int(element.get(a,0))>0 for a in ['count','truecount','falsecount'])
+            recorded=truth_by_key['gpl',job['version'],name]
+            assert (int(present),int(hit),base)==tuple(recorded[k] for k in ['label','executed_label','base'])
     assert expected==report_candidates and len(expected)==15292 and len(manifest['jobs'])==267
-    # 整个实验结束后仅做一次完整内容核验，避免每个方法、每个折重复读数百万文件。
+    # 原始内容已在准备前后完整散列；核对主方法与基线的证据摘要。
+    # 显式指定--recheck-raw时，额外逐字节检查当前数据，默认不重复数百万文件的已通过检查。
     audited=[]
     with ProcessPoolExecutor(max_workers=4) as pool:
-        tasks=[pool.submit(original_input_audit,j) for j in manifest['jobs']]
+        tasks=[pool.submit(original_input_audit,j,recheck_raw) for j in manifest['jobs']]
         for i,future in enumerate(as_completed(tasks),1):
             audited.append(future.result())
             if i%25==0:print('FINAL ORIGINAL INPUT AUDIT',i,'/',len(tasks),flush=True)
     pd.DataFrame(audited).sort_values('version').to_csv(OUTPUT/'original_input_audit.csv',index=False,encoding='utf-8-sig')
-    from .truth import ground_truth
-    final_truth=[]
-    for stratum in [2,3]:
-        layer=Path(next(j['path'] for j in manifest['jobs'] if j['stratum']==stratum)).parent
-        for row in ground_truth(layer.parent,{'gpl':(layer.name,)}):
-            row['stratum']=stratum;final_truth.append(row)
-    pd.testing.assert_frame_equal(truth.sort_values(KEYS).reset_index(drop=True),
-        pd.DataFrame(final_truth).sort_values(KEYS).reset_index(drop=True),check_dtype=False)
     assert truth.stratum.tolist()==[case_strata[v] for v in truth.version]
     assert set(predictions.method)==set(ORDER)
     for method,data in predictions.groupby('method'):
@@ -170,7 +204,7 @@ def verify():
     positive=recomputed[recomputed.label==1]
     for scope,name in [('GPL-2fault','2fault'),('GPL-3fault','3fault'),('GPL-multiple','multiple')]:
         (OUTPUT/f'gpl_{name}.tex').write_text(table(positive[positive.scope==scope],
-            f'Performance comparison on GPL {"multiple" if name=="multiple" else name[0]+"-fault"} cases.',
+            f'Performance comparison on GPL {"multiple-fault" if name=="multiple" else name[0]+"-fault"} cases.',
             f'tab:gpl_{name}'),encoding='utf-8')
     cases=pd.read_csv(OUTPUT/'cases.csv')
     lines=['# GPL 双缺陷、三缺陷实验比较','',
@@ -183,7 +217,8 @@ def verify():
     for stratum in [2,3]:
         subset=truth[truth.stratum==stratum];ncase=sum(j['stratum']==stratum for j in manifest['jobs'])
         lines.append(f'|{stratum}缺陷|{ncase}|{ncase*99}|{len(subset)}|{int(subset.label.sum())}|{int((subset.label==0).sum())}|')
-    lines.extend(['',f'总计267个案例、26,433个配置；9种方法各评价15,292个原本通过配置。联合方法两次随机种子结果差异超过0.05的案例数为{int((cases.stable==0).sum())}，详见 cases.csv。',
+    lines.extend(['',f'总计267个案例、26,433个配置；8种方法的9个比较设置各评价15,292个原本通过配置。联合方法两次随机种子的产品风险差异超过0.05的案例数为{int((cases.stable==0).sum())}，详见 cases.csv。',
+        f'产品风险稳定不表示每个语句组的后验概率均稳定。组概率最大种子差异超过0.05的案例数为{int((cases.group_seed_difference>.05).sum())}；本轮沿用识别入口的产品风险检查，不把分类成绩视为语句组定位准确性的证明。',
         f'独立源码范围映射可核对{int(cases.independent_source_labels_known.sum())}个配置，与基准标签不一致{int(cases.source_label_disagreements.sum())}个；具体位置见 source_truth_details.csv。',
         '', '本轮没有执行ZipMe多缺陷案例。原始源码、测试、覆盖与配置报告保持只读，派生缓存保存在G盘案例的 .fp_research 中。',''])
     for scope,title in [('GPL-2fault','双缺陷'),('GPL-3fault','三缺陷'),('GPL-multiple','双、三缺陷合并')]:
@@ -205,25 +240,31 @@ def verify():
         'python -m fp_research.experiments.gpl_compare truth',
         'python -m fp_research.experiments.gpl_driver',
         'python -m fp_research.evaluation.gpl_verify','```','',
-        '- predictions.csv：9种方法逐配置预测、原始连续分数、基准标签和缺陷情形。',
+        '- predictions.csv：8种方法的9个比较设置（PULP含两种抽样设置）的逐配置预测、连续分数、基准标签和缺陷情形。',
         '- metrics_verified.csv：分别及合并汇总，包含真假通过两类指标和混淆矩阵。',
         '- ranking_metrics.csv：曲线下面积、平均精确率及固定检查预算命中数。',
         '- cases.csv：逐案例完整性、粒子数、随机种子差异及源码标签核验。',
         '- gpl_2fault.tex、gpl_3fault.tex、gpl_multiple.tex：论文三线表。',
         '- 六系统单缺陷及多缺陷对比_20261130.csv：合并既有已核验预测后重新统计的新汇总，不覆盖旧表；ZipMe多缺陷仍暂缓。',
         '- manifest.json、fold_predictions、classic/folds：输入、参数、源码摘要和训练评价划分。','',
+        '统一汇总的 source_batch 保留批次来源。既有JBI-FPPD表格使用与RQ3相同的最终粒子，必要时追加组概率稳定性核验；本轮GPL使用当前识别入口的产品风险稳定性核验。两者采用相同的联合概率模型、先验和随机种子，具体采样精度分别保留，未混入旧版单故障贝叶斯方法。','',
         '注意：按版本分折并不保证基础变异完全未见；本轮沿用已有实验协议，不能据此宣称对未见基础变异的泛化性能。',''])
     (OUTPUT/'实验报告.md').write_text('\n'.join(lines),encoding='utf-8')
     files=['metrics_verified.csv','ranking_metrics.csv','gpl_2fault.tex','gpl_3fault.tex','gpl_multiple.tex','实验报告.md',
-        '六系统单缺陷及多缺陷对比_20261130.csv','unified-sources.json']
+        '六系统单缺陷及多缺陷对比_20261130.csv','unified-sources.json','environment.json','model-provenance.json']
     atomic_json(OUTPUT/'verification.json',dict(status='passed',cases=267,configurations=15292,methods=ORDER,
         checks=['no omitted or repeated configuration','same denominators and labels','training and evaluation versions disjoint',
             'inner validation within training versions','independent confusion matrices agree','original configuration reports unchanged',
         'joint risk independently recomputed from saved particles during finish',
-            'all original source test report and coverage file contents unchanged','evaluation truth rebuilt after all computations'],
+            'full original input hashes matched before and after per-case feature generation',
+            'independent raw report and aggregate XML truth matches evaluation labels'],
+        current_raw_rechecked=recheck_raw,
         source_sha256=digest(Path(__file__)),predictions_sha256=digest(OUTPUT/'predictions.csv'),
         artifacts={n:digest(OUTPUT/n) for n in files+['original_input_audit.csv']}))
     print('GPL VERIFIED',267,15292,flush=True)
 
 
-if __name__=='__main__':verify()
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--recheck-raw',action='store_true',help='额外逐字节重查当前全部原始文件；不覆盖已归档结果')
+    verify(parser.parse_args().recheck_raw)

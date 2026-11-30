@@ -15,7 +15,7 @@ $env:MKL_NUM_THREADS = '1'
 
 ## 数据与工具
 
-数据路径统一修改 `configs/datasets.json`。银行账户、图处理、压缩仍在 `D:/dataset/whn`；邮件、电梯、考试数据库在 `F:/datasets`。系统代码依次为 `bank`、`gpl`、`zipme`、`email`、`elevator`、`examdb`。银行账户、邮件、电梯、考试数据库包含1、2、3缺陷；图处理和压缩的多缺陷仍暂缓，`--stratum all`不会启动它们。
+数据路径统一修改 `configs/datasets.json`。银行账户、图处理单缺陷和压缩仍在 `D:/dataset/whn`；邮件、电梯、考试数据库在 `F:/datasets`。图处理双、三缺陷读取 `G:/datasets/work7`，由配置中的 `layers.gpl` 分别指定。系统代码依次为 `bank`、`gpl`、`zipme`、`email`、`elevator`、`examdb`。除压缩多缺陷继续暂缓外，其余五个系统均包含1、2、3缺陷；`--stratum all`会包括新增GPL案例。
 
 外部工具路径统一修改 `configs/tools.json`。CLAP、PULP使用仓库上级目录中的各自原始源码；静态切片需要Java8及PULP附带程序。当前识别只读取已有覆盖，不需要Java或深度学习库。VARCOP官方源码快照保留在 `fp_research/vendor/varcop`，切片程序固定提交的摘要见其 `SOURCE.json`。
 
@@ -24,7 +24,7 @@ $env:MKL_NUM_THREADS = '1'
 ## 识别
 
 ```powershell
-# 只列出当前1054个可用案例，不执行推断。
+# 只列出当前1321个可用案例，不执行推断。
 & $researchPython -m fp_research detect --system all --stratum all --list
 
 # 单个真实案例。
