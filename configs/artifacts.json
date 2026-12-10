@@ -1,0 +1,7 @@
+{
+  "classification": {"directory": "experimental_results/system_case_results/20261201", "files": ["index.csv"], "scope": "Six systems; 338 single-fault and 1232 multiple-fault cases; 11465/22915 originally passing products."},
+  "ablation": {"directory": "experimental_results/ablations/six-systems-complete-20261208", "files": ["single_predictions.csv", "multiple_predictions.csv", "ablation_six_systems.csv", "ablation_six_systems.tex"], "scope": "All six systems; same products as the main comparison; five methods."},
+  "ranking_single": {"directory": "experimental_results/rq3_group_localization/rq3-split-20261127", "files": ["single_cases.csv"], "scope": "Six systems, single faults; statement groups; worst rank for ties."},
+  "ranking_multiple": {"directory": "experimental_results/rq3_group_localization/rq3-multiple-fault-hit-20261202", "files": ["case_metrics.csv"], "scope": "Six systems, two and three faults pooled; PBL counts faulty groups; Hit counts faulty statements in top-ranked groups."},
+  "parameters": {"directory": "experimental_results/parameter_analysis/full-with-small-particles-20261202", "files": ["parameter_curves.csv", "summary.csv", "skipped_cases.csv"], "scope": "Historical sensitivity experiment: single 338 cases/11465 products; multiple 845/6305. Multiple faults exclude GPL and ZipMe two-fault cases. This is not the complete-six-system ablation scope."}
+}
