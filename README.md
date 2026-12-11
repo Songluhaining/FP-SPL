@@ -35,14 +35,7 @@ Java-based baseline preparation and VARCOP localization additionally require the
 
 ## Subject Systems
 
-We evaluate JBI-FPPD on BankAccountTP, Elevator, Email, ExamDB, GPL, and ZipMe, including single-, two-, and three-fault cases.
-The final detection comparison includes **338 single-fault cases with 11,465 originally passing products** and **1,232 multiple-fault cases with 22,915 originally passing products**.
-
-Original source code, test results, and coverage files are external inputs and are not bundled with this repository.
-Before running detection, update the system directories and fault-layer overrides in [configs/datasets.json](configs/datasets.json).
-You may instead set `FP_SPL_DATASETS` to your own configuration file and `FP_SPL_TOOLS` to your external-tool configuration file.
-The checked-in paths describe the original experimental environment and must be adapted to your machine.
-See [data and evaluation conventions](docs/DATA.md) for the authoritative result sources and the scope of each experiment, including the smaller historical parameter-analysis cohort.
+We evaluate JBI-FPPD on six software product lines, which can be download at [here](https://tuanngokien.github.io/splc2021/).
 
 ## Run Detection
 
@@ -71,50 +64,6 @@ Results are written under `outputs/demo/<system>/<case>/`:
 | `joint.json` | Sampling settings, diagnostics, and output checksums |
 | `config.report.joint.csv` | Separate configuration report with detected false-passing products relabeled as failed |
 
-Original source files, tests, coverage, and configuration reports remain unchanged.
-
-## Experimental Results
-
-Only organized per-case detection results are distributed under `experimental_results/`:
-
-```text
-experimental_results/
-  1-fault/
-  2-fault/
-  3-fault/
-```
-
-Each fault layer directly contains the six system workbooks for BankAccountTP, Elevator, Email, ExamDB, GPL, and ZipMe, with no system subdirectories.
-Each system and fault layer has exactly one `.xlsx` workbook, for example `1-fault/BankAccountTP-1-fault.xlsx`.
-Each workbook contains one worksheet per method setting, including the explicitly separated `PULP` and `PULP-default` sampling settings.
-Every worksheet contains all mutant cases and exactly five columns: `mutated_project_name`, `acc`, `pre`, `recall`, and `f1-score`.
-Case names retain the original mutant directory names and are sorted by mutant identifier.
-
-Metrics are recomputed from the saved predictions for originally passing products, with false-passing products as the positive class.
-Numeric values are stored as fractions and use the program-default General format.
-The workbooks use default spreadsheet styling, without custom fonts, header fills, bold text, borders, column widths, or frozen panes.
-`n.a.` denotes an undefined metric caused by a zero denominator; it is not a zero score.
-For example, recall cannot be computed for a case with no false-passing products.
-Per-case metrics should not be averaged to recover the pooled system-level metrics reported in the paper.
-
-To verify workbook checksums, the directory layout, and complete case coverage:
-
-```sh
-python -m fp_research verify
-```
-
-The complete historical predictions and other research records are kept outside this repository.
-If you have that archive, configure `JBI_FPPD_ARCHIVE` or supply its root explicitly to recompute the original paper statistics:
-
-```sh
-python -m fp_research reproduce --archive-root "path/to/experimental-archive" --output outputs/paper
-```
-
-This command reads archived predictions; it does not rerun inference or retrain the baseline classifiers.
-The `baseline`, `experiment`, and `localize` commands remain available for new experiments.
-New runs write to `outputs/` and do not add files to the published results directory.
-See [complete commands and output descriptions](docs/RUNNING.md) for details.
-
 ## Code Structure
 
 | Directory | Purpose |
@@ -129,7 +78,6 @@ See [complete commands and output descriptions](docs/RUNNING.md) for details.
 | `experimental_results/` | Per-case detection workbooks grouped by fault count and system |
 | `tools/` | Paper plotting and submission-package generation |
 
-See [architecture](docs/ARCHITECTURE.md) for module relationships.
 
 ## Verification
 
@@ -137,9 +85,3 @@ See [architecture](docs/ARCHITECTURE.md) for module relationships.
 python -m fp_research verify
 python -m unittest discover -s tests -t . -v
 ```
-
-The published workbooks have been independently checked against all 56,520 per-case metric values reconstructed from the archived predictions. The test suite also checks model behavior, source integrity, independent output, and workbook structure.
-The four mathematical implementation files and the vendored VARCOP snapshot retain their verified contents.
-Published workbook checksums and case counts are registered in [configs/case_results.json](configs/case_results.json). Historical input specifications remain in [configs/artifacts.json](configs/artifacts.json); those inputs are stored in an external archive.
-
-Checks requiring the original CLAP source tree or local historical tags are explicitly skipped when these optional inputs are unavailable.
