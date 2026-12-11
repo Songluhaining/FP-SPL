@@ -4,7 +4,7 @@ import hashlib
 from pathlib import Path
 import subprocess
 
-from ..config import ROOT
+from ..config import ROOT, archived
 from ..io import read, digest
 
 
@@ -18,9 +18,14 @@ def verify_archive(manifest):
     checked = historical_sources = 0
     failures = []
     for relative, expected in data["files"].items():
-        path = (ROOT / relative).resolve()
-        if not path.is_relative_to(ROOT.resolve()):
-            raise ValueError("归档路径超出仓库")
+        normalized = relative.replace("\\", "/")
+        path = (
+            archived(normalized).resolve()
+            if normalized.startswith("experimental_results/")
+            else (ROOT / normalized).resolve()
+        )
+        if ".." in Path(normalized).parts or Path(normalized).is_absolute():
+            raise ValueError("归档路径无效")
         if path.is_file() and digest(path) == expected:
             checked += 1
             continue
@@ -53,8 +58,9 @@ def main(argv=None):
     parser.add_argument(
         "--manifest",
         type=Path,
-        default=ROOT
-        / "experimental_results/statement_localization_report_relabel/archive_manifest.json",
+        default=archived(
+            "experimental_results/statement_localization_report_relabel/archive_manifest.json"
+        ),
     )
     args = parser.parse_args(argv)
     print(verify_archive(args.manifest))

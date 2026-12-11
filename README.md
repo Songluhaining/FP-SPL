@@ -73,28 +73,46 @@ Results are written under `outputs/demo/<system>/<case>/`:
 
 Original source files, tests, coverage, and configuration reports remain unchanged.
 
-## Reproduce Experimental Results
+## Experimental Results
 
-To verify the archived inputs and recompute paper statistics from the saved per-product predictions:
+Only organized per-case detection results are distributed under `experimental_results/`:
 
-```sh
-python -m fp_research reproduce --output outputs/paper
+```text
+experimental_results/
+  1-fault/
+  2-fault/
+  3-fault/
 ```
 
-This command exports classification metrics, the ablation table, group-level localization metrics, and plotting inputs.
-It does **not** rerun inference or retrain the baseline classifiers; it also works without the external dataset drives.
-Use a new output directory for each statistical reproduction.
+Each fault layer contains six system directories: `BankAccountTP`, `Elevator`, `Email`, `ExamDB`, `GPL`, and `ZipMe`.
+Each system and fault layer has exactly one `.xlsx` workbook, for example `1-fault/BankAccountTP/BankAccountTP-1-fault.xlsx`.
+Each workbook contains one worksheet per method setting, including the explicitly separated `PULP` and `PULP-default` sampling settings.
+Every worksheet contains all mutant cases and exactly five columns: `mutated_project_name`, `acc`, `pre`, `recall`, and `f1-score`.
+Case names retain the original mutant directory names and are sorted by mutant identifier.
 
-To run the complete method and its four ablation variants on an original case:
+Metrics are recomputed from the saved predictions for originally passing products, with false-passing products as the positive class.
+Numeric values are stored as fractions and displayed as percentages.
+`n.a.` denotes an undefined metric caused by a zero denominator; it is not a zero score.
+For example, recall cannot be computed for a case with no false-passing products.
+Per-case metrics should not be averaged to recover the pooled system-level metrics reported in the paper.
+
+To verify workbook checksums, the directory layout, and complete case coverage:
 
 ```sh
-python -m fp_research experiment --task ablation --system gpl --stratum 2 --version _MultipleBugs_.NOB_2.ID_25 --protocol paper --evaluate --output outputs/ablation-demo
+python -m fp_research verify
 ```
 
-Other experiment tasks are `groups` for group-level localization, `sbfl` for spectrum-based replacements, and `parameters` for parameter analysis.
-The `baseline` command runs CLAP, PULP, and the five classic learning-based comparison methods after configuring their external prerequisites.
-The `localize` command runs VARCOP using a separate corrected configuration report.
-See [complete commands and output descriptions](docs/RUNNING.md) for these experiments and the plotting scripts.
+The complete historical predictions and other research records are kept outside this repository.
+If you have that archive, configure `JBI_FPPD_ARCHIVE` or supply its root explicitly to recompute the original paper statistics:
+
+```sh
+python -m fp_research reproduce --archive-root "path/to/experimental-archive" --output outputs/paper
+```
+
+This command reads archived predictions; it does not rerun inference or retrain the baseline classifiers.
+The `baseline`, `experiment`, and `localize` commands remain available for new experiments.
+New runs write to `outputs/` and do not add files to the published results directory.
+See [complete commands and output descriptions](docs/RUNNING.md) for details.
 
 ## Code Structure
 
@@ -107,7 +125,7 @@ See [complete commands and output descriptions](docs/RUNNING.md) for these exper
 | `fp_research/evaluation/` | Evaluation labels, metrics, and archived-result verification |
 | `fp_research/localization/` | Integration with the fixed VARCOP source snapshot |
 | `configs/` | Dataset paths, external tools, and recorded experimental settings |
-| `experimental_results/` | Archived predictions, case metrics, and verification records |
+| `experimental_results/` | Per-case detection workbooks grouped by fault count and system |
 | `tools/` | Paper plotting and submission-package generation |
 
 See [architecture](docs/ARCHITECTURE.md) for module relationships.
@@ -119,8 +137,8 @@ python -m fp_research verify
 python -m unittest discover -s tests -t . -v
 ```
 
-The submission refactor passed 67 automated checks and exact score comparisons against archived predictions for representative BankAccountTP and GPL cases.
+The published workbooks have been independently checked against all 56,520 per-case metric values reconstructed from the archived predictions. The test suite also checks model behavior, source integrity, independent output, and workbook structure.
 The four mathematical implementation files and the vendored VARCOP snapshot retain their verified contents.
-Historical experimental records are retained for traceability; active paper inputs are registered in [configs/artifacts.json](configs/artifacts.json).
+Published workbook checksums and case counts are registered in [configs/case_results.json](configs/case_results.json). Historical input specifications remain in [configs/artifacts.json](configs/artifacts.json); those inputs are stored in an external archive.
 
 Checks requiring the original CLAP source tree or local historical tags are explicitly skipped when these optional inputs are unavailable.

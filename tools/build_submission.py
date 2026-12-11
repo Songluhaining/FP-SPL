@@ -8,7 +8,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from fp_research.evaluation.publication import checked_sources
+from fp_research.evaluation.case_results import verify
+from fp_research.io import read
 from fp_research.io import digest
 
 
@@ -19,7 +20,11 @@ def main():
     output = args.output.resolve()
     if output.exists():
         parser.error("输出文件已存在，请使用新名称")
-    _, registered = checked_sources()
+    verify()
+    registered = {
+        "experimental_results/" + r["path"]: r["sha256"]
+        for r in read(ROOT / "configs/case_results.json")["workbooks"]
+    }
     files = {ROOT / p for p in registered}
     for name in ("fp_research", "configs", "docs", "tests", "tools"):
         files.update(
@@ -66,7 +71,7 @@ def main():
                     version="1.0.0",
                     files=entries,
                     raw_datasets_included=False,
-                    archival_inputs_sha256=registered,
+                    published_results_sha256=registered,
                 ),
                 ensure_ascii=False,
                 indent=2,

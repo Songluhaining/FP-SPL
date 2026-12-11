@@ -1,0 +1,193 @@
+{
+  "format": "one workbook per system and fault stratum; one worksheet per method; case name and four metric columns",
+  "positive_class": "false-passing",
+  "numeric_storage": "fraction",
+  "numeric_display": "0.00%",
+  "undefined": "n.a.",
+  "cases": 1570,
+  "cases_per_stratum": {
+    "1": 338,
+    "2": 749,
+    "3": 483
+  },
+  "methods": [
+    "JBI-FPPD",
+    "CLAP",
+    "PULP",
+    "PULP-default",
+    "K-Means",
+    "Hierarchical",
+    "Isolation Forest",
+    "One-class SVM",
+    "Two-stage PU"
+  ],
+  "source_archive_relative": "system_case_results/20261201",
+  "source_receipt_sha256": "fc1367e796f60d27536f53f60307a29eedd0d93f9df7724ca8580a2cd0c0f601",
+  "source_inputs": {
+    "index.csv": "b2d15ef0f1a35760cd8c7de7001f6f19fba909e576bb8b8527cf4d3a09e2ff7f",
+    "bank/1fault/predictions.csv": "932ca90b057a8fef2e7f414aa8e88bc014dda67d1e99e4014a7a9e5a031db6dc",
+    "bank/1fault/mutants.csv": "84157eac7670b1b054049d963b5826b7771bd61a6ee8c0a83aab78b926d86508",
+    "bank/2fault/predictions.csv": "99b5523737784ba8ffabd549cc7fee3453b668edb182c1a32366600fadb72cc6",
+    "bank/2fault/mutants.csv": "d9c0264524d27b302ae477f1e705029fd4cc3fd3eb3c1fcf59fda675cd4d75b7",
+    "bank/3fault/predictions.csv": "cec717ff2c83a8a9c1c6ba5c4b73d125d914f9584b8773941f5f2220f28919ef",
+    "bank/3fault/mutants.csv": "6e9208a8c56d9281733cbc3b27bbcc42f2bbfd25ce80b0050fb91fd4420f1639",
+    "elevator/1fault/predictions.csv": "e1cd1de32301ac6cef530387095e616d389522a8b6a0f099491e650502ef0046",
+    "elevator/1fault/mutants.csv": "b7606ea8cda3d8f7033ea78275b215ccd9d9185ca3e066e896baea883600fe9d",
+    "elevator/2fault/predictions.csv": "2c5f79a3b7f2a8734b0b32685620c626b37e0410dd37c2c99d47be318f43e9b5",
+    "elevator/2fault/mutants.csv": "a8cdecb10f96cc808ebac3089eaae463b7b969006922b286700f06149425ac0c",
+    "elevator/3fault/predictions.csv": "07c09ae7ac996bdc1e753fd19e4b858a7ec2cdcd98737cdb09e2bcde10b547e8",
+    "elevator/3fault/mutants.csv": "5543e0b1e510f21d23a199d273d6176a0cfd20ab5dc3820c66aff4ee3bcd2796",
+    "email/1fault/predictions.csv": "5863a1278b3a53d0c812802428f22059b76b3f2fd7885f89521cfb9e419e7040",
+    "email/1fault/mutants.csv": "c1597d51310ce49dd0d18d4a70bbce3df598a3ba6ad8b62394c524e7749efd0a",
+    "email/2fault/predictions.csv": "ea480189344e65938d985c774c3117e2fa1f6bda7e8a1b54abeed21cdcd88435",
+    "email/2fault/mutants.csv": "e3e553f859e628d5a19c7a53d4c0255fdcf26f8b49f89d19395bb56519821418",
+    "email/3fault/predictions.csv": "a7322e7cca126f26880e825a48de9e5a7b742fa95eb48eaa261cdd1746dadde7",
+    "email/3fault/mutants.csv": "6420e584abc191555318c673dd5c98873988c7e9a72c44a12212ed05125b1c28",
+    "examdb/1fault/predictions.csv": "6d39295dbf94c952f92664630c8b73d797fc269786f1a735ebc555e40529d0d3",
+    "examdb/1fault/mutants.csv": "55bbe9429296c3893fadc21288b2068bef04dbf689322fb8934dfda6a465155a",
+    "examdb/2fault/predictions.csv": "9c37cb0edb98da50c25aac765f57314a8cce4216b6ec80c3502f9eed53f80293",
+    "examdb/2fault/mutants.csv": "9a9e0ddc3cbe62c0feaf68090cb28d1e3209e43860cf7e52d0b1487e02703a29",
+    "examdb/3fault/predictions.csv": "7db8bcdc0266e7d61038321e1cc7fbfc83f1a5bf37ad82fe0f9b76f7630f7230",
+    "examdb/3fault/mutants.csv": "1232c61eb67f8a89e8b716c853c42c2417d232db13cb613588649315968af43c",
+    "gpl/1fault/predictions.csv": "baba5a6bc5413873832242cbee03e8e1bbf82a3bc3d84baa14e887d314190561",
+    "gpl/1fault/mutants.csv": "d96d2e30e7755bd2662629a4afc44a5b49631368b8009a71e4a20d80fb56e660",
+    "gpl/2fault/predictions.csv": "c09f76d82495ad71f5beccba5c4c060e4e678d68ca0c69c4df151335fc9f09b6",
+    "gpl/2fault/mutants.csv": "77c728af4ed022d368b5b6fe555f23d37a8540e67af4f7ba27f020cf4ef4911f",
+    "gpl/3fault/predictions.csv": "ed4c45227e05f393e1d6f94318274ed9ebff21371a57446550b3bba91507c635",
+    "gpl/3fault/mutants.csv": "a36add602501fd1d10f24baaef2d75b74183e201255224b42312664e1bd6052d",
+    "zipme/1fault/predictions.csv": "d6babba587898c789fb407f6d33789760faaaca9ba1a970410d72afb13e21bc5",
+    "zipme/1fault/mutants.csv": "51d718d4dbcedff73fa209236ef3387de1f5190c646b4a8d2bd9af10e333c91d",
+    "zipme/2fault/predictions.csv": "59b8f295f6ac83bbe65ae4e170bbb8b60592e979a692a53328542d406e436c6e",
+    "zipme/2fault/mutants.csv": "df0df22d6e3c93bc04e1857315970d2c421c404496732e328594bac225b3fa16",
+    "zipme/3fault/predictions.csv": "fa45a6fc3e27af11fdb1e6a53807dcebdad982862a9c6d286e3927285ce2037e",
+    "zipme/3fault/mutants.csv": "b54883807fa8bd036b7d789938a2374135b0db46f1cf1775c94728feb360780e"
+  },
+  "workbooks": [
+    {
+      "path": "1-fault/BankAccountTP/BankAccountTP-1-fault.xlsx",
+      "system": "bank",
+      "stratum": 1,
+      "cases": 73,
+      "sha256": "4e417ca1c832225dd85f88dca4799254e8d73dd8826a0556cd4e12d12409ec33"
+    },
+    {
+      "path": "2-fault/BankAccountTP/BankAccountTP-2-fault.xlsx",
+      "system": "bank",
+      "stratum": 2,
+      "cases": 238,
+      "sha256": "243f8e816fb5a286b272698184c18dc548386b69f20523fc645c207952a0ba54"
+    },
+    {
+      "path": "3-fault/BankAccountTP/BankAccountTP-3-fault.xlsx",
+      "system": "bank",
+      "stratum": 3,
+      "cases": 72,
+      "sha256": "aec71d91ea6efd6d95018fe0e60d45564b05508a01b69d8f7181a3e3ac7bce79"
+    },
+    {
+      "path": "1-fault/Elevator/Elevator-1-fault.xlsx",
+      "system": "elevator",
+      "stratum": 1,
+      "cases": 20,
+      "sha256": "9a625435a6a993f21dc1fbc8925ea8aae35f8fa91be68ac71e8666694e227599"
+    },
+    {
+      "path": "2-fault/Elevator/Elevator-2-fault.xlsx",
+      "system": "elevator",
+      "stratum": 2,
+      "cases": 41,
+      "sha256": "a40bab920447cefe50303c832604d9fc54f4c997466fcdda765f6a40fcf82429"
+    },
+    {
+      "path": "3-fault/Elevator/Elevator-3-fault.xlsx",
+      "system": "elevator",
+      "stratum": 3,
+      "cases": 61,
+      "sha256": "e6dba98e028f98f41581a6565a25411258493119be91655f6c0b29e5da7d17f8"
+    },
+    {
+      "path": "1-fault/Email/Email-1-fault.xlsx",
+      "system": "email",
+      "stratum": 1,
+      "cases": 36,
+      "sha256": "98a066367448e6811325bd2894b1da39cd3e233fa9d4104325819a7034fa7a03"
+    },
+    {
+      "path": "2-fault/Email/Email-2-fault.xlsx",
+      "system": "email",
+      "stratum": 2,
+      "cases": 34,
+      "sha256": "a81ca262a7be0812d713ab2f1c5ca644cce1591bbd5cff0210b05d9470a313ca"
+    },
+    {
+      "path": "3-fault/Email/Email-3-fault.xlsx",
+      "system": "email",
+      "stratum": 3,
+      "cases": 56,
+      "sha256": "86a43083ca96911eb395bdefab86093fc5fa3ef99767bad1f3c8903564c97929"
+    },
+    {
+      "path": "1-fault/ExamDB/ExamDB-1-fault.xlsx",
+      "system": "examdb",
+      "stratum": 1,
+      "cases": 49,
+      "sha256": "a2383622f72fd341147cc409a4ca5b3cb9579445dd6d9be573ca673d14dda403"
+    },
+    {
+      "path": "2-fault/ExamDB/ExamDB-2-fault.xlsx",
+      "system": "examdb",
+      "stratum": 2,
+      "cases": 126,
+      "sha256": "05fb3a1914c75b529916ff7c800e8c29f7a54e31ecd76f9021c8de61e11124ca"
+    },
+    {
+      "path": "3-fault/ExamDB/ExamDB-3-fault.xlsx",
+      "system": "examdb",
+      "stratum": 3,
+      "cases": 88,
+      "sha256": "88797f0a8e174863de31db493cc4c44cc4785ec22929689b9c892832a1813009"
+    },
+    {
+      "path": "1-fault/GPL/GPL-1-fault.xlsx",
+      "system": "gpl",
+      "stratum": 1,
+      "cases": 105,
+      "sha256": "221395ce05f7e5439808f8057062bf0a4d99eaec1c7bf0bcd8cb46f54244900e"
+    },
+    {
+      "path": "2-fault/GPL/GPL-2-fault.xlsx",
+      "system": "gpl",
+      "stratum": 2,
+      "cases": 190,
+      "sha256": "fad14ad3c6f860bb24eb84d8544b1d4ba92b0dfb258647edc6efb2c95a4a758f"
+    },
+    {
+      "path": "3-fault/GPL/GPL-3-fault.xlsx",
+      "system": "gpl",
+      "stratum": 3,
+      "cases": 77,
+      "sha256": "77ad3cd5d3ec964db32bc89a79543cbba450ceab537418d75426e11485cff3f2"
+    },
+    {
+      "path": "1-fault/ZipMe/ZipMe-1-fault.xlsx",
+      "system": "zipme",
+      "stratum": 1,
+      "cases": 55,
+      "sha256": "b77cc88fd6479627cba56c26298c9b6523cbae7c09635888984e5632c5ea776c"
+    },
+    {
+      "path": "2-fault/ZipMe/ZipMe-2-fault.xlsx",
+      "system": "zipme",
+      "stratum": 2,
+      "cases": 120,
+      "sha256": "e7ab07590454da2630b268292e65a45191951c8aa2426a63ba7387019a490226"
+    },
+    {
+      "path": "3-fault/ZipMe/ZipMe-3-fault.xlsx",
+      "system": "zipme",
+      "stratum": 3,
+      "cases": 129,
+      "sha256": "07548bd0d31c39d9bd295de8b98eaeaa8337d240d3ccf71f02042474ab27893c"
+    }
+  ]
+}

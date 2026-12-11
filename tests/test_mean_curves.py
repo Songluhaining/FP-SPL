@@ -20,6 +20,10 @@ class MeanCurveTests(unittest.TestCase):
         cls.roc, cls.pr = script("plot_roc_nature.py"), script("plot_pr_with_fill.py")
         cls.temporary = None
         if not cls.roc.INPUT_CSV.exists():
+            from fp_research.config import archive_root
+
+            if not (archive_root() / "system_case_results/20261201/index.csv").is_file():
+                raise unittest.SkipTest("曲线集成核验需要仓库外的原始预测归档")
             from fp_research.evaluation.publication import main
 
             cls.temporary = tempfile.TemporaryDirectory()

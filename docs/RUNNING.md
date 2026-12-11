@@ -60,7 +60,7 @@ python -m fp_research localize --system gpl --stratum 2 --version _MultipleBugs_
 
 ```powershell
 python -m fp_research verify
-python -m fp_research reproduce --output outputs/paper
+python -m fp_research reproduce --archive-root "../实验结果" --output outputs/paper
 python tools/plot_pr_with_fill.py
 python tools/plot_roc_nature.py
 python tools/plot_pr_multiple_with_fill.py
@@ -71,7 +71,7 @@ python tools/figPBL.py
 
 绘图参数仍直接写在各脚本开头，保留现有配色、尺寸与样式；数据改为读取已复算CSV，不再手抄实验数值。图写入`outputs/figures`。精确率—召回率和受试者工作特征曲线分别绘制，不合并成一个图。共同分数缺失不填0；考试数据库单缺陷在共同分数子集中没有正例，相关限制保留在绘图诊断中。
 
-`reproduce`是复算已有预测的统计，不是重新运行系统测试或重新训练所有模型。它要求新输出目录，保存数据摘要与统计范围。原始运行和结果复算的命令不能互相冒充。
+`verify`默认核对已发布逐案例工作簿，不需要外部归档。`reproduce`需要仓库外的完整研究归档，是复算已有预测的统计，不是重新运行系统测试或重新训练所有模型。它要求新输出目录，保存数据摘要与统计范围。原始运行和结果复算的命令不能互相冒充。
 
 ## 提交材料打包
 
@@ -79,6 +79,8 @@ python tools/figPBL.py
 python tools/build_submission.py --output result/FP-SPL-1.0.0.zip
 ```
 
-包内包含活动源码、固定官方快照、登记的论文输入和核验凭据，不包含原始数据集与本机缓存。默认核验和复算可在解压目录独立执行；完整历史源码和全部中间记录保留在Git仓库。`verify --deep`面向完整研究目录，不用于裁剪包。
+包内包含活动源码、固定官方快照和整理后的逐案例工作簿，不包含原始数据集、本机缓存或未整理归档。默认工作簿核验可在解压目录独立执行；完整历史统计复算需要外部归档。`verify --deep`面向完整研究目录，不用于裁剪包。
 
 论文案例重新推断时，在`detect`或`experiment`命令中加入`--protocol paper`，按`configs/paper_cases.json`保存的实际粒子数、更新轮数和原始证据摘要运行；默认`adaptive`用于新案例。历史论文部分案例曾依据定位稳定性增加粒子数，因此不能假设全部案例固定为256粒子。该清单不含真实缺陷位置或分类标签。参数实验仍按各参数的指定网格运行。
+
+新基线与定位实验默认写入`outputs`。公开`experimental_results`目录只保留三种缺陷层和六系统的检测工作簿，不用它保存新运行、日志或中间数据。

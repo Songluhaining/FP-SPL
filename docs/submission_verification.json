@@ -4,8 +4,10 @@
   "snapshot_tag": "archive/pre-submission-20261209",
   "tests": {
     "command": "python -m unittest discover -s tests -t . -v",
-    "passed": 67,
-    "failed": 0
+    "passed": 69,
+    "failed": 0,
+    "discovered": 70,
+    "skipped": 1
   },
   "frozen_models": {
     "fp_research/detection/model.py": "cf998dc322d45d6765a91c108f8c3415a767663ed3a4b826b573416c701ce65f",
@@ -50,7 +52,8 @@
       "experimental_results\\parameter_analysis\\full-with-small-particles-20261202\\parameter_curves.csv": "6d41b96548ea2718cd8ce32642e40619379c57145efaa0ee66af9a5dcb0b1b12",
       "experimental_results\\parameter_analysis\\full-with-small-particles-20261202\\skipped_cases.csv": "96d7cc56570e02eba633cdc365ce5766858a28d70567e8d3f40bf40961dcfae7",
       "experimental_results\\parameter_analysis\\full-with-small-particles-20261202\\summary.csv": "9ccbefa8c6c0f4cb2d5ba96962b47dc4c6086701ccf9f25738ab158bf4c54b3d"
-    }
+    },
+    "storage": "external research archive; no historical inputs copied into published experimental_results"
   },
   "real_case": {
     "system": "gpl",
@@ -92,14 +95,14 @@
     "fp_research/baselines/classic.py": "bbc03b1a7d57bbebfe2f1ee251736ce0e746e7c29fd62c1bd9ff4c64df28da1e",
     "fp_research/baselines/classic_runner.py": "bf052b560a2c2ae5ea2b4480e683792e72f5dc9d9b79adbe33ccb0d2ae1d5cfb",
     "fp_research/baselines/classifier.py": "ade102750e6f27c3caa555cec9a9793e40ffb13aed294b5ce28977fb8ac53b83",
-    "fp_research/baselines/cli.py": "3f11c8e30d920177a0fe0aa82112146ed2bf786e6a643faf2a9d6f0f6c51e0aa",
+    "fp_research/baselines/cli.py": "52248eb8f856f131bae7e919b3de05d7eaf798df7d3b0d6fe0c6a0ae6b5af36f",
     "fp_research/baselines/compiler.py": "c13bd32afa103e8ad3ec7c7f4b3a9a9ed6b60c75f324c6ecedbf7bb6476d844c",
     "fp_research/baselines/features.py": "f891b138010781ef74915b40ff1c4eccef96135e4eaa6c26fcf514e71f504259",
     "fp_research/baselines/signatures.py": "02afbb2ffac65fd4cea85d9ec6b26532c65d36313d018f145fb8776e859ef59e",
     "fp_research/baselines/slicing.py": "60271fe809adbe43067e81f928adc1a373df28af03b9df869dd7c2115fdb83bd",
     "fp_research/baselines/spectrum_projection.py": "8fc9e1dfe44fd120dc9164a4e4d09e8aac2db3e9d9de556cfafd19d64c10cc00",
     "fp_research/baselines/spectrum_sets.py": "be8cc9861aa6a18e927910103f587c7ae1143d32d2e4f4629adb876556696017",
-    "fp_research/config.py": "0b7c7c00b07fffa3235a2d6b587b7cbbb25c3440578405062f222f535fe57bb8",
+    "fp_research/config.py": "973b0022975ec156ef49571b61f4fec0af3f04768791d036ebbb068c8560a026",
     "fp_research/data/__init__.py": "8a152878ba78e966bc96bd536ddc3fd4a972b6a0266148d02c2660f7f6e467c5",
     "fp_research/data/catalog.py": "fdb73c2b4ea703ea7e01d4e7eff2add05e885b746144e101ba520b7f3274fb3f",
     "fp_research/data/coverage.py": "b2f2f1b2fbe24e145dfd4ccda5e7c2dfda74993f8392f87877a5c0010e2b0eb3",
@@ -113,21 +116,22 @@
     "fp_research/detection/parameter_sampler.py": "7ca6d81ba20bb0eba656993ceebb5f3e067dfff3278b28fa57683ec3cbd7281b",
     "fp_research/detection/runner.py": "f5a28853b5be4208b222c2683a89e1dbdd23a6d0754445a6b3372f2b8cf31256",
     "fp_research/evaluation/__init__.py": "17467b92d2f5f1727be411ae3ebb9245268dce0051313ecc00e539c8f90e2c00",
-    "fp_research/evaluation/archive.py": "da26f822c55676dcaf6a9b7fb2f8b062576e5dc8059530f880cbf9635ffcfbf9",
+    "fp_research/evaluation/archive.py": "ae74c3e03a8e6638aad63ae7b4eff8462e6dcc3a70041896bc9b7bfb8a393970",
     "fp_research/evaluation/audit_final_ablations.py": "3962342dcff66b14c27831753b580524dc1c8181b3cb238fce06e2dd250b76e2",
+    "fp_research/evaluation/case_results.py": "d732817e596ec7c418bb0704514ee223c615873b3eec30d9c5e8abf5a5e22145",
     "fp_research/evaluation/group_ranking.py": "b2728250d7951d64bbf1e017f1966a81d07c8c33ee815b2031b2904fd6eedcaa",
     "fp_research/evaluation/localization.py": "472b68c787916ebb1fa424242d127cdcc86f11fec05e2d5f3e0d61cc6e8a7cf6",
     "fp_research/evaluation/metrics.py": "5a4127a4f5e1224457b3a3758ec6f695ba286fbc443101397049e23f3e38b513",
     "fp_research/evaluation/partitions.py": "7e740df6948c9fd05960db3711d2f39ec39bf1dbf302e321936459505dde6291",
-    "fp_research/evaluation/publication.py": "be474c9d55cea8876b593ffe0d3d0a688004b622e1663f7f69f6e22e2877f1ec",
+    "fp_research/evaluation/publication.py": "572c5d0b926003bcdfb6e3262092bd354858138775c781ff52c96b569af0a20f",
     "fp_research/evaluation/ranking.py": "c58d4f28e3ab5c79055f9c05737823c9e45365bc83d45e66324a9c0eb5365c75",
     "fp_research/evaluation/truth.py": "589062169e8cc0c0f2b0c20756f079b0bf61eb3dd1eec91d2acf205fe2a38d95",
     "fp_research/evaluation/verify.py": "10a32eebe00f6e0320fd3896c759543b737169005b31cda618091dca6791aea6",
     "fp_research/experiments/__init__.py": "8fc7402cd99564c0c0ada676cabc7ddf0c3e9c9c35ca53ba53e50b45f8ba166a",
-    "fp_research/experiments/catalog.py": "b8276dc81372475372e4c63308927f1474a823ee2494c1bbc207f880fd07c0cf",
-    "fp_research/experiments/cli.py": "a4446681310e56fb602beb404c1f64a60bab5fac8d515f7ab229d37ae3ecd4e8",
+    "fp_research/experiments/catalog.py": "0572f64a39dbc3ed1bdcc2ae728c30b24756807619af0e4c41b9e5998e5e144f",
+    "fp_research/experiments/cli.py": "527763932a9fb03e80b00475cd71e28e8101ca614f3a961bc48728bdcb27f890",
     "fp_research/experiments/study.py": "d59df54daab8c3a268a909b82b6cddbe726e5a4a43ee169623780a9497f5212c",
-    "fp_research/experiments/summary.py": "7ae3dc3bcfb0fe7b2cb227520c7eb77abec743e2185af6ab0934f82a50cfa65d",
+    "fp_research/experiments/summary.py": "9b9999389da9284ad6600bae46eef15db1cdc79f63b1ed79e5cf89f485d2e15c",
     "fp_research/experiments/variants.py": "b7965554796ccae811d0b0b6954c0463eb2ebddac5d43280f1181149826578c0",
     "fp_research/io.py": "3c59d91da851e94d657cbd5a1f65fda583494c0f951bd7ab4255fe46c46976df",
     "fp_research/localization/__init__.py": "a2ee3a0d4ffb4c2fa479025ed44a6e5bf53cd98a28f369ca4976808c73be58e2",
@@ -161,12 +165,22 @@
   },
   "distribution_tests": {
     "discovered": 64,
-    "passed": 62,
-    "skipped": 2,
+    "passed": 61,
+    "skipped": 3,
     "errors": 0,
     "skip_reasons": [
       "Original CLAP source tree is external.",
-      "Historical source tag is not part of the public distribution."
+      "Historical source tag is not part of the public distribution.",
+      "Curve integration checks require the external prediction archive."
     ]
+  },
+  "published_workbooks": {
+    "files": 18,
+    "worksheets": 162,
+    "cases": 1570,
+    "verified_metric_values": 56520,
+    "layout": "one workbook per system and fault stratum; one worksheet per method with case name and four metrics",
+    "inputs_unchanged": true,
+    "manifest_sha256": "f84f9a33d133a9ed85086acfc1ebdb24f8ccae637e58ec0fe8ecdef51dfd11e9"
   }
 }

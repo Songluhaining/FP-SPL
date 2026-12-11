@@ -42,11 +42,7 @@ def main(argv=None):
         return 0
     from ..localization import engine
 
-    output = (
-        args.output.resolve()
-        if args.output
-        else ROOT / "experimental_results/localization_runs" / name
-    )
+    output = args.output.resolve() if args.output else ROOT / "outputs/localization_runs" / name
     for job in selected:
         job.update(
             run_name=name,

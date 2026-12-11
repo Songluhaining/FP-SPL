@@ -121,11 +121,7 @@ def classify(selected, run_name, method, output_root=None):
             layer = Path(first["path"]).parent
             for row in ground_truth(layer.parent, {system: (layer.name,)}):
                 labels[(system, row["version"], row["configuration"])] = row["label"]
-    output = (
-        Path(output_root)
-        if output_root is not None
-        else ROOT / "experimental_results/baselines" / run_name
-    )
+    output = Path(output_root) if output_root is not None else ROOT / "outputs/baselines" / run_name
     directory = output / "fold_predictions"
     directory.mkdir(parents=True, exist_ok=True)
     sources = (
@@ -291,9 +287,7 @@ def main(argv=None):
         return 0
     chosen = select_jobs(args.system, args.stratum, args.version)
     root_output = (
-        args.output.resolve()
-        if args.output
-        else ROOT / "experimental_results/baselines" / args.run_name
+        args.output.resolve() if args.output else ROOT / "outputs/baselines" / args.run_name
     )
     selection = dict(
         run_name=args.run_name,
@@ -330,11 +324,11 @@ def main(argv=None):
         output = (
             args.output / "classics"
             if args.output
-            else ROOT / "experimental_results/baselines" / args.run_name / "classics"
+            else ROOT / "outputs/baselines" / args.run_name / "classics"
         )
         run(chosen, locations, output)
     if args.stage in {"evaluate", "all"}:
-        evaluate(chosen, args.output or ROOT / "experimental_results/baselines" / args.run_name)
+        evaluate(chosen, args.output or ROOT / "outputs/baselines" / args.run_name)
     return 0
 
 

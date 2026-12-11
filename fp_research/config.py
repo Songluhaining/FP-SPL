@@ -15,6 +15,19 @@ def datasets():
     return json.loads(LOCATIONS.read_text(encoding="utf-8"))
 
 
+def archive_root():
+    return (
+        Path(os.environ.get("JBI_FPPD_ARCHIVE", str(ROOT.parent / "实验结果"))).expanduser().resolve()
+    )
+
+
+def archived(relative):
+    relative = Path(str(relative).replace("\\", "/"))
+    if ".." in relative.parts:
+        raise ValueError("归档路径不能越过归档目录")
+    return archive_root() / relative.relative_to("experimental_results")
+
+
 def tool(name):
     configuration = Path(
         os.environ.get("FP_SPL_TOOLS", str(ROOT / "configs/tools.json"))

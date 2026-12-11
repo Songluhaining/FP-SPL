@@ -1,4 +1,4 @@
-# 活动源码、配置和核验凭据保留实际字节，避免换行转换破坏摘要。
+.gitattributes -text whitespace=cr-at-eol
 fp_research/** -text whitespace=cr-at-eol
 configs/** -text whitespace=cr-at-eol
 tests/** -text whitespace=cr-at-eol
@@ -8,50 +8,5 @@ README.md -text whitespace=cr-at-eol
 requirements*.txt -text whitespace=cr-at-eol
 pyproject.toml -text whitespace=cr-at-eol
 .gitignore -text whitespace=cr-at-eol
-
-# 历史实验记录沿用原有保护规则。
-experimental_results/六系统单缺陷实验比较.csv -text
-experimental_results/新增系统逐版本运行记录.csv -text
-experimental_results/gpl_zipme/** -text
-experimental_results/multifault_pilot/** -text
-experimental_results/multifault_complete/** -text
-experimental_results/六系统单缺陷及多缺陷实验比较.csv -text
-experimental_results/statement_localization/** -text
-experimental_results/六系统语句级缺陷定位比较.csv -text
-experimental_results/localization_runs/** -text
-experimental_results/localization_runs/** whitespace=cr-at-eol
-experimental_results/motivation_gpl_case134/** -text whitespace=cr-at-eol
-experimental_results/motivation_gpl_case134_mechanisms/** -text whitespace=cr-at-eol
-experimental_results/rq3_group_localization/** -text whitespace=cr-at-eol
-experimental_results/projection_audit/** -text whitespace=cr-at-eol
-experimental_results/projection_audit*.log -text whitespace=cr-at-eol
-experimental_results/single_fault_multifault/** -text whitespace=cr-at-eol
-experimental_results/single_fault_multifault*.log -text whitespace=cr-at-eol
-experimental_results/legacy_baseline_multifault/** -text whitespace=cr-at-eol
-experimental_results/paper_assets/** -text whitespace=cr-at-eol
-experimental_results/paper_assets/**/*.svg -whitespace
-experimental_results/paper_assets/**/*.log -whitespace
-experimental_results/classic_classifiers/** -text whitespace=cr-at-eol
-experimental_results/classic-classifiers*.log -text whitespace=cr-at-eol
-experimental_results/classic_classifiers/**/*.svg -whitespace
-experimental_results/classic_classifiers/**/*.log -whitespace
-experimental_results/mean_curves/** -text whitespace=cr-at-eol
-experimental_results/mean_curves/**/*.svg -whitespace
-experimental_results/mean_curves/**/*.log -whitespace
-experimental_results/gpl_multifault/** -text whitespace=cr-at-eol
-experimental_results/gpl-multi-*.log -text whitespace=cr-at-eol
-experimental_results/gpl-multi-*.log -whitespace
-experimental_results/gpl_multifault/**/*.log -whitespace
-experimental_results/zipme_twofault/** -text whitespace=cr-at-eol
-experimental_results/completeness_audit/** -text whitespace=cr-at-eol
-experimental_results/zipme2-*.log -text -whitespace
-experimental_results/zipme_twofault/**/*.log -whitespace
-experimental_results/zipme_threefault/** -text whitespace=cr-at-eol
-experimental_results/zipme3-*.log -text -whitespace
-experimental_results/zipme_threefault/**/*.log -whitespace
-experimental_results/system_case_results/** -text whitespace=cr-at-eol
-experimental_results/sbfl_substitution/** -text whitespace=cr-at-eol
-experimental_results/sbfl_substitution/**/*.log -whitespace
-experimental_results/ablations/** -text whitespace=cr-at-eol
-experimental_results/parameter_analysis/** -text whitespace=cr-at-eol
-experimental_results/table_consistency_audit/** -text whitespace=cr-at-eol
+*.xlsx binary
+*.png binary

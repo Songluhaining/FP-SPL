@@ -37,7 +37,7 @@ def summarize(output):
         [
             "",
             "完整逐位置明细见fault_positions.csv；独立复算见independently_verified.json。",
-            "本目录是本次新实验，不覆盖experimental_results下已有历史结果；历史复现使用其版本清单中的原始提交。",
+            "本目录是本次新实验，不覆盖仓库外的原始归档或已发布的逐案例工作簿。",
         ]
     )
     report = output / "实验报告.md"

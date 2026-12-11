@@ -12,7 +12,7 @@ fp_research/
   evaluation/          独立评价标签、定位指标、论文结果复算
   vendor/varcop/       固定官方源码快照，不修改
 configs/               路径配置和论文输入清单
-experimental_results/  已核验的研究记录，保持只读
+experimental_results/  三种缺陷层、六系统的逐案例检测工作簿
 outputs/               新运行、复算及绘图输出，不纳入版本控制
 ```
 
@@ -31,3 +31,5 @@ VARCOP入口默认使用六系统正式主表预测，也可指定新的识别�
 历史源码摘要描述当时的实现。需要核查时从重构前标签读取；不能用现在的文件冒充历史代码。论文复算入口核对实际数据文件的摘要，发现不符即失败，不以历史副本掩盖被修改的数据。
 
 公开仓库发布活动源码和正式实验输入；历史标签及完整研究记录保留在原始本地工作目录。
+
+原始研究归档由`config.archive_root`在仓库外定位；`JBI_FPPD_ARCHIVE`可覆盖默认路径。公开工作簿由`evaluation.case_results`核验，原始预测的复算仍由`evaluation.publication`完成。

@@ -1,23 +1,19 @@
-# 实验数据与统计口径
+# 实验结果与统计口径
 
-`configs/artifacts.json`登记当前论文输入；不要按目录修改日期猜测哪个结果最新。
+公开结果目录`experimental_results`仅包含`1-fault`、`2-fault`、`3-fault`三个目录；每层包含BankAccountTP、Elevator、Email、ExamDB、GPL和ZipMe六个系统目录。
 
-|内容|权威记录|范围|
-|---|---|---|
-|主方法、CLAP/PULP及经典方法逐产品预测|`experimental_results/system_case_results/20261201`|单缺陷338案例/11465产品；多缺陷1232案例/22915产品；六系统|
-|最终四项消融|`experimental_results/ablations/six-systems-complete-20261208`|与主对比相同六系统和相同产品|
-|单缺陷组级定位|`experimental_results/rq3_group_localization/rq3-split-20261127/single_cases.csv`|六系统；最坏并列Rank和EXAM|
-|多缺陷PBL与Hit|`experimental_results/rq3_group_localization/rq3-multiple-fault-hit-20261202`|六系统；每系统合并两、三缺陷|
-|参数曲线|`experimental_results/parameter_analysis/full-with-small-particles-20261202`|单缺陷全六系统；多缺陷沿用845案例/6305产品的历史可用范围|
+每个“系统＋缺陷数量”只保存一个.xlsx文件，例如`1-fault/BankAccountTP/BankAccountTP-1-fault.xlsx`，共18个工作簿。各方法分别占一张工作表，每张表包含全部缺陷案例，恰有五列：`mutated_project_name`、`acc`、`pre`、`recall`、`f1-score`。第一列保留原始缺陷案例名，按案例编号排序；数值以0到1的小数保存，显示为百分比。
 
-参数实验的多缺陷范围不包含GPL两、三缺陷和ZipMe两缺陷，不能称为六系统全量。本次代码整理没有追加参数实验。复算输出中保留该范围说明。
+共有9种方法设置：JBI-FPPD、CLAP、PULP、PULP-default、K-Means、Hierarchical、Isolation Forest、One-class SVM、Two-stage PU。PULP为主比较中的等量抽样设置，PULP-default为默认5%抽样，分别保存，不能混用。
 
-分类正例是假通过产品，评价对象是原本测试通过的产品。主表Total先合并逐产品记录，再计算混淆矩阵和指标，不是系统等权均值。消融表Average是单缺陷ACC/F1与多缺陷ACC/F1四项的等权平均；参数曲线则是单、多缺陷两项汇总F1等权平均，两者不同。
+评价对象为原本测试通过的产品，以假通过为正例。每个案例单独根据原始预测重算混淆矩阵和四项指标，并与原归档的逐案例记录交叉核对。单、双、三缺陷分别包含338、749、483个案例；各层的评价产品数分别为11465、16904、6011。各方法的案例和评价产品集合完全一致。
 
-组定位中，同分取最坏名次。PBL按缺陷语句组比例逐案例计算后平均；Hit统计前X组内的缺陷语句数量，再除以系统全部缺陷语句数量。多个缺陷语句落在同组时，Hit可以一次增加多条。
+`acc=(TP+TN)/(TP+FP+TN+FN)`，`pre=TP/(TP+FP)`，`recall=TP/(TP+FN)`，`f1-score=2TP/(2TP+FP+FN)`。分母为0时标为`n.a.`，不替换成0；真实得分为0时保留数值0。无实际正例的案例仍计算准确率；若产生假报警，则精确率和F1的分母可能非零，应按公式计算。这与整系统无正例时论文不单独报告检测指标的排版约定不同。
 
-ExamDB单缺陷有323个评价产品、1个假通过正例；多缺陷有968个评价产品、0个假通过正例。无正例时不单独报告该系统的假通过F1，但假报警仍计入合并统计。CLAP缺失连续分数的回退类别用于分类指标；曲线仅使用共同有连续分数的产品。
+ExamDB单缺陷有323个评价产品、1个假通过正例；双、三缺陷共968个评价产品、0个假通过正例。CLAP的原始单类训练回退预测用于准确率等指标；缺失连续分数不妨碍使用已保存的离散预测。工作簿不新增或修改预测。
 
-历史`verification.json`、逐配置预测、逐案例指标、粒子和输入摘要保留原路径及原字节。它们有跨目录来源引用，不能仅因文件名旧就移动、覆盖或删除。`reproduce`只读取已登记的正式输入，旧试跑与旧方法不会进入新主表。
+每个案例的指标不能直接等权平均来还原论文合并产品后计算的总指标。论文总指标需要从原始逐产品记录合并混淆矩阵后计算。
 
-外部原始数据不随代码复制。当前数据位置以`configs/datasets.json`为准，磁盘轮换可能导致部分层暂不可用；缺失时新推断报错，已有归档结果仍可独立核验和复算。
+完整研究归档已移出代码仓库。本机默认位于仓库同级的`实验结果`目录，也可用环境变量`JBI_FPPD_ARCHIVE`指定。`configs/artifacts.json`登记历史输入的逻辑路径，读取时映射至外部归档；原始记录只读。消融、定位、参数、旧方法和试跑结果不放入公开结果目录。
+
+`configs/case_results.json`登记公开工作簿的摘要与案例数。`python -m fp_research verify`无需外部归档即可核对全部工作簿；完整历史统计复算需要外部归档，例如`python -m fp_research reproduce --archive-root "../实验结果" --output outputs/paper`。

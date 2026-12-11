@@ -7,7 +7,7 @@ import shutil
 import numpy as np
 import pandas as pd
 
-from ..config import ROOT
+from ..config import ROOT, archive_root
 from ..io import read, digest, atomic_json
 from .metrics import classification
 
@@ -15,10 +15,12 @@ CATALOG = ROOT / "configs/artifacts.json"
 SCENARIOS = ("single", "multiple")
 
 
-def checked_sources(deep=False):
+def checked_sources(deep=False, archive=None):
     result, fingerprints = {}, {}
+    archive = Path(archive) if archive is not None else archive_root()
     for name, entry in read(CATALOG).items():
-        directory = ROOT / entry["directory"]
+        relative_directory = Path(entry["directory"])
+        directory = archive / relative_directory.relative_to("experimental_results")
         receipt = directory / "verification.json"
         proof = read(receipt)
         if proof.get("status") != "passed":
@@ -28,14 +30,14 @@ def checked_sources(deep=False):
         if name == "classification":
             index = pd.read_csv(directory / "index.csv")
             files.update(index.prediction_file)
-        fingerprints[str(receipt.relative_to(ROOT))] = digest(receipt)
+        fingerprints[(relative_directory / "verification.json").as_posix()] = digest(receipt)
         for relative in files:
             path = (directory / relative).resolve()
             if not path.is_relative_to(directory.resolve()) or not path.is_file():
                 raise ValueError(f"输入缺失或超出来源目录：{path}")
             if digest(path) != hashes[relative]:
                 raise ValueError(f"输入摘要不符：{path}")
-            fingerprints[str(path.relative_to(ROOT))] = hashes[relative]
+            fingerprints[(relative_directory / relative).as_posix()] = hashes[relative]
         result[name] = directory
     return result, fingerprints
 
@@ -173,8 +175,14 @@ def main(argv=None):
     parser.add_argument("--output", type=Path)
     parser.add_argument("--verify-only", action="store_true")
     parser.add_argument("--deep", action="store_true", help="另核对来源凭据登记的全部文件，可能耗时较长")
+    parser.add_argument("--archive-root", type=Path, help="仓库外的原始实验归档目录")
     args = parser.parse_args(argv)
-    sources, fingerprints = checked_sources(args.deep)
+    if args.verify_only and args.archive_root is None and not args.deep:
+        from .case_results import verify
+
+        print("逐案例工作簿核验通过：", verify())
+        return 0
+    sources, fingerprints = checked_sources(args.deep, args.archive_root)
     if args.verify_only:
         print(f"论文登记输入核验通过：{len(sources)}组来源，{len(fingerprints)}个文件。")
         return 0

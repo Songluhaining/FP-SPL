@@ -1,11 +1,11 @@
 """定位实验的案例选择及明确的预测来源；默认读取六系统正式主表。"""
 from pathlib import Path
 import pandas as pd
-from ..config import ROOT, datasets
+from ..config import ROOT, datasets, archived
 from ..data.catalog import select_jobs, read_report
 from ..io import read, digest
 
-HISTORY = ROOT / "experimental_results/statement_localization"
+HISTORY = archived("experimental_results/statement_localization")
 UPSTREAM = "62b413b52bbfba1f86a244ddb9f1daed232e329e"
 METRICS = ["Tarantula", "Ochiai", "Op2", "Barinel", "Dstar", "Jaccard"]
 METHODS = ["original", "joint", "CLAP", "PULP", "PULP-default"]
@@ -19,7 +19,7 @@ NAMES = dict(
 )
 
 
-CANONICAL = ROOT / "experimental_results/system_case_results/20261201"
+CANONICAL = archived("experimental_results/system_case_results/20261201")
 
 
 def jobs(system="all", stratum="all", version=None):
