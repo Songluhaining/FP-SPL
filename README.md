@@ -84,14 +84,15 @@ experimental_results/
   3-fault/
 ```
 
-Each fault layer contains six system directories: `BankAccountTP`, `Elevator`, `Email`, `ExamDB`, `GPL`, and `ZipMe`.
-Each system and fault layer has exactly one `.xlsx` workbook, for example `1-fault/BankAccountTP/BankAccountTP-1-fault.xlsx`.
+Each fault layer directly contains the six system workbooks for BankAccountTP, Elevator, Email, ExamDB, GPL, and ZipMe, with no system subdirectories.
+Each system and fault layer has exactly one `.xlsx` workbook, for example `1-fault/BankAccountTP-1-fault.xlsx`.
 Each workbook contains one worksheet per method setting, including the explicitly separated `PULP` and `PULP-default` sampling settings.
 Every worksheet contains all mutant cases and exactly five columns: `mutated_project_name`, `acc`, `pre`, `recall`, and `f1-score`.
 Case names retain the original mutant directory names and are sorted by mutant identifier.
 
 Metrics are recomputed from the saved predictions for originally passing products, with false-passing products as the positive class.
-Numeric values are stored as fractions and displayed as percentages.
+Numeric values are stored as fractions and use the program-default General format.
+The workbooks use default spreadsheet styling, without custom fonts, header fills, bold text, borders, column widths, or frozen panes.
 `n.a.` denotes an undefined metric caused by a zero denominator; it is not a zero score.
 For example, recall cannot be computed for a case with no false-passing products.
 Per-case metrics should not be averaged to recover the pooled system-level metrics reported in the paper.

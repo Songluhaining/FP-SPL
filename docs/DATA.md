@@ -1,8 +1,8 @@
 # 实验结果与统计口径
 
-公开结果目录`experimental_results`仅包含`1-fault`、`2-fault`、`3-fault`三个目录；每层包含BankAccountTP、Elevator、Email、ExamDB、GPL和ZipMe六个系统目录。
+公开结果目录`experimental_results`仅包含`1-fault`、`2-fault`、`3-fault`三个目录；每层直接放置BankAccountTP、Elevator、Email、ExamDB、GPL和ZipMe六个系统的.xlsx文件，不再设置系统子目录。
 
-每个“系统＋缺陷数量”只保存一个.xlsx文件，例如`1-fault/BankAccountTP/BankAccountTP-1-fault.xlsx`，共18个工作簿。各方法分别占一张工作表，每张表包含全部缺陷案例，恰有五列：`mutated_project_name`、`acc`、`pre`、`recall`、`f1-score`。第一列保留原始缺陷案例名，按案例编号排序；数值以0到1的小数保存，显示为百分比。
+每个“系统＋缺陷数量”只保存一个.xlsx文件，例如`1-fault/BankAccountTP-1-fault.xlsx`，共18个工作簿。各方法分别占一张工作表，每张表包含全部缺陷案例，恰有五列：`mutated_project_name`、`acc`、`pre`、`recall`、`f1-score`。第一列保留原始缺陷案例名，按案例编号排序；数值以0到1的小数保存，使用程序默认的常规数字格式，不额外转换为百分比显示。所有工作簿均使用默认字体和默认样式，未指定表头背景、加粗、边框、列宽、行高或冻结窗格。
 
 共有9种方法设置：JBI-FPPD、CLAP、PULP、PULP-default、K-Means、Hierarchical、Isolation Forest、One-class SVM、Two-stage PU。PULP为主比较中的等量抽样设置，PULP-default为默认5%抽样，分别保存，不能混用。
 

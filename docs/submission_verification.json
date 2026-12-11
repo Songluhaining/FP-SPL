@@ -118,7 +118,7 @@
     "fp_research/evaluation/__init__.py": "17467b92d2f5f1727be411ae3ebb9245268dce0051313ecc00e539c8f90e2c00",
     "fp_research/evaluation/archive.py": "ae74c3e03a8e6638aad63ae7b4eff8462e6dcc3a70041896bc9b7bfb8a393970",
     "fp_research/evaluation/audit_final_ablations.py": "3962342dcff66b14c27831753b580524dc1c8181b3cb238fce06e2dd250b76e2",
-    "fp_research/evaluation/case_results.py": "d732817e596ec7c418bb0704514ee223c615873b3eec30d9c5e8abf5a5e22145",
+    "fp_research/evaluation/case_results.py": "af392e3519cc0c306e7370ccce385ff5133532132d1a9850f22c8b0a6c9baf97",
     "fp_research/evaluation/group_ranking.py": "b2728250d7951d64bbf1e017f1966a81d07c8c33ee815b2031b2904fd6eedcaa",
     "fp_research/evaluation/localization.py": "472b68c787916ebb1fa424242d127cdcc86f11fec05e2d5f3e0d61cc6e8a7cf6",
     "fp_research/evaluation/metrics.py": "5a4127a4f5e1224457b3a3758ec6f695ba286fbc443101397049e23f3e38b513",
@@ -179,8 +179,9 @@
     "worksheets": 162,
     "cases": 1570,
     "verified_metric_values": 56520,
-    "layout": "one workbook per system and fault stratum; one worksheet per method with case name and four metrics",
+    "layout": "six system files directly in each fault stratum; no system subdirectories; default spreadsheet styles",
     "inputs_unchanged": true,
-    "manifest_sha256": "f84f9a33d133a9ed85086acfc1ebdb24f8ccae637e58ec0fe8ecdef51dfd11e9"
+    "manifest_sha256": "8cf30a6378baf234b9ab0bfbaf05f82b5bf01e6f64b07f2af8a0ad1723504f58",
+    "all_cell_values_identical_after_style_reset": true
   }
 }

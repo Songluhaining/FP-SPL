@@ -1,8 +1,8 @@
 {
-  "format": "one workbook per system and fault stratum; one worksheet per method; case name and four metric columns",
+  "format": "one workbook per system directly under each fault stratum; one method sheet with case name and four metrics",
   "positive_class": "false-passing",
   "numeric_storage": "fraction",
-  "numeric_display": "0.00%",
+  "numeric_display": "General",
   "undefined": "n.a.",
   "cases": 1570,
   "cases_per_stratum": {
@@ -64,130 +64,131 @@
   },
   "workbooks": [
     {
-      "path": "1-fault/BankAccountTP/BankAccountTP-1-fault.xlsx",
+      "path": "1-fault/BankAccountTP-1-fault.xlsx",
       "system": "bank",
       "stratum": 1,
       "cases": 73,
-      "sha256": "4e417ca1c832225dd85f88dca4799254e8d73dd8826a0556cd4e12d12409ec33"
+      "sha256": "4ee206f25ff203d3834ea979877604d9693c7d69564b97f3829654dcfde8b2fe"
     },
     {
-      "path": "2-fault/BankAccountTP/BankAccountTP-2-fault.xlsx",
+      "path": "2-fault/BankAccountTP-2-fault.xlsx",
       "system": "bank",
       "stratum": 2,
       "cases": 238,
-      "sha256": "243f8e816fb5a286b272698184c18dc548386b69f20523fc645c207952a0ba54"
+      "sha256": "27af6807ac05739382e5f9c5eb3551c0d2372c74c41fcc89928b563b1e625549"
     },
     {
-      "path": "3-fault/BankAccountTP/BankAccountTP-3-fault.xlsx",
+      "path": "3-fault/BankAccountTP-3-fault.xlsx",
       "system": "bank",
       "stratum": 3,
       "cases": 72,
-      "sha256": "aec71d91ea6efd6d95018fe0e60d45564b05508a01b69d8f7181a3e3ac7bce79"
+      "sha256": "20e28e193e0a864e2273b500d5e97ab34e1524d2295ca8af10ffbd553a358cc4"
     },
     {
-      "path": "1-fault/Elevator/Elevator-1-fault.xlsx",
+      "path": "1-fault/Elevator-1-fault.xlsx",
       "system": "elevator",
       "stratum": 1,
       "cases": 20,
-      "sha256": "9a625435a6a993f21dc1fbc8925ea8aae35f8fa91be68ac71e8666694e227599"
+      "sha256": "11591d183f763195ad8d3dcb9d2908d24b2624f95399a1f80ccc816c1001fe02"
     },
     {
-      "path": "2-fault/Elevator/Elevator-2-fault.xlsx",
+      "path": "2-fault/Elevator-2-fault.xlsx",
       "system": "elevator",
       "stratum": 2,
       "cases": 41,
-      "sha256": "a40bab920447cefe50303c832604d9fc54f4c997466fcdda765f6a40fcf82429"
+      "sha256": "024b78a796611478ae2e73aa8b86cb7ea3289f9d0679eba12aed224127dde851"
     },
     {
-      "path": "3-fault/Elevator/Elevator-3-fault.xlsx",
+      "path": "3-fault/Elevator-3-fault.xlsx",
       "system": "elevator",
       "stratum": 3,
       "cases": 61,
-      "sha256": "e6dba98e028f98f41581a6565a25411258493119be91655f6c0b29e5da7d17f8"
+      "sha256": "ad6519facbd7afe5ea19bfebb8544dff1dc2888e34df505b14d3319cc49ba120"
     },
     {
-      "path": "1-fault/Email/Email-1-fault.xlsx",
+      "path": "1-fault/Email-1-fault.xlsx",
       "system": "email",
       "stratum": 1,
       "cases": 36,
-      "sha256": "98a066367448e6811325bd2894b1da39cd3e233fa9d4104325819a7034fa7a03"
+      "sha256": "9865896c5efbd585ef871471d7390ef26b5f5e386874395f1fb6b8169ebe0b82"
     },
     {
-      "path": "2-fault/Email/Email-2-fault.xlsx",
+      "path": "2-fault/Email-2-fault.xlsx",
       "system": "email",
       "stratum": 2,
       "cases": 34,
-      "sha256": "a81ca262a7be0812d713ab2f1c5ca644cce1591bbd5cff0210b05d9470a313ca"
+      "sha256": "134350b4ec2fb20f1f09a95dac770bed1b4dfea0baf8c7fc6f62488ca04c3067"
     },
     {
-      "path": "3-fault/Email/Email-3-fault.xlsx",
+      "path": "3-fault/Email-3-fault.xlsx",
       "system": "email",
       "stratum": 3,
       "cases": 56,
-      "sha256": "86a43083ca96911eb395bdefab86093fc5fa3ef99767bad1f3c8903564c97929"
+      "sha256": "7101c59d2812bc815d8b423117fa8719b30e4b1b52c675b9df7ea2e92d2a87e0"
     },
     {
-      "path": "1-fault/ExamDB/ExamDB-1-fault.xlsx",
+      "path": "1-fault/ExamDB-1-fault.xlsx",
       "system": "examdb",
       "stratum": 1,
       "cases": 49,
-      "sha256": "a2383622f72fd341147cc409a4ca5b3cb9579445dd6d9be573ca673d14dda403"
+      "sha256": "d9b0aba7949143de0b6320efc768da872d73532564edf786b82409b5b539145e"
     },
     {
-      "path": "2-fault/ExamDB/ExamDB-2-fault.xlsx",
+      "path": "2-fault/ExamDB-2-fault.xlsx",
       "system": "examdb",
       "stratum": 2,
       "cases": 126,
-      "sha256": "05fb3a1914c75b529916ff7c800e8c29f7a54e31ecd76f9021c8de61e11124ca"
+      "sha256": "c0149fd2abe1e093fe17705aa24742325ab8cdcd518f23aec111a9ce02f94104"
     },
     {
-      "path": "3-fault/ExamDB/ExamDB-3-fault.xlsx",
+      "path": "3-fault/ExamDB-3-fault.xlsx",
       "system": "examdb",
       "stratum": 3,
       "cases": 88,
-      "sha256": "88797f0a8e174863de31db493cc4c44cc4785ec22929689b9c892832a1813009"
+      "sha256": "85dd68f7fe0bfe6d080dbc64821924f45ca0f7c5b215ea86798ded73e981b6b5"
     },
     {
-      "path": "1-fault/GPL/GPL-1-fault.xlsx",
+      "path": "1-fault/GPL-1-fault.xlsx",
       "system": "gpl",
       "stratum": 1,
       "cases": 105,
-      "sha256": "221395ce05f7e5439808f8057062bf0a4d99eaec1c7bf0bcd8cb46f54244900e"
+      "sha256": "0ce4de45dd1c3a17af3073218d2b20dc56a16538f6050edba46ab862ff77cc9e"
     },
     {
-      "path": "2-fault/GPL/GPL-2-fault.xlsx",
+      "path": "2-fault/GPL-2-fault.xlsx",
       "system": "gpl",
       "stratum": 2,
       "cases": 190,
-      "sha256": "fad14ad3c6f860bb24eb84d8544b1d4ba92b0dfb258647edc6efb2c95a4a758f"
+      "sha256": "f1a7c60c102da6bd270e87c0720b6895c73f05e4e6669d4861bfe67cf38549b9"
     },
     {
-      "path": "3-fault/GPL/GPL-3-fault.xlsx",
+      "path": "3-fault/GPL-3-fault.xlsx",
       "system": "gpl",
       "stratum": 3,
       "cases": 77,
-      "sha256": "77ad3cd5d3ec964db32bc89a79543cbba450ceab537418d75426e11485cff3f2"
+      "sha256": "9284648967fd5548419f01e2c60b5e767f2676ed413f9c5b1dfb45673bcb8a42"
     },
     {
-      "path": "1-fault/ZipMe/ZipMe-1-fault.xlsx",
+      "path": "1-fault/ZipMe-1-fault.xlsx",
       "system": "zipme",
       "stratum": 1,
       "cases": 55,
-      "sha256": "b77cc88fd6479627cba56c26298c9b6523cbae7c09635888984e5632c5ea776c"
+      "sha256": "a673fc50dd99b9e8dfd755326307c54d629e5606a1d4407a61b1cad87624ded7"
     },
     {
-      "path": "2-fault/ZipMe/ZipMe-2-fault.xlsx",
+      "path": "2-fault/ZipMe-2-fault.xlsx",
       "system": "zipme",
       "stratum": 2,
       "cases": 120,
-      "sha256": "e7ab07590454da2630b268292e65a45191951c8aa2426a63ba7387019a490226"
+      "sha256": "1cc1ddf7e66e96eb3628efee58da1420362fc3b2fcd2fbf8b03688d99597eaf7"
     },
     {
-      "path": "3-fault/ZipMe/ZipMe-3-fault.xlsx",
+      "path": "3-fault/ZipMe-3-fault.xlsx",
       "system": "zipme",
       "stratum": 3,
       "cases": 129,
-      "sha256": "07548bd0d31c39d9bd295de8b98eaeaa8337d240d3ccf71f02042474ab27893c"
+      "sha256": "876e9ffa4fa87948f6f2d1829bd7cb2a782c017dec93f483ff433f854662e55d"
     }
-  ]
+  ],
+  "styling": "unmodified program defaults; no custom cell, row, column or worksheet formatting"
 }

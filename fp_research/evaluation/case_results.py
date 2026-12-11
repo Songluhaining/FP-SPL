@@ -140,7 +140,7 @@ def verify(root=None):
     root = Path(root) if root is not None else ROOT / "experimental_results"
     manifest = read(MANIFEST)
     expected = {r["path"] for r in manifest["workbooks"]}
-    required = {f"{n}-fault/{s}/{s}-{n}-fault.xlsx" for n in (1, 2, 3) for s in SYSTEMS.values()}
+    required = {f"{n}-fault/{s}-{n}-fault.xlsx" for n in (1, 2, 3) for s in SYSTEMS.values()}
     if expected != required or len(manifest["workbooks"]) != len(required):
         raise ValueError("每个系统与缺陷层必须恰有一个工作簿")
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()}
@@ -149,8 +149,11 @@ def verify(root=None):
     roster = read(ROOT / "configs/paper_cases.json")["cases"]
     systems = set(SYSTEMS.values())
     for layer in (1, 2, 3):
-        if {p.name for p in (root / f"{layer}-fault").iterdir()} != systems:
-            raise ValueError("每个缺陷层应恰好包含六系统目录")
+        children = list((root / f"{layer}-fault").iterdir())
+        if {p.name for p in children} != {f"{s}-{layer}-fault.xlsx" for s in systems} or any(
+            not p.is_file() for p in children
+        ):
+            raise ValueError("每个缺陷层应直接包含六个系统工作簿，不能有子目录")
     for entry in manifest["workbooks"]:
         path = root / entry["path"]
         if digest(path) != entry["sha256"]:
@@ -166,7 +169,14 @@ def verify(root=None):
             }
             for method in METHODS:
                 sheet = workbook[method]
-                rows = list(sheet.values)
+                cells = list(sheet.iter_rows())
+                if any(
+                    cell.has_style or cell.number_format != "General"
+                    for row in cells
+                    for cell in row
+                ):
+                    raise ValueError("工作簿必须使用程序默认样式与常规数字格式")
+                rows = [tuple(cell.value for cell in row) for row in cells]
                 if any(len(row) != 5 for row in rows) or rows[0] != (
                     "mutated_project_name",
                     *METRICS,
